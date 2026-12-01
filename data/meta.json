@@ -1,0 +1,25 @@
+{
+  "last_updated": "2026-12-01",
+  "last_verified": "2026-11-30",
+  "status_as_of": "2026-12-01T12:57+08:00",
+  "timezone": "Asia/Taipei",
+  "total": 71,
+  "open_count": 14,
+  "by_status": {
+    "open": 5,
+    "closing_soon": 4,
+    "rolling": 5,
+    "closed": 47,
+    "pending": 10
+  },
+  "central_programs": 41,
+  "local_programs": 30,
+  "full_detail_count": 5,
+  "central_second_level_agencies": 32,
+  "local_governments": 22,
+  "bureau_rows": 360,
+  "bureau_yes": 31,
+  "bureau_unclear": 13,
+  "content_hash": "aa1cf8164954cefac34f3c32b7834353242a1e84f79fe9a07d6e9600f35c6659",
+  "open_count_definition": "開放中、即將截止與常態受理合計，依 status_as_of 的台北時間即時計算。"
+}

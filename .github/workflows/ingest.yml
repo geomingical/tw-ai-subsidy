@@ -1,0 +1,63 @@
+name: 補助資料更新
+
+on:
+  schedule:
+    # 週一至週五每 3 小時（UTC 整點）。GitHub 排程用 UTC。
+    - cron: "0 */3 * * 1-5"
+    # 11:10 UTC = 台北時間 19:10。行政院公報於工作日 18:30 更新後再抓。
+    - cron: "10 11 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安裝 PDF 轉文字工具
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: 安裝 Python 依賴
+        run: pip install -r pipeline/requirements.txt
+
+      - name: 抓取來源
+        working-directory: pipeline
+        run: python run_all.py
+
+      - name: 選擇性 LLM 抽取
+        working-directory: pipeline
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+        run: python -m extract.run_optional
+
+      - name: 合併 JSON
+        run: python pipeline/publish_json.py
+
+      - name: 資料有變才提交
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/programs.json data/coverage.json data/meta.json
+          if git diff --cached --quiet; then
+            echo "資料沒有變化"
+          else
+            git commit -m "chore: 更新 AI 補助資料"
+            git push
+          fi

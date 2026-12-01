@@ -1,0 +1,304 @@
+{
+ "_doc_files": {
+  "D1": "docs/deeptech/須知.raw.txt",
+  "D2": "docs/deeptech/中企署API公告.txt",
+  "D3": "docs/deeptech/自我檢查表.docx.txt"
+ },
+ "name": "116年度深科技驅動中小企業跨域創新計畫—企業跨域研發補助",
+ "program_year_roc": 116,
+ "agency": "經濟部中小及新創企業署",
+ "parent_agency": "經濟部",
+ "executing_org": "財團法人中衛發展中心（受理窗口：SBIR計畫專案辦公室）",
+ "level": "中央",
+ "funding_type": "補助",
+ "ai_relevance": "AI為主題",
+ "themes": [
+  "代理式AI與領域應用(Agentic AI)",
+  "永續AI與災防管理(Sustainable AI)",
+  "物理AI與服務(Physical AI)"
+ ],
+ "summary": "補助 2 家以上中小企業組成跨域研發聯盟，就三個 AI 主軸擇一提出研發計畫；每案最高 900 萬元、補助款不超過總經費 50%，線上申請。",
+ "application_period": {
+  "opens": "2026-10-14",
+  "closes_at": "2026-12-07T17:30:00+08:00",
+  "rolling": false,
+  "until_budget_exhausted": false,
+  "deadline_basis": "系統送出時間",
+  "note": "公告日起至115年12月7日17時30分止"
+ },
+ "funding": {
+  "max_per_case_ntd": 9000000,
+  "unit": "每案",
+  "max_ratio_pct": 50,
+  "self_funding_rule": "補助款≦自籌款≦實收資本額（受理截止日前）",
+  "tiers": [],
+  "payment": "執行單位撥付主導廠商；保留補助款總額30%為尾款"
+ },
+ "eligibility": {
+  "applicant_types": [
+   "中小企業",
+   "新創"
+  ],
+  "registration": "依法辦理國內公司登記、商業登記、有限合夥登記之營利事業",
+  "sme_definition": "實收資本額新臺幣一億元以下，或經常僱用員工數未滿二百人",
+  "establishment_age": null,
+  "region": [
+   "全國"
+  ],
+  "industries": [],
+  "consortium": "至少2家（含）以上中小企業組聯盟，推派1家主導廠商；成員間不得為關係人",
+  "financial": "3年內無欠繳應納稅捐",
+  "exclusions": [
+   "5年內政府計畫重大違約",
+   "停權期間未滿",
+   "陸資投資（含轉委託單位）",
+   "外國營利事業在臺分公司及本國企業分公司",
+   "解散/撤銷/停業/歇業",
+   "重複申請相同或類似政府補助"
+  ],
+  "other": [
+   "研發活動僅限我國管轄區域內",
+   "每一企業以參與1案為上限"
+  ]
+ },
+ "how_to_apply": {
+  "channel": "線上系統",
+  "system_url": "https://sbir.sme.gov.tw/cross/info",
+  "submission_address": null,
+  "steps": [
+   "線上填寫計畫申請表與計畫書並上傳應備文件",
+   "資格文件審查（可於3個工作天內補件）",
+   "實體會議審查",
+   "核定通知、簽約"
+  ],
+  "requires_certificate": null
+ },
+ "required_documents": [
+  {
+   "name": "計畫申請表",
+   "annex": "附件A",
+   "note": null
+  },
+  {
+   "name": "計畫書",
+   "annex": "附件B",
+   "note": null
+  },
+  {
+   "name": "最近一年年度損益及稅額計算表（新創未滿1年以最近一期營業稅申報書替代）",
+   "annex": null,
+   "note": "聯盟成員均須檢附"
+  },
+  {
+   "name": "最近一個月納稅義務人違章欠稅查復表（國稅與地方稅）",
+   "annex": null,
+   "note": "聯盟成員均須檢附"
+  },
+  {
+   "name": "最近一期勞保局投保單位被保險人名冊及投保人數資料",
+   "annex": null,
+   "note": "聯盟成員均須檢附"
+  },
+  {
+   "name": "蒐集個人資料告知事項暨個人資料提供同意書",
+   "annex": "附件E",
+   "note": "相關人員親簽"
+  },
+  {
+   "name": "公職人員及關係人身分關係揭露表（如適用）",
+   "annex": "附件K",
+   "note": null
+  },
+  {
+   "name": "跨域研發聯盟合作協議書",
+   "annex": "附件G",
+   "note": null
+  },
+  {
+   "name": "申請者自我檢查表",
+   "annex": "附件D",
+   "note": "加蓋公司及負責人印章"
+  },
+  {
+   "name": "計畫切結書",
+   "annex": "附件L",
+   "note": null
+  }
+ ],
+ "review": {
+  "stages": [
+   "資格文件審查",
+   "實體會議審查",
+   "核定"
+  ],
+  "criteria": [
+   "未來商業市場潛力",
+   "創新性與可行性",
+   "聯盟成員協作關係"
+  ]
+ },
+ "timeline": {
+  "execution_period": "公告核定日之當月第一日起至116年10月15日止（2027-10-15）",
+  "briefings": []
+ },
+ "contacts": [
+  {
+   "org": "SBIR計畫專案辦公室",
+   "name": null,
+   "tel": "0800-888-968",
+   "email": "sbir1@admail.csd.org.tw"
+  }
+ ],
+ "documents": [
+  {
+   "title": "116年度深科技驅動中小企業跨域創新計畫-申請須知（115年10月14日核定版）",
+   "url": "https://sbir.sme.gov.tw/download/home/116年度深科技驅動中小企業跨域創新計畫-申請須知WCenJV.pdf",
+   "kind": "pdf",
+   "sha256": "fcdc8915604332c510098699b6fb86fb3466552f1ba9fe9ca64964103fa20b78",
+   "doc_version": "115年10月14日核定版"
+  },
+  {
+   "title": "附件D：申請者自我檢查表",
+   "url": "https://sbir.sme.gov.tw/download/home/附件D：申請者自我檢查表xfKhry.docx",
+   "kind": "docx",
+   "sha256": "5410da83c830afd365d28a2cc80a44d4749a3631a01ee9500a1ed889f94aef99",
+   "doc_version": null
+  }
+ ],
+ "source_urls": [
+  "https://sbir.sme.gov.tw/cross/info",
+  "https://sbir.sme.gov.tw/cross/download",
+  "https://www.sme.gov.tw/api/v1/rest/datastore/2275"
+ ],
+ "evidence": [
+  {
+   "field": "application_period.closes_at",
+   "doc": "D1",
+   "quote": "受理申請時間：公告日起至 115 年 12 月 7 日 17 時 30 分止，逾期申請者不予受理"
+  },
+  {
+   "field": "funding.max_per_case_ntd",
+   "doc": "D1",
+   "quote": "每案補助金額上限新臺幣900萬元"
+  },
+  {
+   "field": "funding.max_ratio_pct",
+   "doc": "D1",
+   "quote": "補助款不得超過申請補助計畫全案總經費之50%"
+  },
+  {
+   "field": "funding.self_funding_rule",
+   "doc": "D1",
+   "quote": "補助款≦自籌款≦實收資本額"
+  },
+  {
+   "field": "funding.payment",
+   "doc": "D1",
+   "quote": "保留補助款總額之30%作為計畫尾款"
+  },
+  {
+   "field": "eligibility.consortium",
+   "doc": "D1",
+   "quote": "至少由 2 家(含)以上中小企業共同組成聯盟申請"
+  },
+  {
+   "field": "eligibility.sme_definition",
+   "doc": "D1",
+   "quote": "實收資本額在新臺幣一億元以下，或經常僱用員工數未滿二百人"
+  },
+  {
+   "field": "eligibility.registration",
+   "doc": "D1",
+   "quote": "聯盟成員皆須為依法辦理國內公司登記、商業登記、有限合夥登記之營利事業"
+  },
+  {
+   "field": "eligibility.exclusions",
+   "doc": "D1",
+   "quote": "申請企業及其轉委託單位有陸資投資之情事"
+  },
+  {
+   "field": "eligibility.financial",
+   "doc": "D1",
+   "quote": "於 3 年內有欠繳應納稅捐情事"
+  },
+  {
+   "field": "eligibility.other",
+   "doc": "D1",
+   "quote": "研發活動僅限於我國管轄區域內"
+  },
+  {
+   "field": "themes",
+   "doc": "D1",
+   "quote": "代理式 AI 與領域應用(Agentic AI)"
+  },
+  {
+   "field": "how_to_apply.system_url",
+   "doc": "D1",
+   "quote": "線上申請逕至 SBIR 官網申請(網址：https://sbir.sme.gov.tw/cross/info)"
+  },
+  {
+   "field": "how_to_apply.channel",
+   "doc": "D1",
+   "quote": "每一企業以參與 1 案為上限，且皆採線上申請作業"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D1",
+   "quote": "(四)最近一個月申請公司之「納稅義務人違章欠稅查復表」"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D1",
+   "quote": "(八)檢附「跨域研發聯盟合作協議書」(附件 G)"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D3",
+   "quote": "申請者自我檢查表"
+  },
+  {
+   "field": "review",
+   "doc": "D2",
+   "quote": "八、審查原則：採實體會議審查"
+  },
+  {
+   "field": "timeline.execution_period",
+   "doc": "D1",
+   "quote": "計畫執行期間為公告核定日之當月第一日起算至116年10月15日止"
+  },
+  {
+   "field": "executing_org",
+   "doc": "D1",
+   "quote": "執 行 單 位 ： 財團法人中衛發展中心"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "諮 詢 電 話 ： 0800-888-968"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "sbir1@admail.csd.org.tw"
+  },
+  {
+   "field": "documents.doc_version",
+   "doc": "D1",
+   "quote": "115 年 10 月 14 日核定版"
+  }
+ ],
+ "field_confidence": {
+  "application_period": "high",
+  "funding": "high",
+  "eligibility": "high",
+  "how_to_apply": "high",
+  "required_documents": "high",
+  "review": "medium",
+  "contacts": "high",
+  "timeline": "high"
+ },
+ "review_flags": [
+  "opens 取自中企署 API 公告日 20261014（須知未寫具體開始日）"
+ ],
+ "extracted_at": "2026-11-30T19:30:00+08:00"
+}

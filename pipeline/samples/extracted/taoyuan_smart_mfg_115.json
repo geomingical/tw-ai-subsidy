@@ -1,0 +1,249 @@
+{
+ "_doc_files": {
+  "D1": "docs/ty_smartmfg/公告.txt",
+  "D2": "docs/ty_smartmfg/列表標題.txt",
+  "D3": "docs/ty_smartmfg/整頁.txt"
+ },
+ "name": "115年桃園市中小企業智慧製造補助計畫",
+ "program_year_roc": 115,
+ "agency": "桃園市政府經濟發展局",
+ "parent_agency": "桃園市政府",
+ "executing_org": null,
+ "level": "地方",
+ "funding_type": "補助",
+ "ai_relevance": "AI為選項之一",
+ "themes": [
+  "製程技術",
+  "營運數位化",
+  "新產品/新技術開發",
+  "節能減碳"
+ ],
+ "summary": "稅籍或工廠登記在桃園的中小企業，導入至少 1 項數位工具或 AI 解決方案並實際落地，每家補助最高 30 萬元；Email 線上送件。",
+ "application_period": {
+  "opens": "2026-11-12",
+  "closes_at": "2027-01-21T17:00:00+08:00",
+  "rolling": false,
+  "until_budget_exhausted": false,
+  "deadline_basis": "Email送出時間",
+  "note": "資格審查採隨到隨審"
+ },
+ "funding": {
+  "max_per_case_ntd": 300000,
+  "unit": "每家",
+  "max_ratio_pct": null,
+  "self_funding_rule": null,
+  "tiers": [],
+  "payment": "期末驗收通過後憑發票一次撥付全額補助款"
+ },
+ "eligibility": {
+  "applicant_types": [
+   "中小企業",
+   "製造業"
+  ],
+  "registration": "國內依法設立商業/公司登記之中小企業優先",
+  "sme_definition": "實收資本額1億元以下或經常僱用員工未滿200人，符合其一",
+  "establishment_age": null,
+  "region": [
+   "桃園市"
+  ],
+  "industries": [],
+  "consortium": null,
+  "financial": "最近一年度淨值為正；3年內無欠繳稅捐",
+  "exclusions": [
+   "銀行拒絕往來戶",
+   "陸資投資企業",
+   "停權期間未滿",
+   "最近5年政府計畫重大違約"
+  ],
+  "other": [
+   "每1企業以申請1案為原則",
+   "執行期間不得採購或使用中國廠牌資通訊產品或服務"
+  ]
+ },
+ "how_to_apply": {
+  "channel": "Email",
+  "system_url": null,
+  "submission_address": "sophie.hsu@itri.org.tw",
+  "steps": [
+   "Email 寄送應備文件",
+   "資格審查（2個工作天內補件）",
+   "計畫評選（書審）",
+   "修正計畫書、簽約",
+   "期中書面/期末實地訪視",
+   "驗收後撥款"
+  ],
+  "requires_certificate": null
+ },
+ "required_documents": [
+  {
+   "name": "立案證明（公司/商業/工廠/有限合夥登記影本）",
+   "annex": null,
+   "note": "加蓋公司印鑑及負責人章"
+  },
+  {
+   "name": "最近一年度營所稅結算申報書封面與損益表、資產負債表，或114年度會計師簽證財報",
+   "annex": null,
+   "note": "115年新設以最近一期401/403"
+  },
+  {
+   "name": "受輔導意願書",
+   "annex": "附件一",
+   "note": null
+  },
+  {
+   "name": "個資同意書",
+   "annex": "附件二",
+   "note": null
+  },
+  {
+   "name": "提案計畫書PDF（15頁內）",
+   "annex": "附件三",
+   "note": "中文標楷體"
+  }
+ ],
+ "review": {
+  "stages": [
+   "資格審查（隨到隨審）",
+   "計畫評選（書審）"
+  ],
+  "criteria": [
+   "合理性30%",
+   "可行性30%",
+   "效益性40%"
+  ]
+ },
+ "timeline": {
+  "execution_period": "截止受理次日起可開始，最遲116年5月31日結束",
+  "briefings": [
+   "12/10、12/17 線上說明會"
+  ]
+ },
+ "contacts": [
+  {
+   "org": null,
+   "name": "許淑意",
+   "tel": "02-2543-2538#737",
+   "email": "sophie.hsu@itri.org.tw"
+  },
+  {
+   "org": null,
+   "name": "呂映昇",
+   "tel": "02-2543-2538#701",
+   "email": "anson.lu@itri.org.tw"
+  }
+ ],
+ "documents": [
+  {
+   "title": "附件三、提案計畫書格式",
+   "url": "https://ws.tycg.gov.tw/Download.ashx?...（附件三 pdf）",
+   "kind": "pdf",
+   "sha256": "69a4afe9400a10b86873d608c8a1b82c2a6b319f8dbebc374b444fc3d247ebd1",
+   "doc_version": "F2"
+  }
+ ],
+ "source_urls": [
+  "https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566"
+ ],
+ "evidence": [
+  {
+   "field": "application_period.closes_at",
+   "doc": "D1",
+   "quote": "即日起至 116年1月21日（四）17:00 截止受理提案"
+  },
+  {
+   "field": "application_period.opens",
+   "doc": "D2",
+   "quote": "自115年11月12日至116年1月21日止開放申請"
+  },
+  {
+   "field": "funding.max_per_case_ntd",
+   "doc": "D1",
+   "quote": "每家最高可申請之補助款額度，以新臺幣30萬元為上限"
+  },
+  {
+   "field": "funding.payment",
+   "doc": "D1",
+   "quote": "申請撥付全額補助款"
+  },
+  {
+   "field": "eligibility.region",
+   "doc": "D1",
+   "quote": "稅籍或工廠登記需登記於桃園市"
+  },
+  {
+   "field": "eligibility.sme_definition",
+   "doc": "D1",
+   "quote": "實收資本額在新臺幣 1 億元以下（含 1 億元） · 經常僱用員工人數未滿 200 人"
+  },
+  {
+   "field": "eligibility.financial",
+   "doc": "D1",
+   "quote": "最近一年度公司淨值（股東權益）為正值"
+  },
+  {
+   "field": "eligibility.exclusions",
+   "doc": "D1",
+   "quote": "屬陸資投資企業"
+  },
+  {
+   "field": "ai_relevance",
+   "doc": "D1",
+   "quote": "導入至少 1 （含）項以上數位工具或人工智慧 (AI) 解決方案"
+  },
+  {
+   "field": "how_to_apply.channel",
+   "doc": "D1",
+   "quote": "一律採線上送件。請寄至電子郵件信箱：sophie.hsu@itri.org.tw"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D1",
+   "quote": "提案計畫書 PDF 檔：格式如附件三。 ( 總頁數請勿超過 15 頁 )"
+  },
+  {
+   "field": "review.criteria",
+   "doc": "D1",
+   "quote": "合理性30%、可行性30%、效益性40%"
+  },
+  {
+   "field": "review.stages",
+   "doc": "D1",
+   "quote": "資格審查（採隨到隨審）"
+  },
+  {
+   "field": "timeline.execution_period",
+   "doc": "D1",
+   "quote": "計畫截止日不得逾 116年5月31日"
+  },
+  {
+   "field": "timeline.briefings",
+   "doc": "D2",
+   "quote": "12/10、12/17辦理線上說明會"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "02-2543-2538＃737許淑意"
+  },
+  {
+   "field": "documents",
+   "doc": "D3",
+   "quote": "上版日期：115-11-12"
+  }
+ ],
+ "field_confidence": {
+  "application_period": "high",
+  "funding": "high",
+  "eligibility": "high",
+  "how_to_apply": "high",
+  "required_documents": "high",
+  "contacts": "high",
+  "review": "high"
+ },
+ "review_flags": [
+  "公告未具名執行單位（聯絡信箱為 itri.org.tw，推測工研院，未寫入 executing_org）",
+  "未寫補助比例上限",
+  "說明會只有月/日，年份需由公告年推定"
+ ],
+ "extracted_at": "2026-11-30T19:30:00+08:00"
+}

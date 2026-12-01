@@ -1,0 +1,71 @@
+﻿agency,level,has_ai_program,programs_count,data_channel,source_url,notes
+內政部,中央（二級）,no,0,HTML（本部新聞／補助多為社會住宅、防災等）,https://www.moi.gov.tw/,搜尋「內政部 AI 補助 徵件 115 116」及找資金JSON，未找到對外之AI補助／獎勵徵件。不排除內部採購或防災科技委辦。
+外交部,中央（二級）,no,0,HTML,https://www.mofa.gov.tw/,同樣關鍵字＋找資金JSON，未找到AI補助徵件。
+國防部,中央（二級）,no,0,HTML（軍事採購為主）,https://www.mnd.gov.tw/,未找到對民間公開之AI補助徵件。可能有採購或軍工合作，不屬本清單定義的補助徵件。
+財政部,中央（二級）,no,0,HTML,https://www.mof.gov.tw/,未找到AI補助徵件。既有開放資料多為稅務／促參統計。
+教育部,中央（二級）,yes,4,HTML（本部新聞、計畫專網；未發現公開徵件API）,https://pads.moe.edu.tw/,已核對：AI前瞻教學創新計畫（115/12/1–116/2/28）、116年資訊科技AI素養強化中心學校甄選（至115/12/31）、創新典範資訊軟體人才培育（至115/11/9已截止，含生成式AI）、人文智慧AI人才淬鍊（至115/10/2已截止）。對象多為學校／教師，不是一般企業補助。
+法務部,中央（二級）,no,0,法規API（全國法規資料庫）＋HTML,https://www.moj.gov.tw/,未找到AI補助徵件。法規整包API可追補助辦法，但非徵件目錄。
+經濟部,中央（二級）,yes,0,所屬機關API／HTML／公報（見下列三級機關列）,https://www.moea.gov.tw/,本部本身較少直接徵件；AI相關補助主要由中企署、產發署、商業發展署、產業技術司辦理。本列programs_count不重複計算，請看所屬機關列。
+交通部,中央（二級）,no,0,HTML；標案可走採購開放資料／民間PCC API,https://www.motc.gov.tw/,搜尋見「交通領域人工智慧應用與法制架構發展計畫」屬政府採購且已決標（非對外補助）。未找到115-116年對民間之AI補助徵件。
+勞動部,中央（二級）,yes,1,HTML（在職訓練網ojt.wda.gov.tw）；勞動部另有開放資料API但非課程目錄即時API,https://ojt.wda.gov.tw/,產業人才投資方案開辦AI／生成式AI等在職課程補助。屬訓練費用補助，非常態單一截止的研發案。
+農業部,中央（二級）,yes,2,HTML（部網公告）；申請另有農業雲市集上傳，未發現完整公開API,https://www.moa.gov.tw/theme_data.php?id=10343&sub_theme=hot&theme=news,已核對：116年AI增能共創智慧農業2.0（收件至115/12/15，查核日仍開放）、115年農業AI賦能業界參與計畫。
+衛生福利部,中央（二級）,yes,2,HTML（部網補助公告專區＋說明書PDF）,https://www.mohw.gov.tw/cp-7407-88603-1.html,已核對：116年「智慧科技應用於住宿式長照機構照護之研究計畫」（至115/12/3 17:00，查核日仍開放）；另有115年次世代數位醫療平臺第二、三類AI中心補助（說明書在部網）。
+環境部,中央（二級）,yes,1,HTML（環境部新聞專區、各署補助公告專區）,https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883,已核對116年土水科研模場專案官方新聞：主題含「人工智慧決策與風險管理／AI導入」，構想書截至115/9/7，已截止。資源循環創新研發等其他補助未在本文確認以AI為必要標的。另有綠色成長基金（投資案，非AI專屬）。
+文化部,中央（二級）,unclear,0,HTML（文化部獎補助資訊網，查核日顯示數十項開放申請；未發現公開API）,https://grants.moc.gov.tw/Web/,獎補助網案件極多（語言、博物館、漫畫、數位傳播、虛擬製作等），本次未在官網本文核對到115-116年「以AI為徵件主題」的計畫。114年曾有藝術家進駐科技實驗室（含生成藝術）但已過期。需用獎補助網關鍵字再深查。
+數位發展部,中央（二級）,yes,0,行政院公報RSS／每日XML＋數產署新聞HTML；DIGITAL+列表不可靠,https://digiplus.adi.gov.tw/,實際徵件多由數位產業署辦理，見下「數位產業署」列。本部另有資料開放獎勵（公務敘獎，非企業補助）。
+運動部,中央（二級）,no,0,HTML（116年度各項補助資訊公告區）；找資金JSON有運動產業貸款,https://www.sports.gov.tw/CL/7888,114年9月9日新設二級部。已查看補助公告區抓取文本，未出現AI／人工智慧。找資金資料有「運動發展基金中小型運動產業貸款信用保證及利息補貼」（非AI專屬）。頁面可能為動態載入，標no是「本次未找到」，建議再人工開專區確認。
+國家發展委員會,中央（二級）,yes,2,HTML（部分頁2026-11-30回403）；找資金JSON可補目錄,https://www.ndc.gov.tw/nc_9469_39282,已記錄：AI+產業智慧共創實證計畫、強化創新創業國際鏈結補助（115年已截止）。直接抓取國發會部分頁面會403。
+國家科學及技術委員會,中央（二級）,yes,2,HTML（計畫徵求專區）；data.gov.tw 172177檔案主機不穩；學術專題另有線上系統,https://www.nstc.gov.tw/folksonomy/rfpDetail/24cc264b-3285-40e5-a0a4-edcf97c02c8f,已核對工程處116年學門主題式計畫「次世代AI資料中心之高性能電源轉換與系統管理技術」（至116/1/7）。另有經常性專題研究計畫（學術，含大量AI案，未逐筆列入）。IC設計攻頂等產業案見晶創辦公室。AI補助資料查詢服務集僅約3筆且下載失敗。
+大陸委員會,中央（二級）,no,0,HTML,https://www.mac.gov.tw/,搜尋「陸委會 AI 補助 徵件 115 116」及找資金JSON，未找到。
+金融監督管理委員會,中央（二級）,no,0,HTML,https://www.fsc.gov.tw/,未找到對民間之AI補助徵件。金融科技管理／沙盒屬監理，不是補助。
+海洋委員會,中央（二級）,unclear,0,HTML（海保署徵件須知PDF）,https://www.oca.gov.tw/,民間媒體稱116年藍旗／智慧海岸AI監測補助（至115/12/31、最高500萬），但查核日在海委會／海保署官網與公報檢索未能核到對應官方徵件頁，故不列入programs.csv。另有「海洋保育在地守護計畫」（115/10已收件，主題未確認含AI）。需再以官網深查。
+僑務委員會,中央（二級）,no,0,HTML；找資金JSON有僑商相關非AI項目,https://www.ocac.gov.tw/,找資金JSON有僑委會僑商處資金項目，內文未見以AI為標的。未找到AI補助徵件。
+國軍退除役官兵輔導委員會,中央（二級）,no,0,HTML,https://www.vac.gov.tw/lp-3288-1.html,找資金JSON有榮民創業貸款利息補貼，非AI專屬。未找到AI補助徵件。
+原住民族委員會,中央（二級）,no,0,HTML；找資金JSON有產業推升等一般案,https://www.cip.gov.tw/,未找到原民會自己主辦、以AI為標的之115-116年補助。產發署「原鄉產業智慧共榮計畫-AI應用技術輔導」由經濟部辦理，不計入本會。
+客家委員會,中央（二級）,unclear,0,HTML（客委會最新消息）,https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=eefd4161-a801-4b39-b3c0-c846f683e72a,已確認官方公告116年「客語推廣資訊系統類」等表件受理至115/10/31。二手資料稱重點方向含客語語言模型／AI語音，但本次所抓新聞頁本文未出現AI字樣，未將該案寫入programs.csv。另有HakkeGPT結合AI新聞（屬會內應用，不是對外補助要點本文）。
+行政院公共工程委員會,中央（二級）,no,0,採購開放資料檔＋民間pcc-api.openfun.app,https://web.pcc.gov.tw/,主責採購制度與標案資料，不是產業AI補助機關。
+行政院主計總處,中央（二級）,no,0,HTML／統計開放資料,https://www.dgbas.gov.tw/,未找到對外AI補助徵件。
+行政院人事行政總處,中央（二級）,no,0,HTML,https://www.dgpa.gov.tw/,未找到對外AI補助徵件。
+中央銀行,中央（二級）,no,0,HTML,https://www.cbc.gov.tw/,未找到對外AI補助徵件。
+國立故宮博物院,中央（二級）,no,0,HTML,https://www.npm.gov.tw/,搜尋「故宮 AI 補助 徵件 115 116」，未找到對民間之AI補助。可能有館內數位計畫或標案。
+中央選舉委員會,中央（二級，獨立機關）,no,0,HTML,https://www.cec.gov.tw/,未找到對外AI補助徵件。
+公平交易委員會,中央（二級，獨立機關）,no,0,HTML,https://www.ftc.gov.tw/,未找到對外AI補助徵件。
+國家通訊傳播委員會,中央（二級，獨立機關）,no,0,HTML,https://www.ncc.gov.tw/,未找到對外AI補助徵件。電信／傳播監理為主。
+核能安全委員會,中央（三級獨立機關）,no,0,HTML,https://www.nusc.gov.tw/,112年由原能會改制，相當中央三級獨立機關。未找到對外AI補助徵件。
+經濟部中小及新創企業署,中央（三級／所屬）,yes,8,官方JSON API（輔導資源／業務消息）＋HTML＋找資金JSON,https://www.sme.gov.tw/api/v1/rest/datastore/0800056476,最完整的官方API之一。已列入SBIR、跨域深科技（Agentic AI等，至115/12/7仍開放）、中小微AI輔導、智慧化經營、數位轉型、次世代新創、智慧雨林製造領域等。
+經濟部產業發展署,中央（三級／所屬）,yes,8,HTML（政府資訊公開、TIIP、CITD、雲市集、亞灣）；未發現完整徵件API,https://www.ida.gov.tw/,已列入TIIP製造業AI、智慧機械+AI、接班傳承AI、AI工具庫點數、研發轉型支持個案、CITD、原鄉產業AI輔導、亞灣製造業AI導入診斷等。
+經濟部商業發展署,中央（三級／所屬）,yes,2,HTML（smebiz／aishop申請系統）,https://www.smebiz.org.tw/project-tenacity_shop.php,已核對「提升商業服務業營運效能強化韌性計畫－單店導入」：補助導入智慧轉型／AI方案50%、上限10萬，受理至116/10/20或經費用罄（查核日仍開放）。另有智慧雨林商業服務領域（已截止）。同站另列多店升級、數據驅動、服務業AI人才培育，細節未全部核對。
+經濟部產業技術司,中央（三級／所屬）,yes,2,HTML（A+計畫網）,https://service.moea.gov.tw/EE514/tw/aiip/50.html,A+ AI應用躍昇（114年已截止）、領航企業研發深耕。查核日未見115/116年AI應用躍昇新公告。
+數位發展部數位產業署,中央（三級／所屬）,yes,6,行政院公報RSS／PDF＋moda新聞HTML＋DIGITAL+（列表會過期）,https://gazette.nat.gov.tw/egFront/mRss.do?action=volRss&termType=2,115年已核對多件DIGITAL+ AI案及加強投資AI新創、智慧雨林健康照護。追蹤應以公報／新聞為準。
+勞動部勞動力發展署,中央（三級／所屬）,yes,1,HTML（在職訓練網）,https://ojt.wda.gov.tw/,實際執行產業人才投資方案。計入勞動部列，本列count為對照用。
+教育部資訊及科技教育司／AI人才方舟,中央（三級／所屬）,yes,4,HTML（pads.moe.edu.tw、計畫專網）,https://pads.moe.edu.tw/,教育部AI相關徵件多由此推動。見教育部列。
+環境部環境管理署,中央（三級／所屬）,yes,1,HTML,https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883,土水科研模場構想書發文對象為環境管理署。
+中央研究院,中央（總統府所屬，非行政院）,unclear,0,HTML,https://www.sinica.edu.tw/,非行政院二級機關。本次搜尋未找到對外界企業公開的AI補助徵件；院內研究計畫不在本次逐筆盤點範圍。
+臺北市,地方,yes,1,HTML（產業發展獎勵補助計畫SITI網站）,https://industry-incentive.taipei/news_detail/497,已核對115年第2梯次主題式研發「AI創新應用」，每案200萬，收件至115/11/30；查核當日官網仍公告系統壅塞應變。一般研發／創業等SITI項目另有常態受理，但不計為AI專案數。北市未走一般地方型SBIR。
+新北市,地方,yes,1,HTML（經發局「新北產業AI化輔導」專頁）；經發局網站有企業服務專區,https://www.economic.ntpc.gov.tw/Custom/AITransformation,已核對「115年度新北產業AI化輔導計畫」官方頁：受輔導企業徵選已於115/10/2截止；每家最高補助4萬元（自籌50%）。計畫專頁 https://ntpc-ai.ntpc.gov.tw/ 。新北亦未走一般地方型SBIR。
+桃園市,地方,yes,1,HTML（經發局最新消息，頁面導覽可見RSS）,https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566,已核對「115年桃園市中小企業智慧製造補助計畫」：須導入至少1項數位工具或AI解決方案，每家最高30萬，受理至116/1/21 17:00（查核日仍開放）。另有地方型SBIR（二手稱AI為重點，本次未下載115年須知全文，不另計）。
+臺中市,地方,unclear,0,HTML（經發局、法規系統）,https://law.taichung.gov.tw/LawContent.aspx?id=GL003471,法規系統有「臺中市智慧機械軟體與AI軟體研發補助計畫」，但本次未找到115或116年官方受理公告（可見舊年須知）。另有115年地方型SBIR。需再盯經發局新年度公告。
+臺南市,地方,unclear,0,HTML（地方型SBIR網站）；找資金JSON有列,https://www.tainan-sbir.org.tw/index.aspx,有地方型SBIR及參展等一般產業補助。本次未核對115年須知是否明文將AI列為徵件主題。未找到獨立的「AI補助」計畫頁。
+高雄市,地方,unclear,0,HTML（經發局、青年局）；亞灣計畫由中央產發署辦理,https://eii.nat.gov.tw/asianewbayarea/news/2026051201/,有地方型SBIR、青年創業等。產發署「亞灣智慧科技產業推動計畫－在地製造業AI導入評估診斷輔導」在高雄執行，屬中央計畫（已列入產發署，須知頁為動態載入，截止日未從靜態HTML讀出）。本次未核到高雄市自辦、以AI為名的115-116年補助徵件頁。
+基隆市,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+新竹市,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+嘉義市,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+新竹縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+苗栗縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+彰化縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+南投縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+雲林縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+嘉義縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+屏東縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+宜蘭縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+花蓮縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://ydc.org.tw/zh-hant/activity/competition/4/,花蓮縣地方型SBIR出現在找資金JSON且名稱頁可連到青年發展中心。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+臺東縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+澎湖縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+金門縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+連江縣,地方,unclear,0,找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）,https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json,找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。
+資策會,準政府／執行單位,unclear,0,各委託計畫網站（執行中企署AI輔導、數產署等）,https://www.iii.org.tw/,常為中央計畫執行單位（例如中小微企業AI輔導、部分DIGITAL+），本身通常不是補助核定機關。未單列其自有AI補助。
+工業技術研究院,準政府／執行單位,unclear,0,HTML；亦執行桃園智慧製造、原鄉AI輔導等,https://www.itri.org.tw/,執行多項經濟部／地方政府輔導與補助作業（如桃園案收件信箱為工研院）。不是補助法規的主管機關。
+中衛發展中心（產業競爭力發展中心）,準政府／執行單位,unclear,0,HTML（assist.nat.gov.tw 輔導資源查詢／快訊）,https://assist.nat.gov.tw/,轉知並刊登產發署AI相關申請須知（如原鄉AI輔導），是很好的HTML彙整頻道，但非核定機關。舊IRIX平臺本次TLS失敗，不宜再依賴。
+文化內容策進院,準政府／執行單位,unclear,0,HTML（投資服務）,https://taicca.tw/funds/investment_service/detail/1,找資金JSON有「加強投資文化創意產業實施方案」（國發基金／文策院，投資案）。本次未核對到以AI為必要標的的補助徵件。
+行政院國家發展基金管理會,準政府／執行單位,unclear,0,HTML；透過各實施方案（加強投資AI新創由數產署執行）,https://www.ndf.gov.tw/,國發基金是投資工具。與AI較直接的是數產署「加強投資AI新創實施方案」（已列入數產署）。基金會本身未另找到公開AI補助徵件。
+生物技術開發中心／生策會,準政府／執行單位,unclear,0,未深查,https://www.dcb.org.tw/,本次僅作名錄登錄，未做完整官網搜索。生醫AI補助更可能出現在衛福部或國科會，待深查。

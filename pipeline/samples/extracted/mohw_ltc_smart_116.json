@@ -1,0 +1,199 @@
+{
+ "_doc_files": {
+  "D1": "docs/mohw_ltc/徵求說明.raw.txt",
+  "D2": "docs/mohw_ltc/公告頁.txt"
+ },
+ "name": "116年度「智慧科技應用於住宿式長照機構照護之研究計畫」補（捐）助科技發展計畫",
+ "program_year_roc": 116,
+ "agency": "衛生福利部（附屬醫療及社會福利機構管理會）",
+ "parent_agency": "衛生福利部",
+ "executing_org": null,
+ "level": "中央",
+ "funding_type": "補(捐)助研究",
+ "ai_relevance": "數位轉型含AI",
+ "themes": [
+  "智慧生理監測",
+  "巡房機器人",
+  "住宿式長照"
+ ],
+ "summary": "衛福部所屬醫療機構才可申請的研究補（捐）助：在住宿式長照機構導入智慧生理監測與巡房機器人並做實證評估；總經費 94.7 萬元，公文函送。一般企業不能申請。",
+ "application_period": {
+  "opens": "2026-11-27",
+  "closes_at": "2026-12-03T17:00:00+08:00",
+  "rolling": false,
+  "until_budget_exhausted": false,
+  "deadline_basis": "送達/收文",
+  "note": "公告頁：至115年12月3日下午5時（本部收文為憑）；說明書：自公告日起7日止(含假日)"
+ },
+ "funding": {
+  "max_per_case_ntd": 947000,
+  "unit": "本案總補助經費（含資本門45萬元）",
+  "max_ratio_pct": null,
+  "self_funding_rule": null,
+  "tiers": [],
+  "payment": "依契約分期撥付"
+ },
+ "eligibility": {
+  "applicant_types": [
+   "醫療機構(限所屬)"
+  ],
+  "registration": null,
+  "sme_definition": null,
+  "establishment_age": null,
+  "region": [
+   "全國"
+  ],
+  "industries": [
+   "醫療/長照"
+  ],
+  "consortium": null,
+  "financial": null,
+  "exclusions": [],
+  "other": [
+   "每一單位每一年度以補(捐)助一項為限",
+   "涉及人體研究須檢附倫理委員會核准或送審證明"
+  ]
+ },
+ "how_to_apply": {
+  "channel": "公文函送",
+  "system_url": null,
+  "submission_address": "台北市南港區忠孝東路六段488號9樓（衛生福利部）",
+  "steps": [
+   "依附錄一格式撰寫計畫書",
+   "公文函送計畫書一式5份＋Word電子檔",
+   "書面或會議審查（75分以上合格）",
+   "函知結果、簽約"
+  ],
+  "requires_certificate": null
+ },
+ "required_documents": [
+  {
+   "name": "計畫申請書（附錄一格式）一式五份",
+   "annex": "附錄一",
+   "note": null
+  },
+  {
+   "name": "Word 格式計畫書電子檔一份",
+   "annex": null,
+   "note": null
+  },
+  {
+   "name": "過去三年曾受衛福部委託或補助之計畫名稱（如適用）",
+   "annex": null,
+   "note": null
+  }
+ ],
+ "review": {
+  "stages": [
+   "書面或會議審查"
+  ],
+  "criteria": [
+   "符合徵求重點15",
+   "計畫可行性25",
+   "新穎及延續性20",
+   "組織專業執行能力20",
+   "經費編列合理性20"
+  ]
+ },
+ "timeline": {
+  "execution_period": "116年○月○日至116年12月31日止（說明書未填開始日）",
+  "briefings": []
+ },
+ "contacts": [
+  {
+   "org": "衛生福利部附屬醫療及社會福利機構管理會",
+   "name": "黃雅玲",
+   "tel": "(049)2332161#3305",
+   "email": "hm01127@mohw.gov.tw"
+  }
+ ],
+ "documents": [
+  {
+   "title": "116徵求說明書_智慧科技應用於住宿式長照機構照護之研究計畫",
+   "url": "https://www.mohw.gov.tw/dl-103696-b21b7618-090b-4197-b3d5-a8fa22d51c61.html",
+   "kind": "pdf",
+   "sha256": "1c448c547d1d3e40688ad28bc25bc900e8b2944cfb016280a9e02e28edd13d3f",
+   "doc_version": "中華民國115年○月（範本未填）"
+  }
+ ],
+ "source_urls": [
+  "https://www.mohw.gov.tw/cp-7407-88603-1.html"
+ ],
+ "evidence": [
+  {
+   "field": "application_period.closes_at",
+   "doc": "D2",
+   "quote": "申請期限：公告日起至115年12月3日下午5時止（本部收文為憑）"
+  },
+  {
+   "field": "application_period.note",
+   "doc": "D1",
+   "quote": "申請時間：自公告日起7日止(含假日)"
+  },
+  {
+   "field": "application_period.opens",
+   "doc": "D2",
+   "quote": "建檔日期： 115-11-27"
+  },
+  {
+   "field": "eligibility.applicant_types",
+   "doc": "D1",
+   "quote": "申請機構：衛生福利部所屬醫療機構"
+  },
+  {
+   "field": "funding.max_per_case_ntd",
+   "doc": "D1",
+   "quote": "本案總補助經費計新臺幣（以下同）94萬7,000元整(含資本門45萬元)"
+  },
+  {
+   "field": "how_to_apply",
+   "doc": "D1",
+   "quote": "計畫申請書一式五份及一份含word格式的計畫書電子檔"
+  },
+  {
+   "field": "how_to_apply.submission_address",
+   "doc": "D1",
+   "quote": "函送衛生福利部(台北市南港區忠孝東路六段488號9樓)提出申請"
+  },
+  {
+   "field": "how_to_apply.channel",
+   "doc": "D2",
+   "quote": "請申請單位以公文函送申請計畫書一式5份及電子檔1份"
+  },
+  {
+   "field": "review",
+   "doc": "D1",
+   "quote": "總平均分數達75分（含）以上之計畫為合格"
+  },
+  {
+   "field": "eligibility.other",
+   "doc": "D1",
+   "quote": "每一單位每一年度以補(捐)助一項為限"
+  },
+  {
+   "field": "timeline.execution_period",
+   "doc": "D1",
+   "quote": "計畫預計執行期限：116年○月○日至116年12月31日止"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "黃雅玲行政專員。（電話：(049)2332161#3305；電子郵件：hm01127@mohw.gov.tw）"
+  }
+ ],
+ "field_confidence": {
+  "application_period": "high",
+  "funding": "high",
+  "eligibility": "high",
+  "how_to_apply": "high",
+  "required_documents": "medium",
+  "timeline": "low",
+  "contacts": "high"
+ },
+ "review_flags": [
+  "說明書日期與執行開始日留有『○月○日』範本空白",
+  "截止日只在公告頁寫明，PDF 為相對日期（公告日起7日）",
+  "programs.csv 原記『對象為可函送之申請單位』，實際限衛福部所屬醫療機構，網站應標示『一般企業不適用』"
+ ],
+ "extracted_at": "2026-11-30T19:30:00+08:00"
+}

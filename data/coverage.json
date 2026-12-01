@@ -1,0 +1,1161 @@
+{
+  "verified_at": "2026-11-30",
+  "central_second_level": [
+    {
+      "agency": "內政部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML（本部新聞／補助多為社會住宅、防災等）",
+      "source_url": "https://www.moi.gov.tw/",
+      "notes": "搜尋「內政部 AI 補助 徵件 115 116」及找資金JSON，未找到對外之AI補助／獎勵徵件。不排除內部採購或防災科技委辦。"
+    },
+    {
+      "agency": "外交部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.mofa.gov.tw/",
+      "notes": "同樣關鍵字＋找資金JSON，未找到AI補助徵件。"
+    },
+    {
+      "agency": "國防部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML（軍事採購為主）",
+      "source_url": "https://www.mnd.gov.tw/",
+      "notes": "未找到對民間公開之AI補助徵件。可能有採購或軍工合作，不屬本清單定義的補助徵件。"
+    },
+    {
+      "agency": "財政部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.mof.gov.tw/",
+      "notes": "未找到AI補助徵件。既有開放資料多為稅務／促參統計。"
+    },
+    {
+      "agency": "教育部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 4,
+      "data_channel": "HTML（本部新聞、計畫專網；未發現公開徵件API）",
+      "source_url": "https://pads.moe.edu.tw/",
+      "notes": "已核對：AI前瞻教學創新計畫（115/12/1–116/2/28）、116年資訊科技AI素養強化中心學校甄選（至115/12/31）、創新典範資訊軟體人才培育（至115/11/9已截止，含生成式AI）、人文智慧AI人才淬鍊（至115/10/2已截止）。對象多為學校／教師，不是一般企業補助。"
+    },
+    {
+      "agency": "法務部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "法規API（全國法規資料庫）＋HTML",
+      "source_url": "https://www.moj.gov.tw/",
+      "notes": "未找到AI補助徵件。法規整包API可追補助辦法，但非徵件目錄。"
+    },
+    {
+      "agency": "經濟部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 0,
+      "data_channel": "所屬機關API／HTML／公報（見下列三級機關列）",
+      "source_url": "https://www.moea.gov.tw/",
+      "notes": "本部本身較少直接徵件；AI相關補助主要由中企署、產發署、商業發展署、產業技術司辦理。本列programs_count不重複計算，請看所屬機關列。"
+    },
+    {
+      "agency": "交通部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML；標案可走採購開放資料／民間PCC API",
+      "source_url": "https://www.motc.gov.tw/",
+      "notes": "搜尋見「交通領域人工智慧應用與法制架構發展計畫」屬政府採購且已決標（非對外補助）。未找到115-116年對民間之AI補助徵件。"
+    },
+    {
+      "agency": "勞動部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（在職訓練網ojt.wda.gov.tw）；勞動部另有開放資料API但非課程目錄即時API",
+      "source_url": "https://ojt.wda.gov.tw/",
+      "notes": "產業人才投資方案開辦AI／生成式AI等在職課程補助。屬訓練費用補助，非常態單一截止的研發案。"
+    },
+    {
+      "agency": "農業部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（部網公告）；申請另有農業雲市集上傳，未發現完整公開API",
+      "source_url": "https://www.moa.gov.tw/theme_data.php?id=10343&sub_theme=hot&theme=news",
+      "notes": "已核對：116年AI增能共創智慧農業2.0（收件至115/12/15，查核日仍開放）、115年農業AI賦能業界參與計畫。"
+    },
+    {
+      "agency": "衛生福利部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（部網補助公告專區＋說明書PDF）",
+      "source_url": "https://www.mohw.gov.tw/cp-7407-88603-1.html",
+      "notes": "已核對：116年「智慧科技應用於住宿式長照機構照護之研究計畫」（至115/12/3 17:00，查核日仍開放）；另有115年次世代數位醫療平臺第二、三類AI中心補助（說明書在部網）。"
+    },
+    {
+      "agency": "環境部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（環境部新聞專區、各署補助公告專區）",
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883",
+      "notes": "已核對116年土水科研模場專案官方新聞：主題含「人工智慧決策與風險管理／AI導入」，構想書截至115/9/7，已截止。資源循環創新研發等其他補助未在本文確認以AI為必要標的。另有綠色成長基金（投資案，非AI專屬）。"
+    },
+    {
+      "agency": "文化部",
+      "level": "中央（二級）",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（文化部獎補助資訊網，查核日顯示數十項開放申請；未發現公開API）",
+      "source_url": "https://grants.moc.gov.tw/Web/",
+      "notes": "獎補助網案件極多（語言、博物館、漫畫、數位傳播、虛擬製作等），本次未在官網本文核對到115-116年「以AI為徵件主題」的計畫。114年曾有藝術家進駐科技實驗室（含生成藝術）但已過期。需用獎補助網關鍵字再深查。"
+    },
+    {
+      "agency": "數位發展部",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 0,
+      "data_channel": "行政院公報RSS／每日XML＋數產署新聞HTML；DIGITAL+列表不可靠",
+      "source_url": "https://digiplus.adi.gov.tw/",
+      "notes": "實際徵件多由數位產業署辦理，見下「數位產業署」列。本部另有資料開放獎勵（公務敘獎，非企業補助）。"
+    },
+    {
+      "agency": "運動部",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML（116年度各項補助資訊公告區）；找資金JSON有運動產業貸款",
+      "source_url": "https://www.sports.gov.tw/CL/7888",
+      "notes": "114年9月9日新設二級部。已查看補助公告區抓取文本，未出現AI／人工智慧。找資金資料有「運動發展基金中小型運動產業貸款信用保證及利息補貼」（非AI專屬）。頁面可能為動態載入，標no是「本次未找到」，建議再人工開專區確認。"
+    },
+    {
+      "agency": "國家發展委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（部分頁2026-11-30回403）；找資金JSON可補目錄",
+      "source_url": "https://www.ndc.gov.tw/nc_9469_39282",
+      "notes": "已記錄：AI+產業智慧共創實證計畫、強化創新創業國際鏈結補助（115年已截止）。直接抓取國發會部分頁面會403。"
+    },
+    {
+      "agency": "國家科學及技術委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（計畫徵求專區）；data.gov.tw 172177檔案主機不穩；學術專題另有線上系統",
+      "source_url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/24cc264b-3285-40e5-a0a4-edcf97c02c8f",
+      "notes": "已核對工程處116年學門主題式計畫「次世代AI資料中心之高性能電源轉換與系統管理技術」（至116/1/7）。另有經常性專題研究計畫（學術，含大量AI案，未逐筆列入）。IC設計攻頂等產業案見晶創辦公室。AI補助資料查詢服務集僅約3筆且下載失敗。"
+    },
+    {
+      "agency": "大陸委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.mac.gov.tw/",
+      "notes": "搜尋「陸委會 AI 補助 徵件 115 116」及找資金JSON，未找到。"
+    },
+    {
+      "agency": "金融監督管理委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.fsc.gov.tw/",
+      "notes": "未找到對民間之AI補助徵件。金融科技管理／沙盒屬監理，不是補助。"
+    },
+    {
+      "agency": "海洋委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（海保署徵件須知PDF）",
+      "source_url": "https://www.oca.gov.tw/",
+      "notes": "民間媒體稱116年藍旗／智慧海岸AI監測補助（至115/12/31、最高500萬），但查核日在海委會／海保署官網與公報檢索未能核到對應官方徵件頁，故不列入programs.csv。另有「海洋保育在地守護計畫」（115/10已收件，主題未確認含AI）。需再以官網深查。"
+    },
+    {
+      "agency": "僑務委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML；找資金JSON有僑商相關非AI項目",
+      "source_url": "https://www.ocac.gov.tw/",
+      "notes": "找資金JSON有僑委會僑商處資金項目，內文未見以AI為標的。未找到AI補助徵件。"
+    },
+    {
+      "agency": "國軍退除役官兵輔導委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.vac.gov.tw/lp-3288-1.html",
+      "notes": "找資金JSON有榮民創業貸款利息補貼，非AI專屬。未找到AI補助徵件。"
+    },
+    {
+      "agency": "原住民族委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML；找資金JSON有產業推升等一般案",
+      "source_url": "https://www.cip.gov.tw/",
+      "notes": "未找到原民會自己主辦、以AI為標的之115-116年補助。產發署「原鄉產業智慧共榮計畫-AI應用技術輔導」由經濟部辦理，不計入本會。"
+    },
+    {
+      "agency": "客家委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（客委會最新消息）",
+      "source_url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=eefd4161-a801-4b39-b3c0-c846f683e72a",
+      "notes": "已確認官方公告116年「客語推廣資訊系統類」等表件受理至115/10/31。二手資料稱重點方向含客語語言模型／AI語音，但本次所抓新聞頁本文未出現AI字樣，未將該案寫入programs.csv。另有HakkeGPT結合AI新聞（屬會內應用，不是對外補助要點本文）。"
+    },
+    {
+      "agency": "行政院公共工程委員會",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "採購開放資料檔＋民間pcc-api.openfun.app",
+      "source_url": "https://web.pcc.gov.tw/",
+      "notes": "主責採購制度與標案資料，不是產業AI補助機關。"
+    },
+    {
+      "agency": "行政院主計總處",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML／統計開放資料",
+      "source_url": "https://www.dgbas.gov.tw/",
+      "notes": "未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "行政院人事行政總處",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.dgpa.gov.tw/",
+      "notes": "未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "中央銀行",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.cbc.gov.tw/",
+      "notes": "未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "國立故宮博物院",
+      "level": "中央（二級）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.npm.gov.tw/",
+      "notes": "搜尋「故宮 AI 補助 徵件 115 116」，未找到對民間之AI補助。可能有館內數位計畫或標案。"
+    },
+    {
+      "agency": "中央選舉委員會",
+      "level": "中央（二級，獨立機關）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.cec.gov.tw/",
+      "notes": "未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "公平交易委員會",
+      "level": "中央（二級，獨立機關）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.ftc.gov.tw/",
+      "notes": "未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "國家通訊傳播委員會",
+      "level": "中央（二級，獨立機關）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.ncc.gov.tw/",
+      "notes": "未找到對外AI補助徵件。電信／傳播監理為主。"
+    }
+  ],
+  "central_subagencies": [
+    {
+      "agency": "核能安全委員會",
+      "level": "中央（三級獨立機關）",
+      "has_ai_program": "no",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.nusc.gov.tw/",
+      "notes": "112年由原能會改制，相當中央三級獨立機關。未找到對外AI補助徵件。"
+    },
+    {
+      "agency": "經濟部中小及新創企業署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 8,
+      "data_channel": "官方JSON API（輔導資源／業務消息）＋HTML＋找資金JSON",
+      "source_url": "https://www.sme.gov.tw/api/v1/rest/datastore/0800056476",
+      "notes": "最完整的官方API之一。已列入SBIR、跨域深科技（Agentic AI等，至115/12/7仍開放）、中小微AI輔導、智慧化經營、數位轉型、次世代新創、智慧雨林製造領域等。"
+    },
+    {
+      "agency": "經濟部產業發展署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 8,
+      "data_channel": "HTML（政府資訊公開、TIIP、CITD、雲市集、亞灣）；未發現完整徵件API",
+      "source_url": "https://www.ida.gov.tw/",
+      "notes": "已列入TIIP製造業AI、智慧機械+AI、接班傳承AI、AI工具庫點數、研發轉型支持個案、CITD、原鄉產業AI輔導、亞灣製造業AI導入診斷等。"
+    },
+    {
+      "agency": "經濟部商業發展署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（smebiz／aishop申請系統）",
+      "source_url": "https://www.smebiz.org.tw/project-tenacity_shop.php",
+      "notes": "已核對「提升商業服務業營運效能強化韌性計畫－單店導入」：補助導入智慧轉型／AI方案50%、上限10萬，受理至116/10/20或經費用罄（查核日仍開放）。另有智慧雨林商業服務領域（已截止）。同站另列多店升級、數據驅動、服務業AI人才培育，細節未全部核對。"
+    },
+    {
+      "agency": "經濟部產業技術司",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 2,
+      "data_channel": "HTML（A+計畫網）",
+      "source_url": "https://service.moea.gov.tw/EE514/tw/aiip/50.html",
+      "notes": "A+ AI應用躍昇（114年已截止）、領航企業研發深耕。查核日未見115/116年AI應用躍昇新公告。"
+    },
+    {
+      "agency": "數位發展部數位產業署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 6,
+      "data_channel": "行政院公報RSS／PDF＋moda新聞HTML＋DIGITAL+（列表會過期）",
+      "source_url": "https://gazette.nat.gov.tw/egFront/mRss.do?action=volRss&termType=2",
+      "notes": "115年已核對多件DIGITAL+ AI案及加強投資AI新創、智慧雨林健康照護。追蹤應以公報／新聞為準。"
+    },
+    {
+      "agency": "勞動部勞動力發展署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（在職訓練網）",
+      "source_url": "https://ojt.wda.gov.tw/",
+      "notes": "實際執行產業人才投資方案。計入勞動部列，本列count為對照用。"
+    },
+    {
+      "agency": "教育部資訊及科技教育司／AI人才方舟",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 4,
+      "data_channel": "HTML（pads.moe.edu.tw、計畫專網）",
+      "source_url": "https://pads.moe.edu.tw/",
+      "notes": "教育部AI相關徵件多由此推動。見教育部列。"
+    },
+    {
+      "agency": "環境部環境管理署",
+      "level": "中央（三級／所屬）",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML",
+      "source_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883",
+      "notes": "土水科研模場構想書發文對象為環境管理署。"
+    }
+  ],
+  "other_bodies": [
+    {
+      "agency": "中央研究院",
+      "level": "中央（總統府所屬，非行政院）",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML",
+      "source_url": "https://www.sinica.edu.tw/",
+      "notes": "非行政院二級機關。本次搜尋未找到對外界企業公開的AI補助徵件；院內研究計畫不在本次逐筆盤點範圍。"
+    }
+  ],
+  "local_governments": [
+    {
+      "agency": "臺北市",
+      "level": "地方",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（產業發展獎勵補助計畫SITI網站）",
+      "source_url": "https://industry-incentive.taipei/news_detail/497",
+      "notes": "已核對115年第2梯次主題式研發「AI創新應用」，每案200萬，收件至115/11/30；查核當日官網仍公告系統壅塞應變。一般研發／創業等SITI項目另有常態受理，但不計為AI專案數。北市未走一般地方型SBIR。"
+    },
+    {
+      "agency": "新北市",
+      "level": "地方",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（經發局「新北產業AI化輔導」專頁）；經發局網站有企業服務專區",
+      "source_url": "https://www.economic.ntpc.gov.tw/Custom/AITransformation",
+      "notes": "已核對「115年度新北產業AI化輔導計畫」官方頁：受輔導企業徵選已於115/10/2截止；每家最高補助4萬元（自籌50%）。計畫專頁 https://ntpc-ai.ntpc.gov.tw/ 。新北亦未走一般地方型SBIR。"
+    },
+    {
+      "agency": "桃園市",
+      "level": "地方",
+      "has_ai_program": "yes",
+      "programs_count": 1,
+      "data_channel": "HTML（經發局最新消息，頁面導覽可見RSS）",
+      "source_url": "https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566",
+      "notes": "已核對「115年桃園市中小企業智慧製造補助計畫」：須導入至少1項數位工具或AI解決方案，每家最高30萬，受理至116/1/21 17:00（查核日仍開放）。另有地方型SBIR（二手稱AI為重點，本次未下載115年須知全文，不另計）。"
+    },
+    {
+      "agency": "臺中市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（經發局、法規系統）",
+      "source_url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003471",
+      "notes": "法規系統有「臺中市智慧機械軟體與AI軟體研發補助計畫」，但本次未找到115或116年官方受理公告（可見舊年須知）。另有115年地方型SBIR。需再盯經發局新年度公告。"
+    },
+    {
+      "agency": "臺南市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（地方型SBIR網站）；找資金JSON有列",
+      "source_url": "https://www.tainan-sbir.org.tw/index.aspx",
+      "notes": "有地方型SBIR及參展等一般產業補助。本次未核對115年須知是否明文將AI列為徵件主題。未找到獨立的「AI補助」計畫頁。"
+    },
+    {
+      "agency": "高雄市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（經發局、青年局）；亞灣計畫由中央產發署辦理",
+      "source_url": "https://eii.nat.gov.tw/asianewbayarea/news/2026051201/",
+      "notes": "有地方型SBIR、青年創業等。產發署「亞灣智慧科技產業推動計畫－在地製造業AI導入評估診斷輔導」在高雄執行，屬中央計畫（已列入產發署，須知頁為動態載入，截止日未從靜態HTML讀出）。本次未核到高雄市自辦、以AI為名的115-116年補助徵件頁。"
+    },
+    {
+      "agency": "基隆市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "新竹市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "嘉義市",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "新竹縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "苗栗縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "彰化縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "南投縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "雲林縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "嘉義縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "屏東縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "宜蘭縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "花蓮縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://ydc.org.tw/zh-hant/activity/competition/4/",
+      "notes": "花蓮縣地方型SBIR出現在找資金JSON且名稱頁可連到青年發展中心。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "臺東縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "澎湖縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "金門縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    },
+    {
+      "agency": "連江縣",
+      "level": "地方",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "找資金開放資料JSON＋各縣市經發／產業單位HTML（未逐縣下載115年須知）",
+      "source_url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "notes": "找資金JSON有列該縣「地方產業創新研發推動計畫（地方型SBIR）」。 地方型SBIR是一般創新研發補助，部分縣市可能把AI列為特色產業，但本次未逐一核對官方須知本文，故不列為已確認的AI專案。亦常見青年創業、參展等非AI補助。"
+    }
+  ],
+  "operators": [
+    {
+      "agency": "資策會",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "各委託計畫網站（執行中企署AI輔導、數產署等）",
+      "source_url": "https://www.iii.org.tw/",
+      "notes": "常為中央計畫執行單位（例如中小微企業AI輔導、部分DIGITAL+），本身通常不是補助核定機關。未單列其自有AI補助。"
+    },
+    {
+      "agency": "工業技術研究院",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML；亦執行桃園智慧製造、原鄉AI輔導等",
+      "source_url": "https://www.itri.org.tw/",
+      "notes": "執行多項經濟部／地方政府輔導與補助作業（如桃園案收件信箱為工研院）。不是補助法規的主管機關。"
+    },
+    {
+      "agency": "中衛發展中心（產業競爭力發展中心）",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（assist.nat.gov.tw 輔導資源查詢／快訊）",
+      "source_url": "https://assist.nat.gov.tw/",
+      "notes": "轉知並刊登產發署AI相關申請須知（如原鄉AI輔導），是很好的HTML彙整頻道，但非核定機關。舊IRIX平臺本次TLS失敗，不宜再依賴。"
+    },
+    {
+      "agency": "文化內容策進院",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML（投資服務）",
+      "source_url": "https://taicca.tw/funds/investment_service/detail/1",
+      "notes": "找資金JSON有「加強投資文化創意產業實施方案」（國發基金／文策院，投資案）。本次未核對到以AI為必要標的的補助徵件。"
+    },
+    {
+      "agency": "行政院國家發展基金管理會",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "HTML；透過各實施方案（加強投資AI新創由數產署執行）",
+      "source_url": "https://www.ndf.gov.tw/",
+      "notes": "國發基金是投資工具。與AI較直接的是數產署「加強投資AI新創實施方案」（已列入數產署）。基金會本身未另找到公開AI補助徵件。"
+    },
+    {
+      "agency": "生物技術開發中心／生策會",
+      "level": "準政府／執行單位",
+      "has_ai_program": "unclear",
+      "programs_count": 0,
+      "data_channel": "未深查",
+      "source_url": "https://www.dcb.org.tw/",
+      "notes": "本次僅作名錄登錄，未做完整官網搜索。生醫AI補助更可能出現在衛福部或國科會，待深查。"
+    }
+  ],
+  "bureau_summary": {
+    "rows": 360,
+    "yes": 31,
+    "no": 316,
+    "unclear": 13,
+    "by_county": [
+      {
+        "county": "臺北市",
+        "checked": 38,
+        "yes": 3,
+        "no": 35,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度臺北市產業發展獎勵補助計畫第2梯次主題式研發補助（徵件主題：AI創新應用）",
+            "bureau": "產業發展局／臺北市產業發展獎勵補助計畫（SITI）",
+            "program_id": "p-b186522d4d"
+          },
+          {
+            "name": "116年臺北智慧城市創新實證補助計畫",
+            "bureau": "資訊局",
+            "program_id": "p-3a288cc9ff"
+          },
+          {
+            "name": "115年度青年AI工具補助計畫",
+            "bureau": "青年局",
+            "program_id": "p-56cf3fe7f5"
+          }
+        ]
+      },
+      {
+        "county": "新北市",
+        "checked": 30,
+        "yes": 2,
+        "no": 28,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "新北產業AI化輔導計畫（受輔導企業導入補助）",
+            "bureau": "經濟發展局",
+            "program_id": "p-ac9c257adb"
+          },
+          {
+            "name": "新北市115學年度理解導向學習共同體計畫（鼓勵導入Gemini、NotebookLM等AI工具）",
+            "bureau": "教育局",
+            "program_id": "p-6cee27fac2"
+          }
+        ]
+      },
+      {
+        "county": "桃園市",
+        "checked": 30,
+        "yes": 3,
+        "no": 27,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年桃園市中小企業智慧製造補助計畫",
+            "bureau": "經濟發展局",
+            "program_id": "taoyuan-smart-mfg-115"
+          },
+          {
+            "name": "115年度桃園市地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟發展局",
+            "program_id": "p-7ecb30061b"
+          },
+          {
+            "name": "115年度AI好幫手─智慧協作工具徵選與應用計畫",
+            "bureau": "教育局",
+            "program_id": "p-30cf696dd3"
+          }
+        ]
+      },
+      {
+        "county": "基隆市",
+        "checked": 21,
+        "yes": 1,
+        "no": 20,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度基隆市政府地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "產業發展處",
+            "program_id": "p-a5baabd8b7"
+          }
+        ]
+      },
+      {
+        "county": "新竹市",
+        "checked": 24,
+        "yes": 2,
+        "no": 22,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年新竹市政府地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "產業發展處",
+            "program_id": "p-1dbea263aa"
+          },
+          {
+            "name": "新竹市青年發展中心115年度AI領航青年數位工具補助計畫",
+            "bureau": "青年發展中心",
+            "program_id": "p-f95dc050fe"
+          }
+        ]
+      },
+      {
+        "county": "新竹縣",
+        "checked": 23,
+        "yes": 1,
+        "no": 22,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度新竹縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "產業發展處",
+            "program_id": "p-aa31db532f"
+          }
+        ]
+      },
+      {
+        "county": "宜蘭縣",
+        "checked": 23,
+        "yes": 0,
+        "no": 22,
+        "unclear": 1,
+        "yes_programs": []
+      },
+      {
+        "county": "苗栗縣",
+        "checked": 12,
+        "yes": 2,
+        "no": 10,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度苗栗縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "工商發展處",
+            "program_id": "p-8355b9605b"
+          },
+          {
+            "name": "115年度苗栗縣特定對象青年AI數位職能提升計畫",
+            "bureau": "勞工及青年發展處",
+            "program_id": "p-1ab6c8b82f"
+          }
+        ]
+      },
+      {
+        "county": "臺中市",
+        "checked": 15,
+        "yes": 3,
+        "no": 11,
+        "unclear": 1,
+        "yes_programs": [
+          {
+            "name": "115年度臺中市地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟發展局",
+            "program_id": "p-3f2737a743"
+          },
+          {
+            "name": "臺中市智慧機械軟體與AI軟體研發補助計畫",
+            "bureau": "經濟發展局",
+            "program_id": "p-708b639542"
+          },
+          {
+            "name": "臺中市115年「中小學數位學習實施計畫」補助校園數位內容及教學軟體自購經費計畫",
+            "bureau": "教育局",
+            "program_id": "p-51d2190a04"
+          }
+        ]
+      },
+      {
+        "county": "彰化縣",
+        "checked": 13,
+        "yes": 2,
+        "no": 10,
+        "unclear": 1,
+        "yes_programs": [
+          {
+            "name": "115年度彰化縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟暨綠能發展處",
+            "program_id": "p-9daa6605c0"
+          },
+          {
+            "name": "彰化縣政府補助智慧農業設施",
+            "bureau": "農業處",
+            "program_id": "p-e109f9cf8a"
+          }
+        ]
+      },
+      {
+        "county": "南投縣",
+        "checked": 11,
+        "yes": 1,
+        "no": 8,
+        "unclear": 2,
+        "yes_programs": [
+          {
+            "name": "115年度南投縣政府地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "建設處",
+            "program_id": "p-ab86533884"
+          }
+        ]
+      },
+      {
+        "county": "雲林縣",
+        "checked": 11,
+        "yes": 1,
+        "no": 9,
+        "unclear": 1,
+        "yes_programs": [
+          {
+            "name": "115年雲林縣政府智慧農業創新事業補助計畫",
+            "bureau": "農業處",
+            "program_id": "p-9a4c5d1a06"
+          }
+        ]
+      },
+      {
+        "county": "嘉義市",
+        "checked": 12,
+        "yes": 0,
+        "no": 9,
+        "unclear": 3,
+        "yes_programs": []
+      },
+      {
+        "county": "嘉義縣",
+        "checked": 11,
+        "yes": 2,
+        "no": 9,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度嘉義縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟發展處",
+            "program_id": "p-73bffdfa1b"
+          },
+          {
+            "name": "115年度智慧農業設備補助計畫",
+            "bureau": "農業處",
+            "program_id": "p-5565bbcded"
+          }
+        ]
+      },
+      {
+        "county": "臺南市",
+        "checked": 18,
+        "yes": 2,
+        "no": 14,
+        "unclear": 2,
+        "yes_programs": [
+          {
+            "name": "115年度臺南市地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟發展局",
+            "program_id": "p-4318440816"
+          },
+          {
+            "name": "115年臺南市產業數位轉型應用計畫（數位技術導入補助）",
+            "bureau": "經濟發展局",
+            "program_id": "p-a214f958b1"
+          }
+        ]
+      },
+      {
+        "county": "高雄市",
+        "checked": 17,
+        "yes": 3,
+        "no": 14,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度高雄市政府地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "經濟發展局",
+            "program_id": "p-81071a6f8c"
+          },
+          {
+            "name": "115年高雄市政府農產業智慧農業補助計畫",
+            "bureau": "農業局",
+            "program_id": "p-7d21ced980"
+          },
+          {
+            "name": "115年度亞灣智慧科技產業推動計畫－推動在地製造業AI導入評估診斷輔導",
+            "bureau": "（非市府自辦）經濟部產業發展署／亞灣智慧科技創新園區",
+            "program_id": "p-1a08d5e521"
+          }
+        ]
+      },
+      {
+        "county": "屏東縣",
+        "checked": 14,
+        "yes": 1,
+        "no": 13,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年度屏東縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "城鄉發展處（115年主政地方型SBIR；經濟發展處預計116/1/1新設）",
+            "program_id": "p-cec6d42454"
+          }
+        ]
+      },
+      {
+        "county": "臺東縣",
+        "checked": 8,
+        "yes": 0,
+        "no": 8,
+        "unclear": 0,
+        "yes_programs": []
+      },
+      {
+        "county": "花蓮縣",
+        "checked": 13,
+        "yes": 1,
+        "no": 12,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年花蓮縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "青年發展中心（隸民政處；花蓮新創基地）",
+            "program_id": "p-3605fbea59"
+          }
+        ]
+      },
+      {
+        "county": "澎湖縣",
+        "checked": 6,
+        "yes": 0,
+        "no": 4,
+        "unclear": 2,
+        "yes_programs": []
+      },
+      {
+        "county": "金門縣",
+        "checked": 6,
+        "yes": 1,
+        "no": 5,
+        "unclear": 0,
+        "yes_programs": [
+          {
+            "name": "115年金門縣地方產業創新研發推動計畫（地方型SBIR）",
+            "bureau": "產業發展處",
+            "program_id": "p-1d65f8752a"
+          }
+        ]
+      },
+      {
+        "county": "連江縣",
+        "checked": 4,
+        "yes": 0,
+        "no": 4,
+        "unclear": 0,
+        "yes_programs": []
+      }
+    ]
+  },
+  "channels": [
+    {
+      "id": "sme_api_resources",
+      "name": "經濟部中小及新創企業署輔導資源",
+      "kind": "JSON API",
+      "url": "https://www.sme.gov.tw/api/v1/rest/datastore/0800056476",
+      "cadence": "工作日定期",
+      "note": "有資格摘要與窗口，截止日與金額多半不在欄位裡。"
+    },
+    {
+      "id": "sme_api_news",
+      "name": "經濟部中小及新創企業署業務消息",
+      "kind": "JSON API",
+      "url": "https://www.sme.gov.tw/api/v1/rest/datastore/2275",
+      "cadence": "工作日定期",
+      "note": "公告全文與附件。截止日需從內文判斷。"
+    },
+    {
+      "id": "startup_funding",
+      "name": "新創圓夢網找資金開放資料",
+      "kind": "JSON 檔",
+      "url": "https://startup.sme.gov.tw/home/upload/opendata/gov_funding_opendata.json",
+      "cadence": "工作日定期",
+      "note": "跨機關資金目錄。部分欄位是 HTML 片段，不是即時徵件 API。"
+    },
+    {
+      "id": "gazette_rss",
+      "name": "行政院公報 RSS",
+      "kind": "RSS",
+      "url": "https://gazette.nat.gov.tw/egFront/mRss.do?action=volRss&termType=2",
+      "cadence": "工作日",
+      "note": "部會正式公告。"
+    },
+    {
+      "id": "gazette_daily",
+      "name": "行政院公報每日開放資料",
+      "kind": "XML",
+      "url": "https://data.gov.tw/dataset/5959",
+      "cadence": "工作日 19:10（台北時間，公報於 18:30 更新後）",
+      "note": "每工作日 XML，另有 XML 加 PDF 壓縮檔。"
+    },
+    {
+      "id": "datagov_catalog",
+      "name": "政府資料開放平臺資料集目錄",
+      "kind": "CSV",
+      "url": "https://data.gov.tw/datasets/export/csv",
+      "cadence": "每週",
+      "note": "用來發現資料集，不能當成完整的補助徵件目錄。"
+    },
+    {
+      "id": "datagov_meta",
+      "name": "政府資料開放平臺詮釋資料",
+      "kind": "JSON API",
+      "url": "https://data.gov.tw/api/v2/rest/dataset/5959",
+      "cadence": "每日",
+      "note": "監看已知資料集是否更新。"
+    },
+    {
+      "id": "law_moj",
+      "name": "全國法規資料庫",
+      "kind": "JSON ZIP",
+      "url": "https://law.moj.gov.tw/api/ch/law/json",
+      "cadence": "定期",
+      "note": "補助辦法與作業要點整包，不是徵件時程。"
+    },
+    {
+      "id": "nstc_rfp",
+      "name": "國科會計畫徵求專區",
+      "kind": "HTML",
+      "url": "https://www.nstc.gov.tw/folksonomy/rfpList",
+      "cadence": "工作日",
+      "note": "學術主題式計畫。"
+    },
+    {
+      "id": "digiplus",
+      "name": "DIGITAL+ 計畫列表",
+      "kind": "HTML",
+      "url": "https://digiplus.adi.gov.tw/plan_table.html",
+      "cadence": "每週",
+      "note": "列表頁可能殘留舊年度。新案以行政院公報與數產署公告為準。"
+    },
+    {
+      "id": "moa_news",
+      "name": "農業部新聞專區",
+      "kind": "HTML",
+      "url": "https://www.moa.gov.tw/theme_list.php?theme=news&sub_theme=hot",
+      "cadence": "工作日",
+      "note": "智慧農業等徵件公告。"
+    },
+    {
+      "id": "mohw_notice",
+      "name": "衛生福利部補助公告",
+      "kind": "HTML",
+      "url": "https://www.mohw.gov.tw/lp-7407-1.html",
+      "cadence": "工作日",
+      "note": "研究補（捐）助與說明書 PDF。"
+    },
+    {
+      "id": "moe_news",
+      "name": "教育部新聞",
+      "kind": "HTML",
+      "url": "https://www.moe.gov.tw/News.aspx?n=4F8ED5441E33EA7B",
+      "cadence": "每日",
+      "note": "教育體系 AI 徵件。各司專網仍需另查。"
+    },
+    {
+      "id": "ty_edb",
+      "name": "桃園市政府經濟發展局最新消息",
+      "kind": "HTML",
+      "url": "https://edb.tycg.gov.tw/News.aspx?n=3749",
+      "cadence": "工作日",
+      "note": "地方產業補助公告。"
+    },
+    {
+      "id": "ntpc_edb",
+      "name": "新北市政府經濟發展局",
+      "kind": "HTML",
+      "url": "https://www.economic.ntpc.gov.tw/",
+      "cadence": "每日",
+      "note": "路徑名稱含 Api，內容仍是網頁。"
+    },
+    {
+      "id": "taipei_siti",
+      "name": "臺北市產業發展獎勵補助計畫",
+      "kind": "HTML",
+      "url": "https://industry-incentive.taipei/news",
+      "cadence": "工作日",
+      "note": "標題不一定寫出 AI，詳細頁需另看。"
+    },
+    {
+      "id": "ndc_news",
+      "name": "國家發展委員會",
+      "kind": "HTML",
+      "url": "https://www.ndc.gov.tw/",
+      "cadence": "工作日",
+      "note": "2026-11-30 直接抓取部分頁面回 403。目錄改靠找資金開放資料與公報。"
+    },
+    {
+      "id": "sbir_cross_download",
+      "name": "SBIR 跨域計畫下載專區",
+      "kind": "HTML",
+      "url": "https://sbir.sme.gov.tw/cross/download",
+      "cadence": "每日",
+      "note": "比對須知檔案雜湊。"
+    },
+    {
+      "id": "smebiz_download",
+      "name": "商業發展署下載專區",
+      "kind": "HTML",
+      "url": "https://www.smebiz.org.tw/download.php",
+      "cadence": "每日",
+      "note": "單店導入等須知改版時雜湊會變。"
+    },
+    {
+      "id": "siti_download",
+      "name": "臺北市 SITI 須知下載",
+      "kind": "HTML",
+      "url": "https://www.industry-incentive.taipei/download/7",
+      "cadence": "每日",
+      "note": "主題式研發須知。"
+    }
+  ]
+}

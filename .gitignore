@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env
+.env.local
+*.pyc
+__pycache__/
+pipeline/fetch-output/
+pipeline/review/
+pipeline/inbox/*.txt
+.DS_Store

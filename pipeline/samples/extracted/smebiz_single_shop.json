@@ -1,0 +1,232 @@
+{
+ "_doc_files": {
+  "D1": "docs/smebiz_shop/nid40_f1.raw.txt",
+  "D2": "docs/smebiz_shop/計畫頁.txt"
+ },
+ "name": "提升商業服務業營運效能強化韌性計畫－個案補助（單店導入）",
+ "program_year_roc": null,
+ "agency": "經濟部商業發展署",
+ "parent_agency": "經濟部",
+ "executing_org": "中華民國資訊軟體服務商業同業公會",
+ "level": "中央",
+ "funding_type": "補助",
+ "ai_relevance": "數位轉型含AI",
+ "themes": [
+  "智慧轉型方案訂閱",
+  "AI解決方案"
+ ],
+ "summary": "商業服務業店家導入『商業服務業智慧轉型專區』上架的方案（含 AI 解決方案），訂閱滿 6 個月、使用滿 3 個月後可請款；補助方案總額 50%、上限 10 萬元，每店一次。",
+ "application_period": {
+  "opens": "2026-04-20",
+  "closes_at": "2027-10-20T23:59:59+08:00",
+  "rolling": true,
+  "until_budget_exhausted": true,
+  "deadline_basis": "系統送出時間",
+  "note": "至116年10月20日或補助經費用罄止；截止時刻未載明"
+ },
+ "funding": {
+  "max_per_case_ntd": 100000,
+  "unit": "每店家（限1次）",
+  "max_ratio_pct": 50,
+  "self_funding_rule": null,
+  "tiers": [],
+  "payment": "使用方案滿3個月後向執行單位申請補助款"
+ },
+ "eligibility": {
+  "applicant_types": [
+   "商業服務業店家"
+  ],
+  "registration": "公司/商業/有限合夥登記，或無上述登記而有稅籍登記之營利事業（營業項目符合附件3）",
+  "sme_definition": null,
+  "establishment_age": null,
+  "region": [
+   "全國"
+  ],
+  "industries": [
+   "G批發及零售業",
+   "H運輸及倉儲業",
+   "I住宿及餐飲業",
+   "J出版影音及資通訊業",
+   "…（詳須知）"
+  ],
+  "consortium": null,
+  "financial": null,
+  "exclusions": [
+   "陸資企業",
+   "外國營利事業在臺分公司及本國企業分公司",
+   "歇業或停業"
+  ],
+  "other": [
+   "須受國際經貿局勢變動直接或間接影響",
+   "不得重複受本計畫個案補助或輔導"
+  ]
+ },
+ "how_to_apply": {
+  "channel": "線上系統",
+  "system_url": "https://aishop.smebiz.org.tw",
+  "submission_address": null,
+  "steps": [
+   "以統編註冊帳號（工商憑證IC卡或上傳負責人身分證驗證）",
+   "線上填申請書、聲明書、AI成熟度評估量表並上傳存摺",
+   "資格驗證通過後向服務提供者購買上架方案",
+   "使用滿3個月後申請補助款"
+  ],
+  "requires_certificate": "工商憑證IC卡（或改上傳負責人身分證影本）"
+ },
+ "required_documents": [
+  {
+   "name": "店家補助申請書",
+   "annex": "附件4",
+   "note": "線上填寫"
+  },
+  {
+   "name": "受國際經貿局勢變動影響聲明書",
+   "annex": "附件5",
+   "note": null
+  },
+  {
+   "name": "AI成熟度評估量表",
+   "annex": null,
+   "note": null
+  },
+  {
+   "name": "店家匯款帳戶存摺影本",
+   "annex": null,
+   "note": "以公司戶為主"
+  }
+ ],
+ "review": {
+  "stages": [
+   "資格驗證"
+  ],
+  "criteria": []
+ },
+ "timeline": {
+  "execution_period": null,
+  "briefings": []
+ },
+ "contacts": [
+  {
+   "org": "執行單位諮詢窗口（店家補助）",
+   "name": null,
+   "tel": "(02)7702-2252",
+   "email": null
+  },
+  {
+   "org": "中華民國資訊軟體服務商業同業公會",
+   "name": null,
+   "tel": "(02)2553-3988分機681",
+   "email": null
+  }
+ ],
+ "documents": [
+  {
+   "title": "個案補助申請須知-單店導入(115年10月)",
+   "url": "https://www.smebiz.org.tw/getfile.php?k=download&f=1&c=pZz4Hw8pZ5&nid=40",
+   "kind": "pdf",
+   "sha256": "5bc1c11e48fb8794c085dcfa0314cc3a889fe9e622e2c44cf6a3b85e1740fee3",
+   "doc_version": "115年10月修正"
+  },
+  {
+   "title": "個案補助申請須知-單店導入(公告版)(115年5月修正版)",
+   "url": "https://www.smebiz.org.tw/getfile.php?k=download&f=1&c=298IK1amLY&nid=36",
+   "kind": "pdf",
+   "sha256": "32a6cc2473ffe2545973f41b660b0de2a8a8485e9f56a2580f56bc98fb6039c7",
+   "doc_version": "115年5月修正（舊版）"
+  }
+ ],
+ "source_urls": [
+  "https://www.smebiz.org.tw/project-tenacity_shop.php",
+  "https://www.smebiz.org.tw/download.php"
+ ],
+ "evidence": [
+  {
+   "field": "application_period",
+   "doc": "D1",
+   "quote": "受理期間：115年4月20日起至116年10月20日或補助經費用罄止"
+  },
+  {
+   "field": "funding",
+   "doc": "D1",
+   "quote": "補助金額以方案總額之50%為上限，單一店家補助1次為限，補助金額上限為新臺幣10萬元"
+  },
+  {
+   "field": "funding.condition",
+   "doc": "D1",
+   "quote": "訂閱期間達6個月（含）以上"
+  },
+  {
+   "field": "funding.payment",
+   "doc": "D1",
+   "quote": "實際使用智慧轉型方案滿3個月後，由店家向執行單位申請補助款"
+  },
+  {
+   "field": "eligibility.registration",
+   "doc": "D1",
+   "quote": "依法辦理公司登記、商業登記、有限合夥登記，或無上述登記而有稅籍登記之營利事業"
+  },
+  {
+   "field": "eligibility.exclusions",
+   "doc": "D1",
+   "quote": "非為陸資企業、外國營利事業在臺設立之分公司及本國企業分公司"
+  },
+  {
+   "field": "eligibility.other",
+   "doc": "D1",
+   "quote": "受國際經貿局勢變動而受到直接或間接影響"
+  },
+  {
+   "field": "eligibility.industries",
+   "doc": "D1",
+   "quote": "G批發及零售業、H運輸及倉儲業、I住宿及餐飲業"
+  },
+  {
+   "field": "how_to_apply.system_url",
+   "doc": "D1",
+   "quote": "將資料上傳至本計畫店家申請管理系統（https://aishop.smebiz.org.tw）"
+  },
+  {
+   "field": "how_to_apply.requires_certificate",
+   "doc": "D1",
+   "quote": "1.工商憑證IC卡、2.上傳店家負責人身分證影本"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D1",
+   "quote": "店家補助申請書（附件4）、受國際經貿局勢變動影響聲明書（附件5）及AI成熟度評估量表"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "請洽執行單位諮詢窗口：(02)7702-2252"
+  },
+  {
+   "field": "executing_org",
+   "doc": "D1",
+   "quote": "執行單位：中華民國資訊軟體服務商業同業公會"
+  },
+  {
+   "field": "documents.doc_version",
+   "doc": "D1",
+   "quote": "中華民國115年10月修正"
+  },
+  {
+   "field": "ai_relevance",
+   "doc": "D2",
+   "quote": "包含現行以公告之第一梯AI解決方案"
+  }
+ ],
+ "field_confidence": {
+  "application_period": "high",
+  "funding": "high",
+  "eligibility": "high",
+  "how_to_apply": "high",
+  "required_documents": "high",
+  "contacts": "medium"
+ },
+ "review_flags": [
+  "下載專區同時有 115年5月 與 115年10月 兩版須知；版本 diff 顯示 10月版刪除『扣繳憑單』條款、移除『（暫定）』字樣（見 samples/version_diff_smebiz.json）",
+  "受理截止時刻未載明"
+ ],
+ "extracted_at": "2026-11-30T19:30:00+08:00"
+}

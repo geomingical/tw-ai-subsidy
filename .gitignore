@@ -10,3 +10,4 @@ pipeline/fetch-output/
 pipeline/review/
 pipeline/inbox/*.txt
 .DS_Store
+tsconfig.tsbuildinfo

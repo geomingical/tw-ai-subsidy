@@ -103,69 +103,74 @@ export function ChatWidget() {
   }
 
   return (
-    <>
+    <div data-chat>
       <button
         type="button"
-        className="seal-mark fixed bottom-5 right-5 z-40 rounded-full px-4 py-3 text-sm font-medium text-white shadow-card"
+        className="fixed bottom-[max(20px,env(safe-area-inset-bottom))] right-5 z-40 inline-flex h-11 items-center gap-2 rounded-full bg-slate px-5 text-[14px] font-medium tracking-[0.08em] text-cream transition-colors hover:bg-ink"
         aria-expanded={open}
         aria-controls={titleId}
         onClick={() => setOpen((value) => !value)}
       >
+        <span className={`dot ${open ? "bg-cream/60" : "bg-lemon"}`} aria-hidden="true" />
         {open ? "關閉問答" : "問補助"}
       </button>
       {open ? (
         <section
           role="dialog"
-          aria-modal="true"
+          aria-modal="false"
           aria-labelledby={titleId}
-          className="fixed inset-x-3 bottom-20 z-40 flex max-h-[min(720px,78vh)] flex-col overflow-hidden rounded-2xl border border-line bg-card shadow-card sm:inset-x-auto sm:right-5 sm:w-[420px]"
+          className="fixed inset-x-3 bottom-[calc(max(20px,env(safe-area-inset-bottom))+56px)] z-40 flex max-h-[min(640px,calc(100dvh-120px))] flex-col overflow-hidden rounded-[6px] border border-slate/25 bg-cream sm:inset-x-auto sm:right-5 sm:w-[400px]"
         >
-          <header className="border-b border-line px-4 py-3">
-            <h2 id={titleId} className="font-serif text-lg">
-              補助對照
+          <header className="border-b border-line px-5 pb-3 pt-4">
+            <h2 id={titleId} className="font-serif text-[18px] font-semibold text-ink">
+              問補助
             </h2>
-            <p className="text-xs leading-5 text-muted">只根據本站已查核清單回答，不會代替官方審核。</p>
+            <p className="text-[12.5px] leading-[1.6] text-muted">只根據本站已查核清單回答，不代替官方審核。</p>
           </header>
-          <div ref={scrollerRef} className="flex-1 space-y-3 overflow-y-auto px-4 py-4">
+          <div ref={scrollerRef} className="flex-1 space-y-3 overflow-y-auto px-5 py-4">
             {configured === false ? (
-              <div className="rounded-xl bg-paper px-3 py-3 text-sm leading-6 text-ink">
+              <div className="border-l-2 border-lemon bg-paper px-3 py-3 text-[13.5px] leading-[1.7] text-ink">
                 <p>問答還沒接上模型。</p>
                 <p className="mt-2">
-                  維護者要在 Vercel 設定 <code className="rounded bg-white px-1">GROQ_API_KEY</code> 或{" "}
-                  <code className="rounded bg-white px-1">OPENROUTER_API_KEY</code> 之後，這裡才會依清單回答。
+                  維護者需在 Vercel 設定 <code className="text-[12.5px]">GROQ_API_KEY</code> 或{" "}
+                  <code className="text-[12.5px]">OPENROUTER_API_KEY</code>，這裡才會依清單回答。
                 </p>
-                <p className="mt-2 text-muted">你現在仍可用目錄的搜尋與篩選。</p>
+                <p className="mt-2 text-muted">現在仍可用目錄的搜尋與篩選。</p>
               </div>
             ) : messages.length === 0 ? (
               <div>
-                <p className="text-sm leading-6 text-muted">用自己的情況描述即可，例如公司規模、縣市，或想導入的工具。</p>
-                <div className="mt-3 flex flex-wrap gap-2">
+                <p className="text-[13.5px] leading-[1.7] text-muted">描述你的情況即可，例如公司規模、縣市，或想導入的工具。</p>
+                <ul className="mt-3 border-t border-line">
                   {STARTERS.map((prompt) => (
-                    <button
-                      key={prompt}
-                      type="button"
-                      className="rounded-full border border-line bg-white px-3 py-1.5 text-left text-sm hover:border-ink/30"
-                      onClick={() => send(prompt)}
-                    >
-                      {prompt}
-                    </button>
+                    <li key={prompt} className="border-b border-line">
+                      <button
+                        type="button"
+                        className="flex w-full items-center justify-between py-2.5 text-left text-[14px] text-ink hover:text-terra"
+                        onClick={() => send(prompt)}
+                      >
+                        {prompt}
+                        <span aria-hidden="true" className="text-muted">
+                          →
+                        </span>
+                      </button>
+                    </li>
                   ))}
-                </div>
+                </ul>
               </div>
             ) : null}
             {messages.map((message, index) => (
               <div
                 key={`${message.role}-${index}`}
-                className={`rounded-xl px-3 py-2 ${message.role === "user" ? "ml-8 bg-ink text-paper" : "mr-4 bg-paper text-ink"}`}
+                className={`rounded-[6px] px-3.5 py-2.5 ${message.role === "user" ? "ml-10 bg-slate text-cream" : "mr-4 bg-paper text-ink"}`}
               >
-                {message.role === "assistant" ? <Markdown text={message.content} /> : <p className="text-sm leading-6">{message.content}</p>}
+                {message.role === "assistant" ? <Markdown text={message.content} /> : <p className="text-[14px] leading-[1.7]">{message.content}</p>}
               </div>
             ))}
-            {pending ? <p className="text-sm text-muted">正在對照已查核清單…</p> : null}
-            {error ? <p className="text-sm text-seal">{error}</p> : null}
+            {pending ? <p className="text-[13px] text-muted">正在對照已查核清單…</p> : null}
+            {error ? <p className="text-[13px] text-berry">{error}</p> : null}
           </div>
           <form
-            className="border-t border-line p-3"
+            className="border-t border-line px-4 pb-3 pt-3"
             onSubmit={(event) => {
               event.preventDefault();
               void send(draft);
@@ -182,21 +187,21 @@ export function ChatWidget() {
               rows={2}
               disabled={configured === false || pending}
               placeholder={configured === false ? "尚未設定模型金鑰" : "例如：我是桃園 5 人軟體新創，想做 AI 產品"}
-              className="w-full resize-none rounded-xl border border-line bg-white px-3 py-2 text-sm outline-none ring-seal/30 focus:ring-2 disabled:bg-paper"
+              className="w-full resize-none rounded-[4px] border border-slate/25 bg-cream px-3 py-2 text-[14px] leading-[1.6] outline-none placeholder:text-ash focus:border-slate disabled:bg-paper"
               onChange={(event) => setDraft(event.target.value)}
               onKeyDown={(event) => {
-                if (event.key === "Enter" && !event.shiftKey) {
+                if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) {
                   event.preventDefault();
                   void send(draft);
                 }
               }}
             />
-            <div className="mt-2 flex items-center justify-between text-xs text-muted">
+            <div className="mt-2 flex items-center justify-between gap-3 text-[12px] text-muted">
               <span>Enter 送出，Shift+Enter 換行</span>
               <button
                 type="submit"
                 disabled={configured === false || pending || draft.trim().length === 0}
-                className="rounded-full bg-ink px-3 py-1.5 text-sm text-paper disabled:opacity-40"
+                className="rounded-full bg-slate px-4 py-1.5 text-[13px] text-cream disabled:opacity-35"
               >
                 送出
               </button>
@@ -204,6 +209,6 @@ export function ChatWidget() {
           </form>
         </section>
       ) : null}
-    </>
+    </div>
   );
 }

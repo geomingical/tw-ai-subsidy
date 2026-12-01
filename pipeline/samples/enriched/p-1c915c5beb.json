@@ -1,0 +1,215 @@
+{
+ "id": "p-1c915c5beb",
+ "title": "115年度農業AI賦能業界參與計畫",
+ "fields": {
+  "executing_org": "財團法人農業科技研究院農業AI賦能推動小組",
+  "summary": "農業部補助農企業及農民團體，委託開發農業AI系統並推廣使用。計畫原則上為2年期：第一年只能編列委託勞務費，最高50萬元；第二年可編列委託勞務費及業務費，最高30萬元。若經審查認定1年內可完成，也可申請1年期，合計最高50萬元。補助款須低於當年度總經費50%。申請須寄送紙本，並上傳電子文件到農業雲市集，受理至2025年11月30日。",
+  "eligibility_summary": "申請人須為農企業或農民團體。農企業指依法登記、以農業生產或農業試驗研究為主的公司，公司淨值須為正值，且不得是銀行拒絕往來戶。農民團體指農會、漁會及農業合作社。開發的AI工具須上架至農業雲市集AI館。",
+  "amount_text": "第一年最高新臺幣50萬元；第二年最高新臺幣30萬元；1年期合計最高50萬元；補助款須小於當年度總經費50%",
+  "amount_unit": "每年度",
+  "self_funding_rule": "申請的配合款應小於公司實收資本額或財務證明，原則為年度補助款＜年度配合款≦實收資本額/財務證明。",
+  "deadline_text": "受理時間：即日起至一百一十四年十一月三十日止；若遇預算用罄，則停止辦理補助。",
+  "apply_url": "https://agdigi.atri.org.tw/Apply",
+  "applicant_labels": [
+   "農企業",
+   "農民團體"
+  ],
+  "themes": [
+   "農業AI",
+   "智慧農業",
+   "數位轉型",
+   "雲端應用工具"
+  ],
+  "amount_max_ntd": 500000,
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "2年期－第一年度（115年）",
+    "max_ntd": 500000,
+    "unit": "年度",
+    "condition": "只能編列委託勞務費，且限委託客製開發AI系統"
+   },
+   {
+    "label": "2年期－第二年度（116年）",
+    "max_ntd": 300000,
+    "unit": "年度",
+    "condition": "可編列委託勞務費及業務費，且限工具推廣用途"
+   },
+   {
+    "label": "1年期計畫",
+    "max_ntd": 500000,
+    "unit": "計畫",
+    "condition": "經審查認定1年內可完成系統開發與推廣；可編列委託勞務費及業務費"
+   }
+  ],
+  "opens_on": "2025-10-23",
+  "closes_on": "2025-11-30",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.moa.gov.tw/theme_data.php?id=9086&theme=publication"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "財團法人農業科技研究院農業AI賦能推動小組",
+   "eligibility": {
+    "applicant_types": [
+     "農企業",
+     "農民團體（農會、漁會、農業合作社）"
+    ],
+    "registration": "農企業須依法登記成立，且以農業生產或農業試驗研究為主要業務",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "農業"
+    ],
+    "consortium": null,
+    "financial": "公司淨值應為正值，以申請日前一年度會計師簽證查核報告或營利事業所得結算申報書為準；配合款應小於實收資本額",
+    "exclusions": [
+     "銀行拒絕往來戶",
+     "不得編列資本門費用"
+    ],
+    "other": [
+     "開發的AI系統架構或開發模板（含維護技服業者資訊）須上架至「農業雲市集AI館」",
+     "獲地方政府農業局處推薦者，在審查的應用擴散性項目酌予加分"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "紙本寄送，並上傳線上電子文件",
+    "system_url": "https://agdigi.atri.org.tw/Apply",
+    "submission_address": "100臺北市中正區愛國東路22號7樓 農業科技研究院 產業發展中心 農業AI賦能推動小組",
+    "steps": [
+     "依申請作業手冊附件八申請文件自我檢查表確認資料齊全",
+     "附件資料皆須加蓋申請單位及代表人章",
+     "將紙本申請資料寄送至農業AI賦能推動小組",
+     "至農業雲市集＞115年度農業AI賦能業界參與計畫＞我要申請，上傳電子文件"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "全程計畫構想書（word檔及pdf檔各1式）",
+     "annex": null,
+     "note": "雲端上傳"
+    },
+    {
+     "name": "應備資料",
+     "annex": null,
+     "note": "紙本及電子檔各1式；附件須加蓋申請單位及代表人章"
+    },
+    {
+     "name": "申請文件自我檢查表",
+     "annex": "附件八",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [],
+    "criteria": [
+     "應用擴散性（獲地方政府農業局處推薦者酌予加分）"
+    ]
+   },
+   "timeline": {
+    "execution_period": "原則上為2年期（第一年115年、第二年116年）；符合條件者可申請1年期",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "財團法人農業科技研究院農業AI賦能推動小組",
+     "name": "劉助理研究員",
+     "tel": "(02)8979-3467",
+     "email": null
+    },
+    {
+     "org": "財團法人農業科技研究院農業AI賦能推動小組",
+     "name": "王專員",
+     "tel": "(02)8979-3469",
+     "email": null
+    },
+    {
+     "org": "財團法人農業科技研究院農業AI賦能推動小組",
+     "name": "呂專員",
+     "tel": "(02)8979-3454",
+     "email": null
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "一、受理時間：即日起至一百一十四年十一月三十日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "第一年度僅得編列「委託勞務費」（限委託客製開發AI系統），以新臺幣50萬元為上限",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "本計畫補助款需小於當年度總經費50%",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "其公司淨值應為正值（依申請日前一年度會計師簽證之查核報告或營利事業所得結算申報書為準），且非屬銀行拒絕往來戶。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "將申請資料紙本寄送至「農業科技研究院 產業發展中心 農業AI賦能推動小組」（100臺北市中正區愛國東路22號7樓）",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "內含全程計畫構想書word檔及pdf檔各1式、應備資料各1式（網址https://agdigi.atri.org.tw/Apply）",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "計畫申請者倘獲地方政府農業局處推薦，酌予於審查重點之應用擴散性項目加分",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "本計畫以2年期為原則，資本門費用不得編列。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "財團法人農業科技研究院農業AI賦能推動小組(02)8979-3467劉助理研究員、(02)8979-3469王專員",
+     "doc": "D1"
+    },
+    {
+     "field": "executing_org",
+     "quote": "財團法人農業科技研究院農業AI賦能推動小組(02)8979-3467劉助理研究員",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "計畫預算金額須以立法院審議通過之法定預算為準，若遇預算用罄，則停止辦理補助。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "原文是115年度計畫公告（114年10月發布），受理期限2025-11-30已過",
+    "補助比例原文寫「需小於」當年度總經費50%，也就是不能剛好等於50%",
+    "D2 列表頁只有116年度「智慧農業生態系整合推動及國際布局輸出」業界參與計畫，那是另一個計畫；沒有找到本計畫116年度的新公告",
+    "申請作業手冊（含附件八及經費編列原則）未提供，應備資料明細無法完整列出",
+    "開始受理日取公告發文日114-10-23（原文寫「即日起」）"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "受理時間為即日起（2025-10-23）至2025-11-30；計畫原則上為2年期（115、116年）"
+  }
+ }
+}

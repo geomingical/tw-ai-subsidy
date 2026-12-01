@@ -1,0 +1,215 @@
+{
+ "id": "p-ac9c257adb",
+ "title": "115年度新北產業AI化輔導計畫",
+ "fields": {
+  "executing_org": "台灣智慧雲端服務股份有限公司",
+  "summary": "在新北市合法登記、有導入 AI 需求的企業可以申請成為受輔導企業。執行單位會派專案顧問提供 2 次諮詢輔導，並協助企業和 AI 服務供應商媒合。企業向供應商購買 AI 應用方案、完成導入並提交憑證後，可申請補助。補助和企業自籌各占 50%，每家最高 4 萬元（含稅），預計選出 75 家。申請方式是把申請表、個資同意書和切結書掃描後寄到 ntpcai@twcloud.ai。徵選已於 2026-10-02 截止。",
+  "eligibility_summary": "申請者須持有在新北市合法登記的經營證明，例如公司、商業、工廠或稅籍登記，或是經主辦單位核定的納管工廠、特定工廠。陸資企業、外國營利事業在臺分公司、政府機關及其附屬單位不能申請。最近 3 年內不得欠繳稅捐，也不得有環保、勞工、食安或身障權益方面情節重大的違規。",
+  "amount_text": "每家企業最高補助新臺幣 4 萬元（含稅），補助和自籌各占 50%；方案總經費超過 8 萬元時，最多撥付 4 萬元，差額由企業自付",
+  "amount_unit": "每家",
+  "amount_payment": "企業先向 AI 服務供應商付清方案全額，完成導入後，再附憑證向執行單位申請撥付補助款",
+  "self_funding_rule": "企業自籌款和計畫補助款各占 50%；方案總經費超過 8 萬元時，超出部分全由企業自籌",
+  "deadline_text": "受輔導企業申請作業：徵選已於115年10月2日截止。",
+  "applicant_labels": [
+   "受輔導企業",
+   "新北企業"
+  ],
+  "themes": [
+   "AI導入",
+   "數位轉型",
+   "企業輔導",
+   "導入補助"
+  ],
+  "amount_max_ntd": 40000,
+  "amount_ratio_pct": 50,
+  "closes_on": "2026-10-02",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.economic.ntpc.gov.tw/Custom/AITransformation"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "台灣智慧雲端服務股份有限公司",
+   "eligibility": {
+    "applicant_types": [
+     "公司（含分公司）",
+     "商號（含分支機構）",
+     "工廠",
+     "納管工廠",
+     "特定工廠"
+    ],
+    "registration": "須持有合法登記於新北市的經營證明文件，例如公司登記、商業登記、工廠登記、稅籍登記等",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "新北市"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": "最近 3 年內沒有欠繳應納稅捐",
+    "exclusions": [
+     "陸資企業",
+     "外國營利事業在臺設立的分公司",
+     "政府機關及其附屬單位",
+     "有環保、勞工、食品安全衛生或身心障礙者權益保障相關違規，且經目的事業主管機關認定情節重大者",
+     "所選方案和已獲其他政府計畫補助的項目相同或性質相同時，不重複補助"
+    ],
+    "other": [
+     "預計選出 75 家受補助企業"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "電子郵件",
+    "system_url": null,
+    "submission_address": "ntpcai@twcloud.ai",
+    "steps": [
+     "企業依規定填寫申請表和輔導需求",
+     "把申請資料掃描後，用電子郵件寄到 ntpcai@twcloud.ai",
+     "執行單位依申請書審查計畫",
+     "未通過者會收到電子郵件通知；通過者公告在主辦單位官方網站，並正式列為受輔導企業",
+     "執行單位派專業顧問，透過線上或實地訪談了解企業問題",
+     "顧問協助企業選定並導入合適的 AI 方案，和供應商完成簽約或採購"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "受輔導企業申請表",
+     "annex": "附件一",
+     "note": "需提供 word 檔和用印後的掃描 pdf 檔"
+    },
+    {
+     "name": "蒐集個人資料告知事項暨個人資料提供同意書",
+     "annex": "附件二",
+     "note": "由申請聯絡人簽署"
+    },
+    {
+     "name": "新北產業AI化輔導計畫切結書",
+     "annex": "附件三",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "執行單位審查計畫",
+     "通過者公告在主辦單位官方網站"
+    ],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": "專案輔導期間從正式公告錄取日起，到 2026-11-30 止",
+    "briefings": [
+     "新北產業AI化輔導計畫說明暨交流媒合會已於 2026-04-22 辦理"
+    ]
+   },
+   "contacts": [
+    {
+     "org": "台灣智慧雲端服務股份有限公司（執行單位）",
+     "name": null,
+     "tel": "(02)28987447 分機86542、86569、86568",
+     "email": "ntpcai@twcloud.ai"
+    },
+    {
+     "org": "新北市政府經濟發展局 工商企劃科",
+     "name": "林先生",
+     "tel": "(02)29603456 分機5549",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "AI服務供應商方案表（115年度新北產業AI化輔導計畫）",
+     "url": "https://www.economic.ntpc.gov.tw/Api/Upload/FileMap?id=b09eaa5f-683c-4c07-8a3b-7b1e8a6ee4cd",
+     "kind": "pdf",
+     "sha256": "8960eb8e1f52215b1748d6eada032d785cc5f2735bcb2aae17542615b044834f",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "並由台灣智慧雲端服務股份有限公司（下稱執行單位）負責執行",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "受輔導企業申請作業：徵選已於115年10月2日截止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "採受補助企業自籌款與計畫補助款各50%之原則，每家企業最高補助新台幣4萬元(含稅)。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "若方案總經費超過8萬元，本計畫最高撥付4萬元，剩餘差額由企業全額自籌。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "具有合法登記於新北市之經營證明文件，如公司登記（含分公司）、商業登記（含分支機構登記）、工廠登記、稅籍登記等",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "非為陸資企業或外國營利事業在臺設立之分公司。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "備妥下列資料，掃描後以電子郵件寄至ntpcai@twcloud.ai信箱。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "「附件一、受輔導企業申請表」，並提供word檔及用印掃描pdf檔。",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "審查通過者，公告於主辦單位官方網站，並正式列入本計畫受輔導企業。",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "期間自正式公告錄取日起至115年11月30日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "新北市政府經濟發展局 工商企劃科 林先生",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "電話：（02）28987447 分機86542、86569、86568",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "受輔導企業申請作業：徵選已於115年10月2日截止。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "high",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "原文沒有寫受理開始日，opens_on 留空",
+    "執行單位分機號碼前後不一致：D1 寫 86542、86569、86568，D2 寫 86542、86573",
+    "D8、D11、D15 的檔名標成新北市太陽光電申請情形，內容卻是桃園市智慧製造計畫文件和中企署個資同意書，跟本計畫無關，未採用",
+    "補助款請領時程原文寫「另以電子郵件通知」，沒有具體日期"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "AI 服務供應商徵選已於 2026-01-19 截止；受輔導企業徵選已於 2026-10-02 截止；專案輔導期間到 2026-11-30。"
+  }
+ }
+}

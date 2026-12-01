@@ -1,0 +1,265 @@
+{
+ "id": "p-f95dc050fe",
+ "title": "新竹市青年發展中心115年度AI領航青年數位工具補助計畫",
+ "fields": {
+  "executing_org": "新竹市青年發展中心",
+  "summary": "設籍新竹市、16至40歲（民國74年4月3日至99年4月2日出生）的青年，可申請補助AI軟體的訂閱費用，軟體須直接向官方購買。一般青年補助購買金額的50%，每人最多3,000元；特定對象及文化語言保存者補助90%，每人最多6,000元。購買期間為115年4月2日至10月31日。申請人須在新竹市數位申辦平台線上申請，月費制在購買後1個月內、年費制在2個月內提出，受理至115年11月30日或經費用罄為止。",
+  "eligibility_summary": "須設籍新竹市，年齡16歲(含)至40歲(含)。特定對象包括低收入戶、中低收入戶、獨力負擔家計者、身心障礙者、原住民、新住民等；文化語言保存者須持有族語、台語或客語能力認證。以下不予補助：中國大陸（含港澳）開發或營運的AI工具、經集合式平台或代購購買者、儲值／Credit／Token／API額度類服務、重複申請或已領本府其他單位相同補助者。每人每年最多補助一次。",
+  "amount_text": "一般青年：補助購買金額50%，每人上限新臺幣3,000元；特定對象及文化語言保存者：補助90%，每人上限6,000元。計畫總經費570萬元。",
+  "amount_unit": "每人",
+  "amount_payment": "審核核定後匯入申請人本人帳戶（須附存摺封面影本）",
+  "deadline_text": "115年4月2日起至115年11月30日、申請額滿或經費用罄止；月費制須於購買後一個月內、年費制須於購買後兩個月內申請",
+  "applicant_labels": [
+   "一般青年",
+   "特定對象",
+   "文化語言保存者",
+   "新竹市青年"
+  ],
+  "themes": [
+   "AI數位工具",
+   "青年數位轉型",
+   "軟體訂閱補助"
+  ],
+  "amount_max_ntd": 6000,
+  "amount_ratio_pct": 90,
+  "amount_tiers": [
+   {
+    "label": "一般青年",
+    "max_ntd": 3000,
+    "unit": "每人",
+    "condition": "補助購買金額之50%"
+   },
+   {
+    "label": "特定對象",
+    "max_ntd": 6000,
+    "unit": "每人",
+    "condition": "低收入戶或中低收入戶、獨立負擔家計者、身心障礙者、原住民、新住民及符合就業服務法第24條第1項各款者；補助購買金額之90%"
+   },
+   {
+    "label": "文化語言保存者",
+    "max_ntd": 6000,
+    "unit": "每人",
+    "condition": "具原住民族語言、臺灣台語或客語能力認證；補助購買金額之90%"
+   }
+  ],
+  "opens_on": "2026-04-02",
+  "closes_on": "2026-11-30",
+  "deadline_precision": "date",
+  "until_budget_exhausted": true,
+  "source_urls": [
+   "https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "新竹市青年發展中心",
+   "eligibility": {
+    "applicant_types": [
+     "一般青年",
+     "特定對象",
+     "文化語言保存者"
+    ],
+    "registration": "設籍新竹市（身分證須能辨識設籍新竹市）",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "新竹市"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "中國大陸（含港澳）地區開發或營運之AI工具，如CapCut、Kling、Meitu、Wink、WHEE、SenseAvatar、Manus",
+     "透過Poe.com、GoingBus等集合式AI平台或代購網站購買者",
+     "預付儲值、Credit、點數、Token或API額度等方式取得之服務",
+     "申請人沒有設籍新竹市",
+     "重複申請，或已領本市府其他單位相同補助",
+     "月費制超過購買日一個月、年費制超過購買日兩個月才申請",
+     "文件不實或不足，經通知10個工作日內未補件"
+    ],
+    "other": [
+     "年齡16歲(含)至40歲(含)（民國74年4月3日至民國99年4月2日出生）",
+     "購買日期限115年4月2日至115年10月31日",
+     "同一申請人每年最多補助一次（僅限購買一次AI軟體工具）",
+     "收據上的購買人資訊須與申請人一致；由法定代理人代付者須附切結書及親屬關係證明"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請（新竹市數位申辦平台：AI領航青年數位工具補助計畫申辦專區）",
+    "system_url": null,
+    "submission_address": null,
+    "steps": [
+     "登入新竹通",
+     "點選申請服務，以關鍵字查詢「AI」",
+     "點選「AI領航青年數位工具補助計畫申請」，再點選「線上申辦」",
+     "同意個資同意書，填寫申請人資料及購買明細",
+     "上傳身分證、購買憑證、換算臺幣及繳款憑證、身分證明、存摺封面及切結書"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "新竹市AI領航青年數位工具補助計畫申請表",
+     "annex": "附件一",
+     "note": "線上平台填寫"
+    },
+    {
+     "name": "身分證正反面照片",
+     "annex": null,
+     "note": "須能辨識設籍新竹市"
+    },
+    {
+     "name": "官方收據",
+     "annex": null,
+     "note": "須含訂閱人姓名或電子信箱、完整AI名稱、軟體公司名稱、訂閱日期、訂閱期間或續訂日期、原始費用、付款方式；月費制須逐月檢附"
+    },
+    {
+     "name": "換算臺幣及繳款憑證",
+     "annex": "附件一",
+     "note": "信用卡帳單、電信帳單、電子支付交易明細等"
+    },
+    {
+     "name": "存摺封面影本",
+     "annex": "附件二",
+     "note": "限申請人本人帳戶；非臺灣銀行、土地銀行帳戶須扣30元手續費"
+    },
+    {
+     "name": "特定對象身分證明及本土語言證照證明",
+     "annex": null,
+     "note": "限特定對象及文化語言保存者"
+    },
+    {
+     "name": "切結書",
+     "annex": "附件三",
+     "note": "申請人親筆簽名"
+    },
+    {
+     "name": "父母、配偶或法定代理人代為支付切結書",
+     "annex": "附件四",
+     "note": "由他人代付時須附，並檢附戶口名簿、戶籍謄本等身分關係證明"
+    }
+   ],
+   "review": {
+    "stages": [
+     "依申請序號審核",
+     "文件欠缺可補正者，須於10個工作天內補正",
+     "機關核定後依序核銷",
+     "得視需要查核實際購買情形"
+    ],
+    "criteria": [
+     "資格符合（設籍、年齡）",
+     "軟體屬可補助類別，且非中國（含港澳）產品",
+     "購買憑證真實，購買人與申請人一致",
+     "在購買後期限內提出申請"
+    ]
+   },
+   "timeline": {
+    "execution_period": "購買期間2026-04-02至2026-10-31；受理申請期間2026-04-02至2026-11-30",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "新竹市青年發展中心",
+     "name": null,
+     "tel": "03-522-0557",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "公告修正「新竹市青年發展中心115年度AI領航青年數位工具補助計畫」",
+     "url": "https://youthhsinchu.hccg.gov.tw/userfiles/files/115%E5%B9%B4%E5%BA%A6AI%E9%A0%98%E8%88%AA%E9%9D%92%E5%B9%B4%E6%95%B8%E4%BD%8D%E5%B7%A5%E5%85%B7%E8%A3%9C%E5%8A%A9%E8%A8%88%E7%95%AB%E5%85%AC%E5%91%8A%2020260817.pdf",
+     "kind": "pdf",
+     "sha256": "d2ab711738aa77aa769f2f8c190f29b2416c5a3d9f41b14679f63081c72fbf68",
+     "doc_version": "115年8月14日生效"
+    },
+    {
+     "title": "新竹市青年發展中心115年度AI領航青年數位工具補助計畫",
+     "url": "https://youthhsinchu.hccg.gov.tw/userfiles/files/%E6%96%B0%E7%AB%B9%E5%B8%82%E9%9D%92%E5%B9%B4%E7%99%BC%E5%B1%95%E4%B8%AD%E5%BF%83115%E5%B9%B4%E5%BA%A6AI%E9%A0%98%E8%88%AA%E9%9D%92%E5%B9%B4%E6%95%B8%E4%BD%8D%E5%B7%A5%E5%85%B7%E8%A3%9C%E5%8A%A9%E8%A8%88%E7%95%ABV4-7.pdf",
+     "kind": "pdf",
+     "sha256": "41b08a07c321570dd82c1d0d51a03805ea5efd061a62c36591466cc1b1e8a8e1",
+     "doc_version": "115年8月14日竹市青年字第1150002113號公告修正（V4-7）"
+    },
+    {
+     "title": "115年度AI領航青年數位工具補助計畫數位申請懶人包",
+     "url": "https://youthhsinchu.hccg.gov.tw/userfiles/files/2026AI%E9%A0%98%E8%88%AA%E9%9D%92%E5%B9%B4%E6%95%B8%E4%BD%8D%E5%B7%A5%E5%85%B7%E8%A3%9C%E5%8A%A9%E8%A8%88%E7%95%AB-%E6%95%B8%E4%BD%8D%E7%94%B3%E8%AB%8B%E6%87%B6%E4%BA%BA%E5%8C%85-3.pdf",
+     "kind": "pdf",
+     "sha256": "5125667a7f81d113818a3f56a4d82430ef248dc48362d2d0b0e16a38a407ca0e",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "新竹市青年發展中心（以下簡稱本中心）辦理",
+     "doc": "D3"
+    },
+    {
+     "field": "application_period",
+     "quote": "115年4月2日起至115年11月30日、申請額滿或經費用罄止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "補助購買金額之90%，每人補助上限6,000元。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "設籍新竹市16歲(含)至40歲(含)以下新竹市青年",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "至新竹市數位申辦平台進行線上申請(AI領航青年數位工具補助計畫申辦專區)",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "存摺封面影本(限申請人本人帳戶，供補助款匯入)(詳附件二)。",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "本中心受理申請後依申請序號審核，檢視所有申請文件及資訊符合申請資格或補件完成後",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "一、購買日期：自115年4月2日起至115年10月31日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "1.諮詢專線03-522-0557",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "[停止受理申請]AI領航青年數位工具補助計畫申請",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "required_documents": "high",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "申辦平台的網址未在原文中以文字出現，因此apply_url留空",
+    "受理申請期間寫115/4/2起，但修正後的線上申請自115/8/14起，開始日期有兩種說法",
+    "計畫書「陸、審核機制」寫購買後兩個月內申請，「捌、申請方式」則分為月費制一個月、年費制兩個月，內文不一致",
+    "公告頁標題已標示[停止受理申請]",
+    "目錄既有資料寫status closed、intake open，與原文不符，應改為closed",
+    "D2（新竹市青年發展中心115年度AI領航青年數位工具補助計畫）為掃描圖檔 PDF，已以 OCR 讀取，請以原檔為準",
+    "D4（新竹市青年發展中心115年度AI領航青年數位工具補助計畫懶人）為掃描圖檔 PDF，已以 OCR 讀取，請以原檔為準"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "線上系統受理時間",
+   "period_note": "購買期間為115/4/2至10/31；線上申請自115/8/14起，至115/11/30或經費用罄為止；每筆申請另受購買後1或2個月的時限限制"
+  }
+ }
+}

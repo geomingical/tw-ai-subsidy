@@ -1,0 +1,254 @@
+{
+ "id": "p-8355b9605b",
+ "title": "115年度苗栗縣地方產業創新研發推動計畫（地方型SBIR）",
+ "fields": {
+  "summary": "在苗栗縣設籍、符合中小企業認定標準的企業，可提出具「創新技術研發」或「創新服務」特質的研發計畫。每案補助上限新臺幣100萬元，補助款不得超過計畫總經費50%。符合優先輔導地方特色產業、中央鼓勵產業領域、青創或新創資格者，可酌予加分或提高補助。115年4月8日至6月10日受理，以郵寄或親送方式收件。",
+  "eligibility_summary": "須在苗栗縣設籍並符合中小企業認定標準（實收資本額1億元以下或經常僱用員工未滿200人），計畫執行場所須在縣內。須以本公司資格申請，同公司同年度限申請1案，三年內累計補助不得超過2案。排除條件包括重大違約、停權、欠稅、陸資、分公司，以及處於解散或停業狀態等。",
+  "amount_text": "每案補助上限新臺幣100萬元；申請補助之經費不得超過計畫總經費50%",
+  "amount_unit": "每案",
+  "amount_payment": "分2期撥付：簽約後撥付50%；結案報告審查通過後依決算核實撥付第2期",
+  "self_funding_rule": "自籌款原則上應小於公司實收資本額（補助款≦自籌款≦實收資本額）",
+  "deadline_text": "受理至115年6月10日止；郵寄以郵戳為憑，親送以本府行政處收文日為準，逾期不予受理",
+  "applicant_labels": [
+   "中小企業",
+   "廠商"
+  ],
+  "themes": [
+   "創新研發",
+   "創新服務",
+   "地方特色產業",
+   "中小企業"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_ratio_pct": 50,
+  "opens_on": "2026-04-08",
+  "closes_on": "2026-06-10",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=9707&s=946111"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小企業（依法辦理公司、有限合夥或商業登記）"
+    ],
+    "registration": "設籍於苗栗縣，且依法辦理公司、有限合夥或商業登記",
+    "sme_definition": "實收資本額或出資額在新臺幣一億元以下，或經常僱用員工數未滿二百人",
+    "establishment_age": null,
+    "region": [
+     "苗栗縣"
+    ],
+    "industries": [
+     "優先輔導：農產加工及智慧農業、金屬製品產業、文創產業、綠色能源及節能減塑相關環保產業",
+     "積極鼓勵：五大信賴產業、AI新十大建設、淨零轉型"
+    ],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "5年內曾有執行政府計畫或採購的重大違約紀錄",
+     "因執行政府計畫或採購受停權處分，且期間尚未屆滿",
+     "3年內有欠繳應納稅捐情事",
+     "本補助案件已依其他法令享有租稅優惠、獎勵或補助",
+     "最近3年嚴重違反環保、勞工、食安或身心障礙者權益保障法相關規定且情節重大",
+     "申請企業或其負責人最近3年有金融犯罪事實經判決確定",
+     "申請企業或其轉委託單位有陸資投資",
+     "本國設立及外國營利事業在臺設立之分公司",
+     "公司狀態為解散、撤銷、停業或歇業"
+    ],
+    "other": [
+     "計畫執行場所應在苗栗縣內",
+     "同公司（或同一負責人）同年度限申請1案",
+     "研究開發計畫期限以一年為限",
+     "三年內累計補助不得超過2案",
+     "補助款需求高於100萬元或屬先期研究計畫者不予受理，移請經濟部受理"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "郵寄或親送",
+    "system_url": null,
+    "submission_address": null,
+    "steps": [
+     "從工商發展處網站地方型SBIR專區下載申請須知及附件",
+     "備妥計畫書及資格審查文件，以郵寄或親送方式提出",
+     "出席委員會議進行簡報",
+     "核定後依審查會議決議修正計畫書，並在接獲核定通知後30日內修正完成，再依通知辦理簽約"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請計畫書",
+     "annex": "附件2",
+     "note": null
+    },
+    {
+     "name": "申請公文",
+     "annex": "附件3",
+     "note": null
+    },
+    {
+     "name": "商業登記或公司登記證明文件",
+     "annex": null,
+     "note": "影本須加蓋公司章及負責人章，並註明「與正本相符」"
+    },
+    {
+     "name": "國稅局開立之無欠稅證明文件",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "苗栗縣政府稅務局開立之無欠稅證明文件",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "申請企業及其負責人均非銀行拒絕往來戶證明文件",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "最近一期營利事業所得稅結算申報書（年度損益及稅額計算表）",
+     "annex": null,
+     "note": "新創未滿一年者以最近一期營業稅申報書替代"
+    },
+    {
+     "name": "最近一期投保單位人數資料表（含投保單位人員名冊）",
+     "annex": null,
+     "note": "未滿5人且未辦勞保者檢附聲明書（附件16）"
+    },
+    {
+     "name": "個人資料提供同意書",
+     "annex": "附件11",
+     "note": "參與計畫的所有人員各提供1份"
+    },
+    {
+     "name": "切結書",
+     "annex": "附件17",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "資格審查",
+     "委員會議簡報審查",
+     "審查結果函知；核定計畫報送經濟部中小及新創企業署審核後簽約",
+     "申復：接獲審查結果通知後20日內提出，每案限1次"
+    ],
+    "criteria": [
+     "計畫創新性（25%）",
+     "研發能力（20%）",
+     "實施方法、時程及計畫之可行性（15%）",
+     "人力、經費、使用設備等整體資源分配之合理性（15%）",
+     "預期成果與產業效益（15%）",
+     "其他鼓勵事項（5%）",
+     "五年內未獲本縣地方型SBIR計畫補助（5%）"
+    ]
+   },
+   "timeline": {
+    "execution_period": "2026-09-01至2027-06-30（計畫書格式所載，計10個月）",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "苗栗縣政府工商發展處（工商科）",
+     "name": "邱小姐",
+     "tel": "037-559885",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "115年度苗栗縣「地方產業創新研發推動計畫」(地方型SBIR)申請須知",
+     "url": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDE3L3JlbGZpbGUvMTQ3MjkvOTQ2MTExL2VlNmFiNTA5LTUzODEtNDlkNC05Mzc3LTEzODI0NjVkYTE0NC5wZGY%3d&n=MTE15bm05bqm5Zyw5pa555Si5qWt5Ym15paw56CU55m85o6o5YuV6KiI55WrKFNCSVIp55Sz6KuL6aCI55%2blLnBkZg%3d%3d",
+     "kind": "pdf",
+     "sha256": "73661ae195928a6ed8a58cad7b95877ccf27e6f0ebb946b53955eded62e01fe2",
+     "doc_version": "中華民國115年3月"
+    },
+    {
+     "title": "【附件2】計畫書（格式）",
+     "url": "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDE3L3JlbGZpbGUvMTQ3MjkvOTQ2MTExL2Q4ZGI0N2JiLTEwM2EtNDhiNi05NDViLTlmYmQ0MGQ5YzEzMS5kb2M%3d&n=6KiI55Wr5pu4KOagvOW8jykuZG9j",
+     "kind": "doc",
+     "sha256": "82484136cdb28b1489028d1836774437c43764ef7c0d2faaf7e1fd880cf7eec7",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "本年度計畫每案補助上限100萬元，受理期間：自公告日起至115年6月10日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "115 年 4 月 8 日至 115 年 6 月 10 日。",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "一、每案補助經費申請上限為新臺幣 100 萬元整，且申請補助之經費不得超",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "第 1 期：核定計畫簽約後，撥付補助款 50﹪金額補助款由申請單",
+     "doc": "D2"
+    },
+    {
+     "field": "eligibility",
+     "quote": "一、設籍於苗栗縣，符合「中小企業認定標準」之國內中小企業，即依法辦",
+     "doc": "D2"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "(收件方式：郵寄或親送；郵寄：以郵戳為憑；親送：以本府行政處收文日為準，逾期不予受理)",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "(五) 申請企業及其負責人均非銀行拒絕往來戶證明文件。",
+     "doc": "D2"
+    },
+    {
+     "field": "review",
+     "quote": "二、 各申請廠商應以計畫書內容準備簡報，並視需要補充其他資料，出席",
+     "doc": "D2"
+    },
+    {
+     "field": "timeline",
+     "quote": "計畫期間：自115年9月1日至116年6月30日止",
+     "doc": "D3"
+    },
+    {
+     "field": "contacts",
+     "quote": "七、如有相關問題，請洽詢工商發展處(工商科)承辦人：邱小姐，電話：037-559885。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "115 年 4 月 8 日至 115 年 6 月 10 日。",
+     "doc": "D2"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "起始日不一致：公告頁寫「自公告日起」，申請須知寫115年4月8日起；opens_on採用須知日期",
+    "計畫書格式（附件2）的申請文件清單只列8項，未含申請須知所列的切結書（附件17）及聲明書（附件16）",
+    "原文未載郵寄或親送的收件地址",
+    "執行期間取自計畫書格式，申請須知本文未載明"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "郵寄以郵戳為憑；親送以本府行政處收文日為準",
+   "period_note": "115年4月8日至6月10日受理（公告頁寫自公告日起）；查核日2026-12-01已過截止日"
+  }
+ }
+}

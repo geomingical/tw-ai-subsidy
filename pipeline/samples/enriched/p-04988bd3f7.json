@@ -1,0 +1,164 @@
+{
+ "id": "p-04988bd3f7",
+ "title": "教育部人文智慧AI人才淬鍊計畫（116–118年執行）",
+ "fields": {
+  "summary": "教育部辦理人文智慧AI人才淬鍊計畫，以人文AI（HAI）典範架構發展跨域課群。開放全國公私立大學校院（不含軍警校院）申請。每案通過審查最高補助400萬元，申請典範特色項目並通過者可再獲160萬元。申請期限至115年10月2日中午12點，須上傳線上平台完成申請，並繳交應備文件。",
+  "eligibility_summary": "申請對象為全國各公私立大學校院，不含軍警校院。原文未載明其他資格限制。",
+  "amount_text": "每案通過審查最高400萬元；申請典範特色項目並通過者，可額外獲160萬元",
+  "amount_unit": "每案",
+  "deadline_text": "即日起至115年10月2日(五)中午12點；補件期限至115年10月5日(一)中午12點",
+  "apply_url": "https://forms.gle/xMp7vEiATj4TX8jR9",
+  "applicant_labels": [
+   "全國各公私立大學校院"
+  ],
+  "themes": [
+   "人文AI",
+   "數位人文",
+   "跨域人才培育",
+   "高等教育課程"
+  ],
+  "amount_max_ntd": 4000000,
+  "amount_tiers": [
+   {
+    "label": "基本補助",
+    "max_ntd": 4000000,
+    "unit": "每案",
+    "condition": "通過審查"
+   },
+   {
+    "label": "典範特色項目加額",
+    "max_ntd": 1600000,
+    "unit": "每案",
+    "condition": "申請典範特色項目並通過"
+   }
+  ],
+  "closes_on": "2026-10-02",
+  "closes_at": "2026-10-02T12:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://sites.google.com/view/digihumanity/%E6%95%B8%E4%BD%8D%E4%BA%BA%E6%96%87%E5%8D%B0%E8%B7%A1/%E8%A8%88%E7%95%AB%E5%BE%B5%E4%BB%B6"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "全國各公私立大學校院"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "軍警校院"
+    ],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": "線上上傳平台（Google表單）",
+    "system_url": "https://forms.gle/xMp7vEiATj4TX8jR9",
+    "submission_address": null,
+    "steps": [
+     "於數位人文計畫網站完成線上申請，並上傳應備文件",
+     "上傳檔名格式為「學校_計畫主持人」",
+     "主辦方預計於10/2下班前完成檢核，回覆各校收件情形",
+     "補件期限至115年10月5日中午12點"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "課群計畫書",
+     "annex": "A",
+     "note": null
+    },
+    {
+     "name": "專案計畫書",
+     "annex": "B",
+     "note": null
+    },
+    {
+     "name": "計畫申請書附件1_課群總表",
+     "annex": "C",
+     "note": null
+    },
+    {
+     "name": "計畫申請書附件2_經費申請表",
+     "annex": "D",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": "2027-02-01至2029-01-31（116年2月1日至118年1月31日）",
+    "briefings": [
+     "徵件說明會與培力工作坊（線上，報名：forms.gle/fCva71aG2p7JdxSQ9；原文未載日期）"
+    ]
+   },
+   "contacts": [],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "即日起至115年10月2日(五)中午12點",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "。每案通過審查將獲最高400萬元補助，若申請典範特色項目通過，可額外獲160萬元補助。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "全國各公私立大學校院（不含軍警校院）",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "歡迎全國各大學校院自即日起至10月2日中午12點前至數位人文計畫網站完成線上申請及應備文件，共同推動",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "D計畫申請書附件2_經費申請表",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "」，計畫執行期程自116年2月1日至118年1月31日，開放全國公私立大學校院申請，並自即日起徵件。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "即日起至115年10月5日(一)中午12點",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "required_documents": "medium"
+   },
+   "review_flags": [
+    "公告頁將116/2/1–118/1/31標為「計畫申請期程」，但內文稱該期間為計畫執行期程，已歸入execution_period",
+    "頁面標示「徵件須知草案公告」，另列有發文正式版（20260828），但沒有提供須知全文，因此審查指標、經費編列原則、自籌規定都無法確認",
+    "應備文件只依公告頁的檔案名稱列出，沒有須知全文可確認完整清單",
+    "說明會沒有載明日期，只有報名與線上會議連結",
+    "D4（2024，數位人文跨域人才智慧領航計畫）及D5（2022）為往年徵件頁，未採用",
+    "原文沒有窗口聯絡資訊"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "線上平台上傳時間",
+   "period_note": "申請截止115年10月2日中午12點，補件截止115年10月5日中午12點；計畫執行期程116年2月1日至118年1月31日。"
+  }
+ }
+}

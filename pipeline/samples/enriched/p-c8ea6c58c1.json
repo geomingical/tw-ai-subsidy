@@ -1,0 +1,87 @@
+{
+ "id": "p-c8ea6c58c1",
+ "title": "產業人才投資方案（含AI／生成式AI等在職訓練補助）",
+ "fields": {
+  "summary": "產業人才投資方案的課程在勞動部勞動力發展署在職訓練網上報名。116 年度起，各班次的開放報名時間從原本每天統一中午 12 時，改為每天 4 個時段分流開放，分別是 12:00、12:30、13:00、13:30。想參加的民眾要留意各班次公告的開放報名日期和時間，並在指定時段上網報名。原文沒有寫補助比例和補助金額。",
+  "deadline_text": "依各班次公告之開放報名日期及時間；116年度起每日分4個時段（12:00、12:30、13:00、13:30）分流開放報名",
+  "apply_url": "https://ojt.wda.gov.tw/",
+  "themes": [
+   "在職訓練",
+   "產業人才投資方案",
+   "課程報名"
+  ],
+  "source_urls": [
+   "https://ojt.wda.gov.tw/"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": "線上報名（在職訓練網）",
+    "system_url": "https://ojt.wda.gov.tw/",
+    "submission_address": null,
+    "steps": [
+     "在在職訓練網查詢課程",
+     "確認各班次公告的開放報名日期和時間",
+     "在指定時段（12:00、12:30、13:00、13:30 之一）上在職訓練網報名"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "how_to_apply",
+     "quote": "有意參加訓練課程之民眾，於查詢課程與報名前，請留意各班次公告之開放報名日期及時間，並依指定時段至在職訓練網進行報名。",
+     "doc": "D2"
+    },
+    {
+     "field": "application_period",
+     "quote": "自116年度起，各班次開放報名時間將由原訂每日統一中午12時，調整為每日4個時段分流開放。",
+     "doc": "D2"
+    },
+    {
+     "field": "status",
+     "quote": "116年度產業人才投資方案各班次開放報名時間由每日統一中午12點調整為每日4個時段分流開放",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "how_to_apply": "medium"
+   },
+   "review_flags": [
+    "原文只有入口首頁、報名新制消息和公告列表，沒有補助要點或簡章內容，所以補助比例、三年累計上限和申請資格都無法從原文抽取",
+    "計畫公告列表最新一則是 113/12/31 修正的「產業人才投資方案補助要點」，自 114 年 1 月 1 日起生效，原文沒有附上要點內容",
+    "D4 是台灣就業通的會員登入頁，和本計畫無關，客服電話沒有當作計畫聯絡窗口",
+    "D2 附件「116年度產業人才投資方案課程報名分流機制QA」沒有轉成文字",
+    "原文沒有單一的計畫截止日，報名依各班次公告的時間進行"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "116 年度起，各班次每天在 12:00、12:30、13:00、13:30 四個時段分流開放報名，實際報名日期以各班次公告為準。"
+  }
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "id": "p-4318440816",
+ "title": "115年度臺南市地方產業創新研發推動計畫（地方型SBIR）",
+ "fields": {
+  "summary": "臺南市政府經濟發展局辦理115年臺南市地方型SBIR，歡迎設籍臺南市的中小企業申請。補助分三種：最高100萬元，共同研發200萬元，主題式聯盟500萬元。收件時間為3/20至5/5中午12點前，只受理線上申請（https://sbirtn.org.tw），申請文件分個別與共同研發、主題式聯盟兩類，可在公告頁下載。",
+  "eligibility_summary": "公告頁只寫申請對象為設籍於臺南市的中小企業主。其他詳細資格與排除條件應在申請文件壓縮檔中，原文沒有列出。",
+  "amount_text": "最高補助100萬元；共同研發200萬元；主題式聯盟500萬元",
+  "amount_unit": "每案",
+  "deadline_text": "收件時間自3/20（五）~5/5（二）中午12點前截止",
+  "apply_url": "https://sbirtn.org.tw",
+  "applicant_labels": [
+   "設籍於臺南市的中小企業"
+  ],
+  "themes": [
+   "地方型SBIR",
+   "產業創新研發",
+   "主題式聯盟"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_tiers": [
+   {
+    "label": "一般（最高補助）",
+    "max_ntd": 1000000,
+    "unit": "每案",
+    "condition": null
+   },
+   {
+    "label": "共同研發",
+    "max_ntd": 2000000,
+    "unit": "每案",
+    "condition": null
+   },
+   {
+    "label": "主題式聯盟",
+    "max_ntd": 5000000,
+    "unit": "每案",
+    "condition": null
+   }
+  ],
+  "opens_on": "2026-03-20",
+  "closes_on": "2026-05-05",
+  "closes_at": "2026-05-05T12:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://economic.tainan.gov.tw/news_content.aspx?n=5153&s=8808214"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小企業"
+    ],
+    "registration": "設籍於臺南市",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "臺南市"
+    ],
+    "industries": [],
+    "consortium": "另有共同研發、主題式聯盟兩種申請類別",
+    "financial": null,
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://sbirtn.org.tw",
+    "submission_address": null,
+    "steps": [
+     "3/20起在 https://sbirtn.org.tw 註冊",
+     "在線上系統提出申請，5/5中午12點前送件"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "臺南市政府地方型SBIR推動計畫辦公室",
+     "name": "王小姐",
+     "tel": "06-3847071",
+     "email": "Tainan_sbir@itri.org.tw"
+    },
+    {
+     "org": "臺南市政府地方型SBIR推動計畫辦公室",
+     "name": "陳小姐",
+     "tel": "06-3847238",
+     "email": "Tainan_sbir@itri.org.tw"
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "收件時間自3/20（五）~5/5（二）中午12點前截止，敬請把握時間投件!",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "最高補助100萬．共同研發200萬，主題式聯盟500萬",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "歡迎設籍於臺南市的中小企業主踴躍提出申請",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "申請網址(只受理線上申請，3/20起開放註冊)：https://sbirtn.org.tw",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "電話：王小姐 06-3847071、陳小姐 06-3847238",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "收件時間自3/20（五）~5/5（二）中午12點前截止，敬請把握時間投件!",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "funding": "medium",
+    "eligibility": "low",
+    "how_to_apply": "high",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "公告頁的收件日期只寫月日，年份是依標題「115年」換算成2026年",
+    "原文沒有寫補助比例、自籌款、撥款方式；申請須知在zip附件中，沒有提供原文",
+    "共同研發和主題式聯盟的金額是「每案」還是「每家」，原文沒有說明",
+    "沒有列出應繳文件清單（在附件zip中）",
+    "D2 到 D9 與本計畫無關；原文中沒有看到116年度的徵件公告"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間",
+   "period_note": "3/20起開放註冊，5/5中午12點前截止，只受理線上申請"
+  }
+ }
+}

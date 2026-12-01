@@ -1,0 +1,342 @@
+{
+ "id": "p-6185f5a513",
+ "title": "小型企業創新研發計畫（SBIR）",
+ "fields": {
+  "executing_org": "財團法人中衛發展中心",
+  "summary": "國內依法登記的中小企業可以申請研發補助，分為先期研究（Phase 1）、研究開發（Phase 2）、加值應用（Phase 2+）三個階段，可個別申請或3家以上組聯盟申請。個別申請上限：Phase 1每案150萬元，Phase 2兩年1,200萬元，Phase 2+為600萬元。聯盟申請最高3,000萬元。補助款不超過總經費50%。全年隨到隨受理，一律線上申請，經計畫審查會議及決審會議後由中企署核定。",
+  "eligibility_summary": "須為國內依法登記，且實收資本額或出資額在1億元以下，或經常僱用員工未滿200人的公司、有限合夥或商業登記。有以下情形者不得申請：5年內曾有重大違約、停權期間尚未屆滿、3年內欠稅、有陸資投資、屬分公司、公司已解散或停業、負責人有金融犯罪判決確定等。計畫執行場所須在我國管轄區域內。",
+  "amount_text": "個別申請：Phase 1每案150萬元；Phase 2每年不超過600萬元，2年全程不超過1,200萬元；Phase 2+每案600萬元。聯盟申請：Phase 2最高3,000萬元，Phase 2+最高2,500萬元。補助款不得超過計畫總經費50%。",
+  "amount_unit": "每案",
+  "amount_payment": "未提供履約保證金者：期程未超過9個月分2期撥付；超過9個月則先預留補助款15%作為尾款，其餘每半年撥1期。簽約時檢附與政府補助款等額的履約保證金（書）者，簽約後一次全額撥付。",
+  "self_funding_rule": "補助款≦自籌款≦實收資本額；自籌款大於實收資本額時，須提出適度的財務規劃證明。",
+  "deadline_text": "本計畫採隨到隨受理（全年全天受理）",
+  "apply_url": "https://www.sbir.org.tw",
+  "applicant_labels": [
+   "中小企業",
+   "研發聯盟"
+  ],
+  "themes": [
+   "創新研發",
+   "技術創新",
+   "創新服務",
+   "產業升級"
+  ],
+  "amount_max_ntd": 30000000,
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "個別申請 Phase 1",
+    "max_ntd": 1500000,
+    "unit": "每案",
+    "condition": "計畫期程6個月"
+   },
+   {
+    "label": "個別申請 Phase 2",
+    "max_ntd": 12000000,
+    "unit": "每案",
+    "condition": "每年不超過600萬元，以2年為全程；依執行月數按比例遞減"
+   },
+   {
+    "label": "個別申請 Phase 2+",
+    "max_ntd": 6000000,
+    "unit": "每案",
+    "condition": "期程6個月以上，以1年為限"
+   },
+   {
+    "label": "聯盟申請 Phase 2",
+    "max_ntd": 30000000,
+    "unit": "每案",
+    "condition": "以成員家數乘以1,000萬元為上限，每年不超過家數乘以500萬元"
+   },
+   {
+    "label": "聯盟申請 Phase 2+",
+    "max_ntd": 25000000,
+    "unit": "每案",
+    "condition": "以成員家數乘以500萬元為上限"
+   }
+  ],
+  "source_urls": [
+   "https://sbir.sme.gov.tw/"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "財團法人中衛發展中心",
+   "eligibility": {
+    "applicant_types": [
+     "公司",
+     "有限合夥",
+     "商業登記"
+    ],
+    "registration": "依「中小企業認定標準」依法登記成立",
+    "sme_definition": "實收資本額或出資額在新臺幣一億元以下，或經常僱用員工數未滿二百人",
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "資通",
+     "電子",
+     "機械",
+     "生技製藥",
+     "民生化工",
+     "服務"
+    ],
+    "consortium": "聯盟申請須有3家（含）以上成員，主導企業須為中小企業，且中小企業成員占60%（含）以上；可與大專院校、法人或研究機構共同申請。非中小企業成員的經費占比不得超過20%，且以編列自籌款為限。",
+    "financial": "補助款≦自籌款≦實收資本額",
+    "exclusions": [
+     "五年內曾有執行政府計畫或採購的重大違約紀錄",
+     "受停權處分且期間尚未屆滿",
+     "三年內有欠繳應納稅捐",
+     "本案已依其他法令享有租稅優惠、獎勵或補助",
+     "最近三年嚴重違反環保、勞工、食安或身心障礙者權益相關法規且情節重大",
+     "企業或負責人最近三年有金融犯罪判決確定",
+     "申請企業或其轉委託單位有陸資投資",
+     "本國設立及外國營利事業在臺設立的分公司",
+     "公司狀態為解散、撤銷、停業或歇業"
+    ],
+    "other": [
+     "計畫執行場所須在我國管轄區域內",
+     "申請Phase 2須先完成Phase 1結案並經委員同意；申請Phase 2+須先完成Phase 2結案並經委員同意",
+     "同一企業（或同一負責人）申請及執行中的計畫總件數不得超過一案"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://www.sbir.org.tw",
+    "submission_address": null,
+    "steps": [
+     "線上填寫計畫申請表及撰寫計畫內容（Phase 1用簡報格式，Phase 2及Phase 2+用計畫書格式）",
+     "上傳加蓋公司及負責人印章的應備文件電子檔",
+     "專案辦公室檢查文件，有缺漏須於5個工作天內補正，逾期退件",
+     "文件齊備後系統以電子郵件通知正式收件",
+     "出席計畫審查會議進行簡報",
+     "決審會議確認後由中企署核定並函知結果"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "最近一年之年度損益及稅額計算表",
+     "annex": null,
+     "note": "新創未滿1年的公司以最近一期營業稅申報書替代"
+    },
+    {
+     "name": "投保單位被保險人名冊及投保單位人數資料表",
+     "annex": null,
+     "note": "公司未滿5人可改附就業保險等證明"
+    },
+    {
+     "name": "納稅義務人違章欠稅查復表（國稅及地方稅）",
+     "annex": null,
+     "note": "須為最近1個月內出具"
+    },
+    {
+     "name": "蒐集個人資料告知事項暨個人資料提供同意書",
+     "annex": "附件E",
+     "note": "負責人、主持人、聯絡人、會計、研發人員、顧問均須親簽"
+    },
+    {
+     "name": "公職人員及關係人身分關係揭露表",
+     "annex": "附件K",
+     "note": "屬公職人員或關係人者才須繳交"
+    },
+    {
+     "name": "申請者自我檢查表",
+     "annex": "附件D",
+     "note": null
+    },
+    {
+     "name": "計畫簡報（Phase 1）或計畫書（Phase 2、Phase 2+）",
+     "annex": "附件B／附件A",
+     "note": null
+    },
+    {
+     "name": "SBIR研發聯盟合作協議書草案",
+     "annex": "附件H",
+     "note": "聯盟申請適用"
+    },
+    {
+     "name": "研發聯盟成員權利義務待釐清事項",
+     "annex": "附件I",
+     "note": "聯盟申請適用"
+    },
+    {
+     "name": "如期繳納稅捐聲明書",
+     "annex": "附件J",
+     "note": "經國稅局同意延期或分期繳稅者適用"
+    },
+    {
+     "name": "計畫特色表",
+     "annex": null,
+     "note": "勾選數位轉型或淨零排放者才須填寫"
+    },
+    {
+     "name": "審查加分條件證明文件",
+     "annex": null,
+     "note": "具加分條件者適用"
+    }
+   ],
+   "review": {
+    "stages": [
+     "應備文件及計畫內容要件檢查",
+     "計畫審查會議（簡報；個別申請30分鐘、聯盟申請40分鐘）",
+     "中企署決審會議",
+     "中企署核定並函知結果"
+    ],
+    "criteria": [
+     "技術或服務創新性",
+     "可量化之先期成果",
+     "研發團隊實績與執行能力",
+     "實施方法、時程、計畫可行性及可查核之量化指標",
+     "關鍵技術及智財引進與轉委託研究",
+     "人力、經費、設備等資源投入的合適性",
+     "預期成果與產業效益",
+     "決審重點：政策配合程度、資源分配合理性、績效指標合理性"
+    ]
+   },
+   "timeline": {
+    "execution_period": "Phase 1為6個月；個別申請Phase 2為6個月以上、以2年為限；Phase 2+為6個月以上、以1年為限；聯盟Phase 2為9個月以上、以2年為限；聯盟Phase 2+為9個月以上、以1年為限。生技製藥經同意可延長。",
+    "briefings": [
+     "計畫推廣說明會（12/11，林園場）"
+    ]
+   },
+   "contacts": [
+    {
+     "org": "SBIR計畫專案辦公室",
+     "name": null,
+     "tel": "0800-888-968",
+     "email": "sbir1@admail.csd.org.tw"
+    },
+    {
+     "org": "SBIR計畫專案辦公室",
+     "name": null,
+     "tel": null,
+     "email": "sbir2@admail.csd.org.tw"
+    }
+   ],
+   "documents": [
+    {
+     "title": "115年SBIR申請須知",
+     "url": "https://sbir.sme.gov.tw/download/downloadarea/115年SBIR申請須知ctYsBK.pdf",
+     "kind": "pdf",
+     "sha256": "347d79018e77105d3acd805532970777b19630df9115a8cc0e90877a4f9857b2",
+     "doc_version": "114年11月核定版"
+    },
+    {
+     "title": "115年度SBIR懶人包",
+     "url": "https://sbir.sme.gov.tw/download/downloadarea/115年度SBIR懶人包IBFrd4.pdf",
+     "kind": "pdf",
+     "sha256": "bb445203056a974fe3b69126d0ac9ad332852735f4f64f94a64b4d95815e4474",
+     "doc_version": null
+    },
+    {
+     "title": "115年附件A.計畫書格式(申請Phase2及Phase2+)",
+     "url": "https://sbir.sme.gov.tw/download/downloadarea/115年附件A計畫書格式(申請Phase2及Phase2_)vfIH4BeY.docx",
+     "kind": "docx",
+     "sha256": "c0600059f66a0ee1224f0b0a3401091a0ca7c0cef78ef8546796519c2e4690f8",
+     "doc_version": "114.11修訂"
+    },
+    {
+     "title": "115年附件C.會計科目及編列原則",
+     "url": "https://sbir.sme.gov.tw/download/downloadarea/115年附件C會計科目及編列原則q9Da25.pdf",
+     "kind": "pdf",
+     "sha256": "3a373b4ea39345c565be101b79bdf435568ce75fe3f9b5abff318ad9dbdabb86",
+     "doc_version": "114年11月核定版"
+    },
+    {
+     "title": "附件D.申請者自我檢查表",
+     "url": "https://sbir.sme.gov.tw/download/downloadarea/附件D申請者自我檢查表w5L2ky.docx",
+     "kind": "docx",
+     "sha256": "d1598c5b2f351e6e8bfab69e8b3fd8ff4eca38be43af9c659acaf4278538f722",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "計畫管理單位：財團法人中衛發展中心",
+     "doc": "D7"
+    },
+    {
+     "field": "application_period",
+     "quote": "本計畫採隨到隨受理，文件齊備正式收件日為企業依本須知規定備齊文件提出線",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "補助款不得超過計畫總經費 50%，且為避免企業因執行計畫造成公司財務困難",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "Phase2：600萬元/1年、1200萬元/2年",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "實收資本額或出資額在新臺幣一億元以下，或經常僱用員工數未滿二百人者。",
+     "doc": "D2"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "採線上申請，填寫計畫申請表及撰寫計畫內容，再將應備文件資料上傳。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "最近一年之「年度損益及稅額計算表」，若為新創未滿1年之公司以最近一期「營業稅申報書」替代。",
+     "doc": "D12"
+    },
+    {
+     "field": "review",
+     "quote": "由專案辦公室彙整計畫審查建議結論，送經濟部中小及新創企業署決審會議確",
+     "doc": "D2"
+    },
+    {
+     "field": "timeline",
+     "quote": "生技製藥計畫經計畫審查同意可延長執行期間，(1)Phase 1 階段可延長至 9 個月；",
+     "doc": "D2"
+    },
+    {
+     "field": "timeline",
+     "quote": "【計畫說明】計畫推廣說明會 (12/11-林園場)",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "歡迎逕洽SBIR計畫專案辦公室0800-888-968免付費電話",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "sbir1@admail.csd.org.tw / sbir2@admail.csd.org.tw 聯絡。",
+     "doc": "D2"
+    },
+    {
+     "field": "status",
+     "quote": "小型企業創新研發計畫(SBIR) 115年度11月份決審會議核定名單",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "high",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "申請須知為115年度版（114年11月核定）；查核日2026-12-01已近115年度末，原文未見116年度申請須知",
+    "申請須知所列申請網址為https://www.sbir.org.tw，官網首頁網域則為sbir.sme.gov.tw，兩者不同",
+    "D13（附件D的ODT檔）內容實為國發會108年度政府資訊申請統計，與本計畫無關，未採用",
+    "D16為「企業跨域研發補助」，屬另一計畫，未採用",
+    "amount_max_ntd取聯盟申請Phase 2的上限3,000萬元；個別申請上限為1,200萬元",
+    "說明會日期只寫12/11，未標年份",
+    "懶人包說申請資格包含獨資、合夥，申請須知則寫公司、有限合夥或商業登記，文字略有出入"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "全年隨到隨受理，沒有固定截止日；以文件齊備且線上申請之日為正式收件日。決審按月召開。"
+  }
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "p-9a4c5d1a06",
+ "title": "115年雲林縣政府智慧農業創新事業補助計畫",
+ "fields": {
+  "summary": "可申請者為設籍雲林縣、取得驗證的農糧、養蜂及花卉農民，以及在本縣經營的農會、合作社與集團產區營運主體。補助項目包括智慧感測系統、智慧生產機具等智慧農業設備，以及智慧農業創新事業示範計畫。設備採購須達1萬元，補助不超過採購金額1/2，上限30萬元；示範計畫上限100萬元。申請期間為115年3月2日至4月10日，向設施或經營場址所在地的農會、合作社等輔導單位提出。",
+  "eligibility_summary": "符合下列條件之一即可申請：（一）設籍本縣種植農糧作物、養蜂及花卉的農民，須取得一項驗證並註冊雲林數位農業行動平台會員；（二）依法設立、在本縣實際經營的農會、合作社等農民團體；（三）經農糧署認定的集團產區營運主體。排除或限制條件：中國品牌設備不補助；同一設備已獲其他機關補助者不得申請；配偶或直系血親同年度限一人申請。",
+  "amount_text": "智慧農業設備：採購金額須達1萬元以上，每案補助不超過採購金額1/2，上限新臺幣30萬元。示範計畫：每案補助不超過採購金額1/2，上限新臺幣100萬元。",
+  "amount_unit": "每案",
+  "amount_payment": "由輔導單位於115年11月30日前完成採購與驗收，再檢附核銷文件向縣府請領補助",
+  "self_funding_rule": "購置金額超過核定計畫總金額時，超出部分由申請人自行負擔。",
+  "deadline_text": "申請人應於本府函文受理期間（115年3月2日起至115年4月10日止）申請；逾期不予受理。",
+  "applicant_labels": [
+   "農民",
+   "農會",
+   "農業合作社",
+   "農民團體",
+   "集團產區營運主體"
+  ],
+  "themes": [
+   "智慧農業",
+   "農業設備補助",
+   "智慧感測",
+   "示範計畫"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "智慧農業設備",
+    "max_ntd": 300000,
+    "unit": "每案",
+    "condition": "採購金額須達1萬元以上，補助不超過採購金額1/2"
+   },
+   {
+    "label": "智慧農業創新事業示範計畫",
+    "max_ntd": 1000000,
+    "unit": "每案",
+    "condition": "補助不超過採購金額1/2"
+   }
+  ],
+  "opens_on": "2026-03-02",
+  "closes_on": "2026-04-10",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://agriculture.yunlin.gov.tw/News_Content.aspx?n=2445&s=581570"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "設籍本縣種植農糧作物、養蜂及花卉產業之農民",
+     "依法設立之農會及農業合作社等農民團體",
+     "經農糧署認定之集團產區營運主體（農場、農產行、農企業）"
+    ],
+    "registration": "農民須註冊雲林數位農業行動平台會員（公告頁另寫可加入雲林農情通 LINE）",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "雲林縣"
+    ],
+    "industries": [
+     "農糧作物",
+     "養蜂",
+     "花卉"
+    ],
+    "consortium": "示範計畫由申請者與輔導單位尋找學術研究單位、設備業者共同合作提案",
+    "financial": null,
+    "exclusions": [
+     "屬中國品牌者不予補助",
+     "同年度同一設備或系統已申請其他機關補助者，不得再申請",
+     "近一年內辦理經費保留或放棄執行者，暫不列入補助對象",
+     "不補助耗材、電信費等後續衍生費用"
+    ],
+    "other": [
+     "農民須取得國際驗證、有機、友善、產銷履歷、生產溯源二維條碼其中一項驗證（花卉農民免驗證）",
+     "個人申請人之配偶或直系血親，同年度限一人申請",
+     "設備設置土地應為合法農地；非自有土地須取得地主同意",
+     "設備應為新品，三年內不得轉賣或轉移"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "向設施設置或經營場址所在地的輔導單位（農會、農業合作社等農民團體）提出紙本申請",
+    "system_url": null,
+    "submission_address": null,
+    "steps": [
+     "示範計畫申請人須先向縣府說明創新需求，經評估後才提出申請",
+     "備齊申請書件，送交所在地輔導單位",
+     "輔導單位審查資格後，將案件送縣府彙整審查",
+     "縣府以核定函通知輔導單位"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請計畫書",
+     "annex": "附件一",
+     "note": "智慧農業設備申請"
+    },
+    {
+     "name": "智慧農業創新事業示範計畫書",
+     "annex": "附件二",
+     "note": "示範計畫申請"
+    },
+    {
+     "name": "身分證正反面影本",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "土地地籍第一類謄本或土地租賃契約、土地使用同意書",
+     "annex": "附件三",
+     "note": "用以證明經營規模"
+    },
+    {
+     "name": "估價單／計畫經費估價單",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "共同合作契約書或相關證明文件",
+     "annex": null,
+     "note": "示範計畫由輔導單位與學術研究單位共同提案者須附"
+    },
+    {
+     "name": "其他佐證資料",
+     "annex": null,
+     "note": "智慧農業大學修課時數證明、安全驗證證書、契作證明、集團產區或農產業專區證明等"
+    }
+   ],
+   "review": {
+    "stages": [
+     "輔導單位審查資格",
+     "屬正面表列（附表二）的設備案件，由縣府審查排序",
+     "非正面表列的設備案件及示範計畫，由智慧農業審查委員小組審查",
+     "審查結果經縣長或其授權人員簽准後，以核定函通知輔導單位"
+    ],
+    "criteria": [
+     "經費不足時依下列佐證資料排序：本縣青年農民",
+     "雲林縣智慧農業大學修課時數證明",
+     "有機或友善安全驗證",
+     "契作證明、集團產區或農產業專區證明",
+     "近三年內未獲本計畫補助者優先排序"
+    ]
+   },
+   "timeline": {
+    "execution_period": "2026-（核定日）至 2026-11-30 完成採購並驗收",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "雲林縣政府農業處",
+     "name": "林技正",
+     "tel": "05-5522498",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "115年雲林縣政府智慧農業創新事業補助計畫",
+     "url": "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDEzL3JlbGZpbGUvOTMxNy81ODE1NzAvY2FiM2Y3ZDAtMjk4Ni00NzAwLTkyZTQtNDg2NjM0OThhOGZiLnBkZg%3d%3d&n=MTE15bm06Zuy5p6X57ij5pS%2f5bqc5pm65oWn6L6y5qWt5Ym15paw5LqL5qWt6KOc5Yqp6KiI55WrLnBkZg%3d%3d",
+     "kind": "pdf",
+     "sha256": "883e1dfec8a6ff80574fcd07656daf83fbf760f5e2b32dd0f87100043b046438",
+     "doc_version": null
+    },
+    {
+     "title": "115年雲林縣政府智慧農業創新事業補助計畫申請書件及相關核銷資料",
+     "url": "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNDEzL3JlbGZpbGUvOTMxNy81ODE1NzAvMmY1N2NhNzctMDgzZC00ZTdhLWI1MTctOGIzYmFkZDI5ZGFlLm9kdA%3d%3d&n=MTE15bm06Zuy5p6X57ij5pS%2f5bqc5pm65oWn6L6y5qWt5Ym15paw5LqL5qWt6KOc5Yqp6KiI55Wr55Sz6KuL5pu45Lu25Y%2bK55u46Zec5qC46Yq36LOH5paZLm9kdA%3d%3d",
+     "kind": "odt",
+     "sha256": "94f80f9c0a80ae2acfc3cbd70029e4940d37e2f7c40a34d236f3fc7c506e590c",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "二、申請時間:115年3月2日至4月10日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "1.智慧農業設備：智慧農業設備採購金額需達一萬元以上始予補助，每案補助額度以不超過申請採購金額之二分之一為原則，補助上限為新臺幣30萬元。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "2.依法設立之農會及農業合作社等農民團體，且於本縣實際從事農產業經營者。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "三、受理案件之輔導單位：申請人設施位置或經營場址所在地所屬輔導單位(農會、農業合作社等農民團體)受理辦理。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "3.土地地籍第一類謄本或土地租賃契約、土地使用同意書",
+     "doc": "D3"
+    },
+    {
+     "field": "review",
+     "quote": "(三)各輔導單位審查申請人資格條件後，將符合本要點之申請",
+     "doc": "D3"
+    },
+    {
+     "field": "timeline",
+     "quote": "(七)各輔導單位應於計畫執行期間自核定日起至115年11月30",
+     "doc": "D3"
+    },
+    {
+     "field": "contacts",
+     "quote": "#受理期間若有相關任何問題請向當地鄉鎮市農會洽詢或向雲林縣政府農業處林技正聯繫(05-5522498)",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "申請人應於本府函文受理期間(115年3月2日起至115年4月10日止)",
+     "doc": "D3"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "medium",
+    "how_to_apply": "high",
+    "required_documents": "high",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "平台會員要求寫法不一致：公告頁 D1 寫「加入雲林數位農業行動平台會員（或雲林農情通 LINE）」，計畫本文 D2/D3 寫「註冊本府雲林數位農業行動平台會員」，未提 LINE",
+    "受理地點寫法略有差異：D1 為「設施位置或經營場址所在地」，D2/D3 為「設置土地所在地或經營場址所在地」",
+    "附表一備註編號重複出現兩個「3.」",
+    "D2 的土地使用權同意書日期是範本留白（000年00月00日）"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "申請期間 2026-03-02 至 2026-04-10。2026-11-30 是採購驗收及請領補助的期限，不是收件截止日。"
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "id": "p-e109f9cf8a",
+ "title": "彰化縣政府補助智慧農業設施",
+ "fields": {
+  "executing_org": "彰化縣政府農業處（智慧農業推廣中心）",
+  "summary": "申請人須設籍彰化縣，並且實際在彰化縣從事農產業生產，包括農(漁)民團體、產銷班及農(漁)民。補助項目為智慧感測系統、智慧監控系統，以及設施線路佈放工程（含網路電信佈線工程）。補助最高為設備採購總經費的二分之一，每案最多30萬元（含稅）。設施面積超過0.5公頃或屬特殊性農產業，可專案辦理，每案最多100萬元。每年11月30日前，以親送或掛號郵寄方式向縣府提出申請。",
+  "eligibility_summary": "申請人須設籍彰化縣，並且實際在彰化縣從事農產業生產。申請人同戶、夫妻或其直系血親，同一案場的同一項目，在受補助年度起二年內不得重複申請。農地上既有的農業設施須領有容許使用證明書。土地如非自有，須取得地主的土地使用同意書。同一項目如已申請中央補助，不得重複申請。設施及設備須為新品，且不得為中國生產製造。",
+  "amount_text": "補助最高為設備採購總經費二分之一，每案最高新臺幣30萬元（含稅）；設施面積超過0.5公頃或具特殊性之農產業，得專案辦理，每案最高新臺幣100萬元（含稅）",
+  "amount_unit": "每案",
+  "amount_payment": "半年內完成購置後，經縣府查驗，並提出照片、查驗紀錄表、支出憑證、撥款帳戶影本等資料，才核撥補助款；實際購置金額低於核定金額時，依實際金額計算",
+  "self_funding_rule": "每一申請案的計畫總經費應包括政府補助款及自籌款，政府補助款最多為設備採購總經費的二分之一",
+  "deadline_text": "每年應於十一月三十日前（親送或掛號郵寄）向本府提出申請，逾期不予受理",
+  "applicant_labels": [
+   "農(漁)民團體",
+   "產銷班",
+   "農(漁)民"
+  ],
+  "themes": [
+   "智慧農業",
+   "物聯網感測",
+   "農業設施",
+   "數位基礎設施"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "一般補助",
+    "max_ntd": 300000,
+    "unit": "每案",
+    "condition": "補助不超過設備採購總經費二分之一（含稅）"
+   },
+   {
+    "label": "專案補助",
+    "max_ntd": 1000000,
+    "unit": "每案",
+    "condition": "設施面積超過0.5公頃或具特殊性之農產業（含稅）"
+   }
+  ],
+  "closes_on": "2026-11-30",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.chcg.gov.tw/DTO/agriculture/07other/other01_con.aspx?data_id=25638&topsn=6386"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "彰化縣政府農業處（智慧農業推廣中心）",
+   "eligibility": {
+    "applicant_types": [
+     "農(漁)民團體",
+     "產銷班",
+     "農(漁)民"
+    ],
+    "registration": "設籍於彰化縣",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "彰化縣"
+    ],
+    "industries": [
+     "農業",
+     "漁業",
+     "畜牧業"
+    ],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "申請人同戶、夫妻或其直系血親，同一容許使用案場同一項目於受補助年度起二年內不得重複申請",
+     "同一項目已申請中央補助者不得重複申請",
+     "設施設備非新品或為中國生產製造者不予補助"
+    ],
+    "other": [
+     "農業用地上既存的農業設施，應領有本縣核發的農業設施容許使用證明書",
+     "土地非自有者，須取得地主的土地使用同意書",
+     "申請人如為公職人員或其關係人，應檢具身分關係事前揭露表",
+     "受補助者每年須向縣府提供一次生產物大數據分析，三年內不得轉賣或移轉補助設備"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "親送或掛號郵寄書面資料",
+    "system_url": null,
+    "submission_address": "彰化縣政府6樓農業處-智慧農業推廣中心收",
+    "steps": [
+     "備妥申請書面資料，親送或掛號郵寄至縣府",
+     "文件審查（不齊全者依通知限期補正）",
+     "現地會勘審查",
+     "審查會",
+     "發文通知審查通過，在當年度預算額度內依申請順序通知送件",
+     "收到發文日起半年內完成購置設備及安裝",
+     "執行單位驗收，並提出照片、支出憑證、撥款帳戶影本等資料",
+     "請款核銷，核撥補助款"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請書",
+     "annex": "附件一",
+     "note": null
+    },
+    {
+     "name": "申請人身分證正反面影本",
+     "annex": null,
+     "note": "公告頁及檢核表列載，要點未列"
+    },
+    {
+     "name": "所有權人身分證正反面影本",
+     "annex": null,
+     "note": "自我檢核表列載"
+    },
+    {
+     "name": "土地地籍謄本",
+     "annex": null,
+     "note": "檢核表載第一類、半年內"
+    },
+    {
+     "name": "養殖漁業登記書/畜牧登記證書",
+     "annex": null,
+     "note": "依產業類別，無則免附"
+    },
+    {
+     "name": "農業設施容許使用同意書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "土地使用同意書",
+     "annex": "附件二",
+     "note": "申請人為土地所有權人者免附"
+    },
+    {
+     "name": "智慧農業設施估價單(含稅)",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "場域概況表",
+     "annex": null,
+     "note": "自我檢核表列載"
+    },
+    {
+     "name": "智慧環控系統架構圖",
+     "annex": null,
+     "note": "自我檢核表列載"
+    },
+    {
+     "name": "系統、設施裝置位置圖",
+     "annex": null,
+     "note": "須列明案場內生產物分隔區域及數量"
+    },
+    {
+     "name": "公職人員及關係人身分關係事前揭露表",
+     "annex": null,
+     "note": "申請人為公職人員或其關係人者才須檢具"
+    },
+    {
+     "name": "其他經主管機關認定之必需書件",
+     "annex": null,
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "文件審查",
+     "現地會勘審查",
+     "審查會"
+    ],
+    "criteria": [
+     "是否為實際從事農業耕作工作者",
+     "是否符合補助項目",
+     "是否重複申請",
+     "現況有無智慧感測設備或系統的需求"
+    ]
+   },
+   "timeline": {
+    "execution_period": "經核定補助者，應於收到縣府發文日起半年內完成購置設備及安裝",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "彰化縣政府農業處智慧農業推廣中心",
+     "name": "張小姐",
+     "tel": "04-7531697",
+     "email": null
+    },
+    {
+     "org": "彰化縣政府農業處",
+     "name": null,
+     "tel": "04-7222151",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "彰化縣政府補助智慧農業設施要點",
+     "url": "https://www.chcg.gov.tw/DTO/agriculture/getFile.aspx?file_id=443102&file=2&type=2&did=25638",
+     "kind": "pdf",
+     "sha256": "aabeac7390cb6a652e9d2e6ac8081f606be9c15db551af9f8738411d11262d5f",
+     "doc_version": "110年11月9日訂定"
+    },
+    {
+     "title": "彰化縣政府補助智慧農業設施申請作業流程",
+     "url": "https://www.chcg.gov.tw/DTO/agriculture/getFile.aspx?file_id=446899&file=2&type=2&did=25638",
+     "kind": "pdf",
+     "sha256": "f91bbb8234b1bfe552dc8dd124563113c5dbd2ee9c0e4957b56f57ae660f5710",
+     "doc_version": null
+    },
+    {
+     "title": "彰化縣政府補助智慧農業設施申請懶人包",
+     "url": "https://www.chcg.gov.tw/DTO/agriculture/getFile.aspx?file_id=446900&file=2&type=2&did=25638",
+     "kind": "pdf",
+     "sha256": "09766dbfa6c36420120afe7662705a983d5b4c8e786faff1477edfd940272514",
+     "doc_version": null
+    },
+    {
+     "title": "彰化縣政府補助智慧農業設施申請書應檢附自我檢核表",
+     "url": "https://www.chcg.gov.tw/DTO/agriculture/getFile.aspx?file_id=443452&file=2&type=2&did=25638",
+     "kind": "pdf",
+     "sha256": "c2e909e1f44116666088d03109efff3cf2038007e61782d9e501ddd2b7b8a188",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "本要點之主管機關為本府，受理申請單位為本府農業處。",
+     "doc": "D2"
+    },
+    {
+     "field": "application_period",
+     "quote": "受理期限：每年應於十一月三十日前(親送或掛號郵寄)",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "每一申請案之計畫總經費應包括政府補助款及自籌款二",
+     "doc": "D2"
+    },
+    {
+     "field": "funding",
+     "quote": "每案最高補助金額為新臺幣三十萬元(含稅)",
+     "doc": "D2"
+    },
+    {
+     "field": "eligibility",
+     "quote": "本要點之申請對象，限設籍於本縣且實際於本縣從事農產業生產",
+     "doc": "D2"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "申請人檢具資料掛號郵寄至彰化縣政府",
+     "doc": "D3"
+    },
+    {
+     "field": "required_documents",
+     "quote": "土地地籍謄本(第一類)(檢附半年內)",
+     "doc": "D5"
+    },
+    {
+     "field": "review",
+     "quote": "受理程序：書面審查完成後，本府將辦理現場會勘，確認",
+     "doc": "D2"
+    },
+    {
+     "field": "timeline",
+     "quote": "驗收程序：經核定補助者，應於收到本府發文日起半年內",
+     "doc": "D2"
+    },
+    {
+     "field": "contacts",
+     "quote": "本單位服務時間：週一至週五 08:00-12:00、13:00-17:00",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "每年應於十一月三十日前(親送或掛號郵寄)，",
+     "doc": "D2"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "low",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "要點為110年11月9日訂定，範例為110年度，領據為113年，未見115/116年度專屬公告；受理期限為每年11月30日的常態規定",
+    "應備文件各版本不一：要點未列身分證影本；公告頁有列；自我檢核表另增場域概況表、系統架構圖、位置圖、畜牧/養殖登記證等",
+    "補助設備標示方式：要點為噴漆標註，懶人包為噴漆或貼紙",
+    "申請書及表單的面積單位為平方公尺，要點範例為公頃",
+    "D8場域概況表的OCR混入無關的台灣東陶徵圖活動內容，已排除",
+    "原文未載明以郵戳或送達為準"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "每年11月30日前收件，屬年度常態受理；核定後在當年度預算額度內依申請順序通知送件"
+  }
+ }
+}

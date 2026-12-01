@@ -1,0 +1,234 @@
+{
+ "id": "p-56cf3fe7f5",
+ "title": "115年度青年AI工具補助計畫",
+ "fields": {
+  "executing_org": "臺北市政府青年局",
+  "summary": "臺北市政府青年局補助設籍臺北市滿6個月、18至35歲、具大專校院學籍或為本年度應屆畢業、且修過AI課程或參加以戰代訓計畫的青年，支付AI工具的個人版訂閱費。費用依憑證實報實銷，每人每年最高4,000元；本市低收入戶或中低收入戶最高8,000元。每年限申請1次，每次最多2項工具。申請人須在補助條件最後達成日次日起1個月內提出申請，最遲115年11月10日前，申請日以送達青年局之日為準。",
+  "eligibility_summary": "申請時須同時符合：18至35歲（以申請日計算）且設籍臺北市6個月以上；具教育部承認之大專院校或研究所學籍，或為本年度應屆畢業生；曾修習AI相關課程或參與青年局「以戰代訓」計畫，並取得學分、及格成績或結業證明。企業版、家庭版等多人共用版本及中國大陸開發的工具不予補助；以同一事由已領取政府其他相同性質補助者不予補助。",
+  "amount_text": "依訂閱費用憑證實報實銷，每人每年最高新臺幣4,000元；本市低收入戶或中低收入戶最高8,000元；每次最多申請2項AI工具",
+  "amount_unit": "每人每年",
+  "amount_payment": "依訂閱費用憑證實報實銷；依申請對象別及申請先後順序審核、撥款",
+  "deadline_text": "應於AI工具補助條件最後達成日次日起1個月內提出申請，但最遲應於115年11月10日前提出；申請日以送達本局之日為準；當年度經費用罄後得不再受理",
+  "applicant_labels": [
+   "青年"
+  ],
+  "themes": [
+   "人工智慧",
+   "數位轉型",
+   "青年職涯",
+   "訂閱費補助"
+  ],
+  "amount_max_ntd": 8000,
+  "amount_tiers": [
+   {
+    "label": "一般青年",
+    "max_ntd": 4000,
+    "unit": "每人每年",
+    "condition": "符合申請資格之青年"
+   },
+   {
+    "label": "低收入戶／中低收入戶",
+    "max_ntd": 8000,
+    "unit": "每人每年",
+    "condition": "青年屬本市低收入戶或中低收入戶"
+   }
+  ],
+  "closes_on": "2026-11-10",
+  "deadline_precision": "date",
+  "until_budget_exhausted": true,
+  "source_urls": [
+   "https://youth.gov.taipei/api/v1/file.download?file_id=e212be1e-814c-4664-848d-c12cd3543008"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "臺北市政府青年局",
+   "eligibility": {
+    "applicant_types": [
+     "18–35歲青年",
+     "大專院校／研究所在學生或本年度應屆畢業生"
+    ],
+    "registration": "設籍臺北市6個月以上",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "臺北市"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": "本市低收入戶或中低收入戶最高補助8,000元，須檢附證明文件",
+    "exclusions": [
+     "企業版、家庭版等多人共用版本不予補助",
+     "中國大陸開發之工具軟體不予補助（如CapCut、Kling、Meitu、美圖秀秀、Wink、WHEE、SenseAvatar）",
+     "補助期間內訂閱週期未滿一個月者不予補助",
+     "訂閱週期內申請退款者不符補助條件",
+     "以同一事由已領取政府機關其他相同性質之津貼、補助或獎助",
+     "檢附文件不實或以詐欺等不正當方式申請"
+    ],
+    "other": [
+     "曾修習AI相關課程或參與本局青年以戰代訓銜接職場計畫，並取得學分、及格成績或結業證明",
+     "每年度限申請1次，每次最多2項AI工具",
+     "月訂閱制與年訂閱制（按月折算）之訂閱週期起訖日均須在補助期間內"
+    ]
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [
+     "於補助期間（115/8/1–10/31）內完成AI工具訂閱",
+     "於補助條件最後達成日次日起1個月內，最遲115/11/10前，向青年局提出申請（以送達日為準）",
+     "文件欠缺者須於期限內補正"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "新式戶口名簿影本或最近三個月內之戶籍謄本",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "在學證明或115年度畢業證書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "AI課程修習證明",
+     "annex": null,
+     "note": "如成績單或學分證明；課程名稱沒有明確包含「人工智慧」或「AI」時，須另附授課單位或教師開立的證明書"
+    },
+    {
+     "name": "AI工具訂閱紀錄及購買憑證",
+     "annex": null,
+     "note": "如發票或收據；購買人須為申請人本人或其法定代理人"
+    },
+    {
+     "name": "領據正本及本人金融機構存摺封面影本",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "AI工具使用心得",
+     "annex": null,
+     "note": "每項工具至少300字"
+    },
+    {
+     "name": "補助案件自主檢核表",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "低收入戶或中低收入戶證明文件",
+     "annex": null,
+     "note": "屬本市低收入戶或中低收入戶者才須檢附"
+    },
+    {
+     "name": "其他經本局規定應檢附之相關文件",
+     "annex": null,
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "書面審核（文件欠缺者須限期補正）"
+    ],
+    "criteria": [
+     "依申請對象別及申請先後順序審核、撥款"
+    ]
+   },
+   "timeline": {
+    "execution_period": "2026-08-01至2026-10-31（補助期間）",
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [
+    {
+     "title": "臺北市政府青年局 115年度青年 AI 工具補助計畫",
+     "url": "https://youth.gov.taipei/api/v1/file.download?file_id=e212be1e-814c-4664-848d-c12cd3543008",
+     "kind": "pdf",
+     "sha256": "2230117e77b06ce1df43bb10b9ed83e4283874d77b5e68f8a80e50edbeb20b9b",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "計畫目的：臺北市政府青年局（以下簡稱本局）為因應人工",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "1. 補助依訂閱費用憑證實報實銷，每人每年最高補助以新臺",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "收入戶者，最高補助以8,000元為限。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "申請，但最遲應於11月10日前提出申請。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "3. 申請日以送達本局之日為準，已逾申請期間者，本局應予",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "18歲以上至35歲（以申請日計算）設籍臺北市（以下簡稱",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "2. 青年應於 AI 工具補助條件最後達成日次日起1個月內提出",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "(二) 新式戶口名簿影本或最近三個月內之戶籍謄本。",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "本補助依申請對象別及申請先後順序審核、撥款，當年度編",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "(一) 補助期間：115年（以下同）8月1日至10月31日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "列之經費用罄後，得不再受理當年度補助案件之申請，並由",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "low",
+    "required_documents": "high"
+   },
+   "review_flags": [
+    "原文寫「最遲應於11月10日前提出申請」，「前」是否包含11/10當日不明確，closes_on暫填2026-11-10",
+    "原文沒有寫申請管道（線上系統或郵寄地址），也沒有寫受理開始日",
+    "原文沒有聯絡窗口（電話或Email）",
+    "另有經費用罄得提前停止受理的條款"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "送達為準",
+   "period_note": "補助期間115/8/1–10/31（訂閱須在此期間內）；須於條件最後達成日次日起1個月內申請，最遲115/11/10"
+  }
+ }
+}

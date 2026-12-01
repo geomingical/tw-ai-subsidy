@@ -1,0 +1,164 @@
+{
+ "id": "p-9c8b9e2eee",
+ "title": "115年數位環境模型生成與數位去偏見解決方案補助計畫（DIGITAL+主題型）",
+ "fields": {
+  "summary": "本計畫屬DIGITAL+數位創新補助平台的115年主題型計畫。申請對象為國內依法登記、行業分類屬J582、J61、J62、J63的企業。申請企業須與1家大專院校共同研發數位去偏見或數位環境模型生成技術，並與服務/場域營運業者合作完成1場次應用驗證。每案補助上限新臺幣1,000萬元，且不得超過總經費50%。受理期間自公告日起至2026年9月10日下午5時。",
+  "eligibility_summary": "申請者須為國內依法登記的獨資、合夥、有限合夥事業或公司，行業分類為J582、J61、J62、J63。不得為銀行拒絕往來戶，淨值須為正值。陸資投資企業、本國設立及外國營利事業在臺設立的分公司不得申請。另須與大專院校及服務/場域營運業者簽訂合作協議或委託合約。",
+  "amount_text": "每案補助最高新臺幣1,000萬元；補助比例不超過計畫總經費50%，其餘由企業自籌",
+  "amount_unit": "每案",
+  "self_funding_rule": "補助不得超過計畫總經費50%，其餘經費由申請企業自籌。合作大專院校的經費須編列於委託研究費，占總申請補助款20%-40%，最終比例由審查委員核定。",
+  "deadline_text": "自公告日起至115年9月10日（四）下午5時整",
+  "applicant_labels": [
+   "獨資",
+   "合夥",
+   "有限合夥事業",
+   "公司"
+  ],
+  "themes": [
+   "人工智慧",
+   "數位去偏見",
+   "數位環境模型生成",
+   "產學合作"
+  ],
+  "amount_max_ntd": 10000000,
+  "amount_ratio_pct": 50,
+  "opens_on": "2026-08-05",
+  "closes_on": "2026-09-10",
+  "closes_at": "2026-09-10T17:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032144/ch05/type3/gov87/num8/Eg.pdf"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "J582 軟體出版業",
+     "J61 電信業",
+     "J62 電腦程式設計、諮詢及相關服務業",
+     "J63 資訊服務業"
+    ],
+    "consortium": "原則上由企業單獨申請，每家企業以1案為上限。須與1家大專院校共同研發，該校須為國科會專題研究計畫的受補助機構。另須與服務/場域營運業者合作完成1場次應用驗證，並與雙方簽訂合作協議書或委託合約。",
+    "financial": "非屬銀行拒絕往來戶，且公司淨值為正值",
+    "exclusions": [
+     "銀行拒絕往來戶",
+     "淨值非正值",
+     "陸資投資企業",
+     "本國設立及外國營利事業在臺設立之分公司"
+    ],
+    "other": [
+     "須自行提出至少1項具體且可衡量的關鍵量化指標",
+     "大專院校須提名1位符合國科會專題研究計畫要點第三點資格的協同計畫主持人",
+     "大專院校執行團隊至少須有1名AI或相關領域的專任教師或研究人員",
+     "場域方須列明1位場域計畫負責人及1位資訊領域相關專職人員"
+    ]
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "計畫書",
+     "annex": null,
+     "note": "須說明關鍵量化指標的衡量方式、基準值及驗證方法"
+    },
+    {
+     "name": "大專院校委託研究執行計畫書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "服務/場域營運業者委託驗證執行計畫書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "與大專院校、服務/場域營運業者簽訂之合作協議書或委託合約",
+     "annex": null,
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": "原則上自公告日起1年。若預算完成審議日晚於公告日，則以完成審議的次日為起始日，總期程原則上為1年。",
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [
+    {
+     "title": "行政院公報第032卷第144期 數位發展部數位產業署公告（產服字第1156000455號）",
+     "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032144/ch05/type3/gov87/num8/Eg.pdf",
+     "kind": "pdf",
+     "sha256": "a2100f58335604bc503e1693fcf1ad432c87663f430f2ecaf10d06cd8116f7c9",
+     "doc_version": "115年8月5日"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "一、公告受理日期：自公告日起至 115 年 9 月 10 日（四）下午 5 時整。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "(二) 每案補助經費以新臺幣 1,000 萬元為上限，補助案件之補助比例，不得超過申請補",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "(一) 國內依法登記成立之獨資、合夥、有限合夥事業或公司 ，且申請企業之行業分類須",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "(五) 符合上述條件之申請企業，需檢附「大專院校委託研究執行計畫書」、「服務/場域",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "(三) 計畫期程自公告日起一年為原則（例如 115 年 8 月 10 日公告，計畫即執行至 116 年",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "模型生成與數位去偏見解決方案補助計畫」公告事項，自公告之日起正式受理",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "required_documents": "medium"
+   },
+   "review_flags": [
+    "公告日期為115年8月5日，但行政院公報刊登日為2026-08-06；opens_on採署函日期",
+    "計畫說明段落將計畫稱為「數位模型生成與數位去偏見解決方案補助計畫」，與正式名稱不一致",
+    "原文未載申請方式、線上系統網址、審查機制及聯絡窗口，公報摘錄可能不完整",
+    "原文載明本計畫預算尚未經立法院完成審議"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "受理期間自公告日（115年8月5日）起至115年9月10日下午5時整"
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "id": "p-30cf696dd3",
+ "title": "115年度AI好幫手─智慧協作工具徵選與應用計畫",
+ "fields": {
+  "summary": "桃園市公私立高中職、國中、國小現職教師（含代理、代課、實習教師）及行政人員可以個人或組隊（建議每隊1-3人）報名。參加者需以生成式AI為核心，設計或開發協助教育現場工作的工具。入選團隊可獲得經費完成系統開發，但函文未載明金額；入選團隊也可參加共備工作坊，獲獎教師嘉獎1次。報名期間為即日起至2026-10-11，請至官方網站報名。",
+  "eligibility_summary": "對象為桃園市公私立高中職、國中、國小的現職教師（含代理、代課、實習教師）及行政人員。可個人報名，也可組隊參加，每隊建議1-3人。函文未列排除條件。",
+  "amount_text": "入選團隊將提供相關經費進行系統完整開發（函文未載明金額）；獲獎教師嘉獎1次",
+  "deadline_text": "即日起至115年10月11日(星期日)",
+  "applicant_labels": [
+   "現職教師",
+   "代理、代課、實習教師",
+   "行政人員"
+  ],
+  "themes": [
+   "生成式AI",
+   "教育行政工具開發",
+   "教師減負"
+  ],
+  "closes_on": "2026-10-11",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.tyai.tyc.edu.tw/uploads/1789089771631Gceyfbtb.pdf"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "本市公私立高中職、國中、國小現職教師（含代理、代課、實習教師）",
+     "行政人員"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "桃園市"
+    ],
+    "industries": [],
+    "consortium": "可個人報名或組隊參加（每隊建議1-3人）",
+    "financial": null,
+    "exclusions": [],
+    "other": [
+     "徵件主題：以生成式AI（例如Gemini、ChatGPT或其他AI模型）為核心，設計或開發協助教育現場工作的工具"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上（官方網站報名）",
+    "system_url": null,
+    "submission_address": null,
+    "steps": [
+     "至官方網站報名"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "永順國小",
+     "name": "楊秀全主任",
+     "tel": "(03)302-4221分機210",
+     "email": "a01@yes.tyc.edu.tw"
+    },
+    {
+     "org": "桃園市政府教育局",
+     "name": "胡瑞芸（專案助理，承辦人）",
+     "tel": "(03)3322101#7511",
+     "email": "rainahu@ms.tyc.edu.tw"
+    }
+   ],
+   "documents": [
+    {
+     "title": "桃園市政府教育局函：檢送「115年度AI好幫手─智慧協作工具徵選與應用計畫」實施計畫",
+     "url": "https://www.tyai.tyc.edu.tw/uploads/1789089771631Gceyfbtb.pdf",
+     "kind": "pdf",
+     "sha256": "19ec0894347dd63af4eed08e7c46c4264c331da2e9a18369ce050f6e205facd6",
+     "doc_version": "桃教資字第1150086668號（115年9月9日）"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "(三)報名期間：即日起至115年10月11日(星期日)。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "１、入選團隊將提供相關經費進行系統完整開發。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "３、獲獎教師給予嘉獎1次，並優先列為本市AI培訓種子教",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "１、本市公私立高中職、國中、國小現職教師（含代理、",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "２、可個人報名或組隊參加（每隊建議1-3人）。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "(四)報名方式：請至官方網站報名(https://sites.google.",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "(二)電話：(03)302-4221分機210。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "電話：(03)3322101#7511",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "(三)報名期間：即日起至115年10月11日(星期日)。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "low",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "原文只是教育局轉發函（學校收文版），函中所稱實施計畫附件未提供，報名文件、評審方式與時程都無法確認",
+    "入選團隊開發經費的金額、單位及撥款方式函文都沒寫",
+    "報名起日只寫「即日起」，沒有明確日期（發文日期為115年9月9日）",
+    "執行單位未明載；聯絡窗口為永順國小，但原文沒說它是執行單位"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "報名期間為即日起至115年10月11日(星期日)"
+  }
+ }
+}

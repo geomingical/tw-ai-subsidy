@@ -1,0 +1,174 @@
+{
+ "id": "p-46696b501e",
+ "title": "116年度土壤及地下水污染整治基金補助研究與模場試驗專案（土水科研模場，主題含AI）",
+ "fields": {
+  "executing_org": "環境部環境管理署",
+  "summary": "環境部116年度土壤及地下水污染整治基金補助研究與模場試驗專案，總預算新臺幣5,000萬元。國內公私立大專院校、公立研究機構與財團法人學術研究機構可申請。補助分為先導型（上限50萬元）、研究型（上限120萬元）、模場型（每年最高350萬元，可申請2年，最高700萬元）。第1階段構想書須於115年9月7日前，以電子公文發文至環境部環境管理署。",
+  "eligibility_summary": "申請資格限國內公私立大專院校、公立研究機構與財團法人學術研究機構。鼓勵產學組隊合作，提出合作協議或配合款者優先支持。原文未載明排除條件。",
+  "amount_text": "先導型上限50萬元；研究型上限120萬元；模場型每年最高350萬元，可申請2年，合計最高700萬元",
+  "deadline_text": "第1階段構想書截止：115年9月7日（一）前，以電子公文及構想書發文至環境部環境管理署",
+  "applicant_labels": [
+   "公私立大專院校",
+   "公立研究機構",
+   "財團法人學術研究機構"
+  ],
+  "themes": [
+   "土壤及地下水污染整治",
+   "研發補助",
+   "產學合作",
+   "人工智慧決策與風險管理"
+  ],
+  "amount_max_ntd": 7000000,
+  "amount_tiers": [
+   {
+    "label": "先導型",
+    "max_ntd": 500000,
+    "unit": null,
+    "condition": null
+   },
+   {
+    "label": "研究型",
+    "max_ntd": 1200000,
+    "unit": null,
+    "condition": null
+   },
+   {
+    "label": "模場型",
+    "max_ntd": 3500000,
+    "unit": "每年",
+    "condition": "最多可申請兩年，合計最高700萬元"
+   }
+  ],
+  "opens_on": "2026-08-11",
+  "closes_on": "2026-09-07",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "環境部環境管理署",
+   "eligibility": {
+    "applicant_types": [
+     "國內公私立大專院校",
+     "公立研究機構",
+     "財團法人學術研究機構"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "國內"
+    ],
+    "industries": [],
+    "consortium": "鼓勵產學組隊合作，提出合作協議或配合款者優先支持",
+    "financial": null,
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": "電子公文",
+    "system_url": null,
+    "submission_address": "環境部環境管理署",
+    "steps": [
+     "備妥電子公文及構想書",
+     "於115年9月7日前發文至環境部環境管理署（第1階段構想書）"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "電子公文",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "構想書",
+     "annex": null,
+     "note": "第1階段"
+    }
+   ],
+   "review": {
+    "stages": [
+     "第1階段構想書"
+    ],
+    "criteria": [
+     "提出合作協議或配合款者優先支持",
+     "優先領域：複雜地層、組合工法、高解析調查、AI導入"
+    ]
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": [
+     "線上說明會：2026-08-13（四）上午9:30"
+    ]
+   },
+   "contacts": [],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "請備妥電子公文及構想書，發文至環境部環境管理署。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "第1階段構想書截止：115年9月7日（一）前，請備妥電子公文及構想書，發文至環境部環境管理署。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "補助額度則分為先導型上限50萬元、研究型上限120萬元，以及模場型每年最高350萬元（最多可申請兩年）",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "申請資格限定國內公私立大專院校、公立研究機構與財團法人學術研究機構",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "請備妥電子公文及構想書，發文至環境部環境管理署。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "第1階段構想書截止：115年9月7日（一）前，請備妥電子公文及構想書",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "鼓勵產學組隊合作：提具合作協議或配合款者優先支持！",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "線上說明會：115年8月13日（四）上午9:30",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "申請期限為即日起至115年9月7日止",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "medium",
+    "how_to_apply": "medium",
+    "required_documents": "low"
+   },
+   "review_flags": [
+    "原文僅為新聞資訊圖卡，未取得徵求書全文，資格、補助比例、應備文件、審查方式及聯絡窗口可能不完整",
+    "開始日依新聞發布日期115-08-11及「即日起」推定",
+    "僅載明第1階段構想書截止日，後續階段的時程原文未說明",
+    "總預算新臺幣5,000萬元"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "申請期限為即日起至115年9月7日止（第1階段構想書）"
+  }
+ }
+}

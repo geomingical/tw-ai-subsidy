@@ -1,0 +1,197 @@
+{
+ "id": "p-708b639542",
+ "title": "臺中市智慧機械軟體與AI軟體研發補助計畫",
+ "fields": {
+  "executing_org": "臺中市政府經濟發展局",
+  "summary": "臺中市經發局補助設籍臺中市的公司，與臺中市大專院校合作研發智慧機械軟體或AI軟體。每案補助上限新臺幣100萬元，廠商自籌款須占總經費50%以上，委託學校研究費須占30%以上。計畫期程6至8個月。審查分資格、技術及聯席會議三階段。補助款分兩次撥付。原文未載明收件期間與申請方式。",
+  "eligibility_summary": "須為依公司法設立且設籍臺中市的公司，淨值須達實收資本額二分之一以上，最近一年無退票紀錄。須由廠商提出申請，並結合臺中市大專院校研發。同一計畫年度不得重複向其他政府機關申請補助；違者解約、繳回補助款，5年內不得再申請。",
+  "amount_text": "每案補助上限新臺幣100萬元；廠商自籌款須占計畫總經費50%以上；委託臺中市大專院校研究費須占總經費30%以上",
+  "amount_unit": "每案",
+  "amount_payment": "全程審查、一次簽約、二次付款：簽約時撥付50%，期末提出結案報告後撥付其餘50%",
+  "self_funding_rule": "廠商自籌款占計畫總經費比率須達50%以上",
+  "applicant_labels": [
+   "申請廠商",
+   "依公司法設立之公司"
+  ],
+  "themes": [
+   "智慧機械",
+   "AI軟體",
+   "產學合作研發"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_ratio_pct": 50,
+  "source_urls": [
+   "https://law.taichung.gov.tw/LawContent.aspx?id=GL003471"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "臺中市政府經濟發展局",
+   "eligibility": {
+    "applicant_types": [
+     "依公司法設立之公司"
+    ],
+    "registration": "公司設籍(立)於臺中市",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "臺中市"
+    ],
+    "industries": [
+     "機械設備業",
+     "生產加工製造業",
+     "技術整合服務"
+    ],
+    "consortium": "須結合臺中市大專院校合作研發，並編列委託研究費",
+    "financial": "淨值達實收資本額二分之一以上；最近一年無退票紀錄",
+    "exclusions": [
+     "同一計畫年度不得重複向其他政府機關（構）申請補助；經查證已獲其他政府補助者，解約、繳回全部補助款，自解約日起5年內不得再申請"
+    ],
+    "other": [
+     "委託臺中市大專院校的研究費須占總經費30%以上"
+    ]
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請表",
+     "annex": null,
+     "note": "一式1份"
+    },
+    {
+     "name": "公司變更登記事項卡、工廠登記證影本",
+     "annex": null,
+     "note": "各1份；無工廠者免附工廠登記證；90年11月14日前通過申請且未辦理變更登記者，得以公司執照代替"
+    },
+    {
+     "name": "最近一年營利事業所得稅結算申報書影本",
+     "annex": null,
+     "note": "新創未滿一年者以最近一期營業稅申報書替代"
+    },
+    {
+     "name": "營利事業無欠稅證明",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "計畫書",
+     "annex": null,
+     "note": "一式7份並附電子檔"
+    },
+    {
+     "name": "僱用勞保員工人數證明文件",
+     "annex": null,
+     "note": "如最近1個月勞工保險局保險費繳款單"
+    },
+    {
+     "name": "其他經本局指定之證明文件",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "與學校合作證明",
+     "annex": null,
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "資格審查",
+     "技術審查委員會議審查",
+     "聯席會議審查"
+    ],
+    "criteria": [
+     "研發內涵20分",
+     "研發能力20分",
+     "產業發展效益30分",
+     "實施方法15分",
+     "研發團隊5分",
+     "經費編列10分"
+    ]
+   },
+   "timeline": {
+    "execution_period": "計畫期程最長8個月，不得短於6個月；核定通知函發文日起30日內簽約",
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [
+    {
+     "title": "臺中市智慧機械軟體與AI軟體研發補助計畫.docx",
+     "url": "https://law.taichung.gov.tw/Download.ashx?FileID=33803&id=GL003471&type=LAW",
+     "kind": "docx",
+     "sha256": "f881fc1e67bb0dd1c7567fd115b8596ce41a7e259f1ed012eb5497665978daa6",
+     "doc_version": "107年7月6日訂定發佈"
+    },
+    {
+     "title": "臺中市智慧機械軟體與AI軟體研發補助計畫.odt",
+     "url": "https://law.taichung.gov.tw/Download.ashx?FileID=33804&id=GL003471&type=LAW",
+     "kind": "odt",
+     "sha256": "bcc5c2bea9bbbd28604f95c8d98f87f8ae089e7aae9c70ab0bc87c73c8249b42",
+     "doc_version": "107年7月6日訂定發佈"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "由臺中市政府經濟發展局（以下簡稱本局）辦理「智慧機械軟體與AI軟體研發補助計畫」",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "申請補助上限新臺幣100萬元整，廠商自籌款占計畫總經費比率須達50％以上。",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "期初(簽約)支付補助款50％，俟期末提出結案報告後，再支付其餘(50%)款項。",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "由廠商提出申請並須結合臺中市大專院校，進行智慧機械軟體或AI軟體研發，始得申請計畫補助。",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "財務狀況符合淨值達實收資本額二分之一（股東權益/實收股本支出額） 以上。",
+     "doc": "D4"
+    },
+    {
+     "field": "required_documents",
+     "quote": "申請研發計畫應備妥以下資料：（所附文件如為影本，請加蓋公司及負責人印章）",
+     "doc": "D4"
+    },
+    {
+     "field": "review",
+     "quote": "審查方式分為資格審查、技術審查委員會議審查及聯席會議審查。",
+     "doc": "D4"
+    },
+    {
+     "field": "timeline",
+     "quote": "申請計畫期程最長8個月，但不得短於6個月。申請計畫期程如本局另有規定者，從其規定。",
+     "doc": "D4"
+    }
+   ],
+   "field_confidence": {
+    "funding": "low",
+    "eligibility": "high",
+    "required_documents": "high"
+   },
+   "review_flags": [
+    "原文為107年7月6日訂定的行政規則，不是115或116年度的受理公告",
+    "原文沒有收件期間、截止日、申請管道或聯絡窗口",
+    "委託研究費比例前後不一致：本文寫「應佔總經費金額30%以上」，附件寫「最少占計畫補助總經費30%以上」",
+    "D2為法規系統使用手冊，與本計畫無關"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": null
+  }
+ }
+}

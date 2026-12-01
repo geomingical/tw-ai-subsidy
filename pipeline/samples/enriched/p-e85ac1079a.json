@@ -1,0 +1,188 @@
+{
+ "id": "p-e85ac1079a",
+ "title": "教育部中小學教師教學創新行動計畫－AI前瞻教學創新計畫",
+ "fields": {
+  "summary": "申請人須為中小學現職編制內合格專任教師，且服務年資累計 3 年以上。計畫補助教師運用生成式 AI 發展創新教學、教材、評量或人機協作模式。每案原則補助新臺幣 10 萬元，有特殊需求可加列雲端運算 API 使用費，最多 2 萬元，全案最高 12 萬元。申請期間為 2026 年 12 月 1 日至 2027 年 2 月 28 日，須依附件 2、附件 3 格式至線上平臺填寫資料並上傳文件。",
+  "eligibility_summary": "限中小學現職編制內合格專任教師，不含代理、代課及兼任教師。截至申請當學年度，在高級中等以下學校擔任專任教師的年資須累計 3 年以上。同一教學實踐研究內容不得重複申請教育部其他單位補助，也不得作為學位論文內容；申請時須揭露並說明與學位論文的差異。兼任主持人須事先取得學校書面核准。",
+  "amount_text": "每案以新臺幣 10 萬元為原則；特殊需求可另申請，上限 2 萬元；合計最高 12 萬元。人事費總額以 4 萬元為限，資本門項目不補助。",
+  "amount_unit": "每案",
+  "amount_payment": "由國立臺灣科技大學將經費直接撥付至計畫執行教師所屬中小學，由學校辦理報支與核銷。學校須發函請款，並檢附領據正本、核定經費概算表及金融機構帳戶資料；撥付期次依核定通知及契約約定辦理。",
+  "deadline_text": "申請期限：115年12月1日起至116年2月28日止",
+  "apply_url": "https://edu-ai-project.com/",
+  "applicant_labels": [
+   "中小學現職編制內合格專任教師"
+  ],
+  "themes": [
+   "AI Agent與自主學習",
+   "AI×學科跨域",
+   "新型態評量",
+   "人機協作"
+  ],
+  "amount_max_ntd": 120000,
+  "amount_tiers": [
+   {
+    "label": "原則額度",
+    "max_ntd": 100000,
+    "unit": "每案",
+    "condition": "一般計畫"
+   },
+   {
+    "label": "特殊需求（雲端運算API使用費）",
+    "max_ntd": 20000,
+    "unit": "每案",
+    "condition": "須另行提出經費申請說明，列於經費規劃表第12項"
+   },
+   {
+    "label": "全案上限",
+    "max_ntd": 120000,
+    "unit": "每案",
+    "condition": "原則額度加特殊需求合計"
+   }
+  ],
+  "opens_on": "2026-12-01",
+  "closes_on": "2027-02-28",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://proj.moe.edu.tw/ai-teaching/News_Content.aspx?n=8446&s=24707"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小學現職編制內合格專任教師"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "代理教師",
+     "代課教師",
+     "兼任教師",
+     "以同一教學實踐研究內容重複申請教育部其他單位補助",
+     "學位論文研究內容"
+    ],
+    "other": [
+     "截至申請當學年度，於高級中等以下學校擔任編制內合格專任教師的年資須累計3年（含）以上",
+     "兼任主持人須事先填具申請書，經學校書面核准",
+     "申請時須揭露並具體說明與學位論文的差異"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上平臺",
+    "system_url": "https://edu-ai-project.com/",
+    "submission_address": null,
+    "steps": [
+     "依附件2申請書及附件3經費規劃表格式，預先研擬實施主題、工作項目及經費需求",
+     "於申請期限內至線上平臺完成資料填寫及相關文件上傳"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "計畫申請書",
+     "annex": "附件2",
+     "note": "須經服務學校同意，由校長（或代表人）及計畫主持人核章"
+    },
+    {
+     "name": "實施經費規劃表",
+     "annex": "附件3",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "由教育部邀請專家學者組成審查小組審查"
+    ],
+    "criteria": [
+     "解決教育現場之重要問題",
+     "教學方法與學習評量之創新構想與作為",
+     "AI應用的必要性",
+     "教師AI應用能力與經驗"
+    ]
+   },
+   "timeline": {
+    "execution_period": "自核定日起至2028-03-31",
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [
+    {
+     "title": "教育部「中小學教師教學創新行動計畫」─AI前瞻教學創新計畫徵件須知",
+     "url": "https://ws-proj.moe.edu.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNjA5L3JlbGZpbGUvMTUwNTEvMjQ3MDcvOTNlODdlYzgtNjNlZS00NjQ5LWIwN2MtMWNkNzBjMDgyODQ4Lm9kdA%3D%3D&n=QUnliY3nnrvmlZnlrbjlibXmlrDoqIjnlavlvrXku7bnsKHnq6Aub2R0",
+     "kind": "odt",
+     "sha256": "0276db19fd2b4ecf8eaf4d2198f62b3f406c72b98bd8ba6b4a5553be29e714b9",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "申請期限：115年12月1日起至116年2月28日止。",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "可支應額度以新臺幣(以下同)10萬元為原則，倘有特殊需求，須另行提出經費申請之說明，上限為2萬元，合計共12萬元為上限。",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "由國立臺灣科技大學將實施經費直接撥付至計畫執行教師所屬之中小學",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "中小學之現職編制內合格專任教師，不含代理、代課及兼任教師。",
+     "doc": "D4"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "線上平臺連結：https://edu-ai-project.com/。",
+     "doc": "D4"
+    },
+    {
+     "field": "required_documents",
+     "quote": "請依本計畫申請書附件2及實施經費規劃表附件3之格式，預先研擬計畫實施主題、工作項目及經費需求等內容",
+     "doc": "D4"
+    },
+    {
+     "field": "review",
+     "quote": "審查作業由本部邀請相關專家學者組成審查小組進行審查。",
+     "doc": "D4"
+    },
+    {
+     "field": "timeline",
+     "quote": "自核定日起至117年3月31日。",
+     "doc": "D4"
+    },
+    {
+     "field": "status",
+     "quote": "並於申請期限內至線上平臺完成資料填寫及相關文件上傳。",
+     "doc": "D4"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium"
+   },
+   "review_flags": [
+    "原文未提供聯絡窗口（電話、Email）",
+    "原文未寫明執行或受託單位；國立臺灣科技大學僅在經費撥付段落出現",
+    "原文未說明截止日的認定基準（例如系統送出時間），也沒有截止時刻",
+    "申請書及經費規劃表範本的計畫期程留白（116年○月○日），屬範本空格"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "申請期間為2026-12-01至2027-02-28；計畫期程自核定日起至2028-03-31。"
+  }
+ }
+}

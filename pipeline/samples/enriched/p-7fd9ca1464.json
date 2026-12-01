@@ -1,0 +1,105 @@
+{
+ "id": "p-7fd9ca1464",
+ "title": "中小微企業數位轉型計畫",
+ "fields": {
+  "summary": "115年度經濟部中小及新創企業署「中小微企業數位轉型計畫」以輔導服務為主，對象是符合中小企業認定標準的中小微企業。服務分三項：一對一專家顧問諮詢；依品牌行銷、顧客及營收管理、企業營運三大領域媒合數位工具並提供導入資源；與全家好賣+、iOPEN Mall、PChome 24h購物等通路合作，協助電商上架與曝光。原文沒有寫補助金額和申請方式。",
+  "eligibility_summary": "須是依法辦理公司或商業登記的中小微企業店家／公司，實收資本額新臺幣1億元以下，或經常僱用員工未滿200人。數位工具導入服務另排除以下情形：陸資來臺投資事業、銀行拒絕往來戶、營業狀況為解散或歇業、同一事項曾獲政府機關或本辦法獎勵補助。",
+  "applicant_labels": [
+   "中小微企業",
+   "中小微企業店家／公司"
+  ],
+  "themes": [
+   "數位轉型",
+   "數位工具導入",
+   "專家顧問諮詢",
+   "電商通路拓展"
+  ],
+  "source_urls": [
+   "https://www.support.sme.gov.tw/cloudsme/web/index.php"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小微企業店家",
+     "公司"
+    ],
+    "registration": "須依法辦理公司或商業登記",
+    "sme_definition": "符合我國中小企業認定標準：實收資本額新臺幣1億元以下，或經常僱用員工未滿200人",
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "屬陸資來臺投資事業",
+     "屬銀行拒絕往來戶",
+     "營業狀況為解散、歇業",
+     "同一事項曾獲政府機關或本辦法獎勵補助者"
+    ],
+    "other": [
+     "上述排除條件見於「數位工具導入」服務說明"
+    ]
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "專案辦公室",
+     "name": null,
+     "tel": "02-77378074",
+     "email": null
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "eligibility",
+     "quote": "本計畫服務對象為符合我國中小企業認定標準之中小微企業店家／公司（依法辦理公司或商業登記，且實收資本額新臺幣 1 億元以下，或經常僱用員工未滿 200 人）。",
+     "doc": "D2"
+    },
+    {
+     "field": "eligibility",
+     "quote": "4. 同一事項曾獲政府機關或本辦法獎勵補助者。",
+     "doc": "D2"
+    },
+    {
+     "field": "contacts",
+     "quote": "計畫諮詢專線｜02-77378074",
+     "doc": "D2"
+    }
+   ],
+   "field_confidence": {
+    "eligibility": "high",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "原文只有入口頁和計畫列表摘要，沒有申請期間、補助金額、申請方式及應備文件",
+    "「懶人包」「完整計畫內容」的連結內容沒有提供，需要另外查核",
+    "頁尾「執行單位：」後面是空白，沒寫執行單位名稱",
+    "聯絡信箱在原文中被遮蔽為[email protected]，無法取得",
+    "計畫偏向輔導和資源媒合，不是現金補助",
+    "資料為115年度（2026）"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": null
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "p-f077cf73f9",
+ "title": "116年度教育部補助創新典範資訊軟體人才培育計畫",
+ "fields": {
+  "summary": "教育部依「補助推動人文及科技教育先導型計畫要點」辦理，鼓勵大專校院培育具資訊軟體核心能力、能運用生成式AI並與領域專家協作的人才。申請免備文，須在115年11月9日前到線上申請系統完成申請，並上傳用印後的計畫書電子檔。計畫書分A類、B類格式。公告頁沒有寫補助金額。",
+  "eligibility_summary": "公告頁只寫本計畫鼓勵大專校院培育創新典範資訊軟體人才，並稱申請對象為「有意申請計畫學校」。詳細資格與排除條件應在徵件須知PDF裡，但原文沒有提供PDF內容。",
+  "deadline_text": "115年11月9日（星期一）前完成線上申請及用印後計畫書電子檔上傳作業，逾期未完成者不予受理",
+  "apply_url": "https://apply.itsa.org.tw",
+  "applicant_labels": [
+   "大專校院",
+   "申請計畫學校"
+  ],
+  "themes": [
+   "資訊軟體人才培育",
+   "生成式AI",
+   "數位轉型",
+   "高等教育"
+  ],
+  "closes_on": "2026-11-09",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.moe.gov.tw/News_Content.aspx?n=4F8ED5441E33EA7B&s=DEDA42FBC2BDC49F",
+   "https://apply.itsa.org.tw/post/76"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "大專校院"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": "線上申請（免備文）",
+    "system_url": "https://apply.itsa.org.tw",
+    "submission_address": null,
+    "steps": [
+     "到本計畫線上申請系統完成線上申請",
+     "上傳用印後的計畫書電子檔"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "用印後計畫書電子檔",
+     "annex": "116年度A類計畫申請書／116年度B類計畫申請書（公告版）",
+     "note": "依申請類別使用A類或B類格式"
+    }
+   ],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": [
+     "臺北場：115年10月2日（五）上午10時30分，集思北科大會議中心3樓艾爾法廳（301會議室）",
+     "臺中場：115年10月6日（二）上午10時30分，集思新烏日會議中心4樓史蒂文生廳（402會議室）",
+     "臺南場：115年10月7日（三）下午2時30分，集思大臺南會展中心1樓努山塔里亞A廳",
+     "說明會線上報名至115年9月29日（二）下午5時止：https://forms.gle/KfsBtUiuMErhtbPL6"
+    ]
+   },
+   "contacts": [
+    {
+     "org": null,
+     "name": "郭欣怡小姐（申請疑問）",
+     "tel": "(02)-2771-2171轉3890",
+     "email": "sykuo26@mail.ntut.edu.tw"
+    },
+    {
+     "org": null,
+     "name": "鄭嘉和先生（系統問題）",
+     "tel": "(06)2757575 分機62520轉1005",
+     "email": "a24622089@gmail.com"
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "申請方式：免備文，請於115年11月9日（星期一）前至本計畫線上申請系統",
+     "doc": "D3"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "完成線上申請及用印後計畫書電子檔上傳作業，逾期未完成線上申請及計畫書電子檔上傳者，不予受理。",
+     "doc": "D3"
+    },
+    {
+     "field": "required_documents",
+     "quote": "116年度A類計畫申請書(公告版)_創新典範資訊軟體人才培育計畫.pdf",
+     "doc": "D3"
+    },
+    {
+     "field": "eligibility",
+     "quote": "本徵件須知旨為鼓勵大專校院培育具備關鍵資訊軟體核心能力",
+     "doc": "D3"
+    },
+    {
+     "field": "timeline",
+     "quote": "(一)臺北場：115年10月2日（星期五）上午10時30分假集思北科大會議中心3樓艾爾法廳（301會議室）辦理。",
+     "doc": "D3"
+    },
+    {
+     "field": "contacts",
+     "quote": "洽詢電話：（02）2771-2171轉3890 郭欣怡小姐",
+     "doc": "D3"
+    },
+    {
+     "field": "status",
+     "quote": "逾期未完成線上申請及計畫書電子檔上傳者，不予受理",
+     "doc": "D3"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "eligibility": "low",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "原文只有公告頁，沒有徵件須知、計畫簡要說明、A/B類申請書這幾份PDF的內文，所以補助金額、A/B類的差別、詳細資格與審查標準都無法抽取",
+    "公告頁沒有指名執行或受託單位",
+    "D2、D5–D13 是其他計畫（中小學PBL、沉浸科技等）或與本計畫無關的文件，已排除"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統線上申請及上傳完成時間",
+   "period_note": "截止日為115年11月9日（2026-11-09），原文寫「前」，沒有載明具體時刻"
+  }
+ }
+}

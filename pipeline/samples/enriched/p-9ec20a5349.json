@@ -1,0 +1,222 @@
+{
+ "id": "p-9ec20a5349",
+ "title": "強化創新創業國際鏈結補助（115年度）",
+ "fields": {
+  "executing_org": "亞矽暨AI政策執行中心",
+  "summary": "依我國法登記或立案的公司、行號、法人、機構或團體可以申請。計畫須有助於物聯網、AI、5G、資安、半導體、淨零等創新科技的國際交流合作，並具公共性。補助規劃設計費、空間租借、設備租借、印刷、展會報名、翻譯及經濟艙機票等費用，補助額不超過總經費50%，上限300萬元。115年1月26日至2月28日間以電子郵件線上送件。",
+  "eligibility_summary": "申請資格為依我國法登記或立案的公司、行號、法人、機構或團體，沒有資本額限制，但不含縣市政府及公立學校。採事前審查，已執行完畢或執行中的計畫不受理。同一單位每年原則以一案為限。",
+  "amount_text": "每案補助不超過計畫總經費50%，最高新臺幣300萬元",
+  "amount_unit": "每案",
+  "amount_payment": "計畫執行結束後一次撥款，須於計畫期程結束後一個月內送核銷文件",
+  "deadline_text": "自115年1月26日起至115年2月28日止，逾期不受理",
+  "applicant_labels": [
+   "公司",
+   "行號",
+   "法人",
+   "機構",
+   "團體"
+  ],
+  "themes": [
+   "創新創業",
+   "國際交流合作",
+   "新興科技",
+   "國際鏈結"
+  ],
+  "amount_max_ntd": 3000000,
+  "amount_ratio_pct": 50,
+  "opens_on": "2026-01-26",
+  "closes_on": "2026-02-28",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://www.ndc.gov.tw/nc_9469_39707"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "亞矽暨AI政策執行中心",
+   "eligibility": {
+    "applicant_types": [
+     "公司",
+     "行號",
+     "法人",
+     "機構",
+     "團體"
+    ],
+    "registration": "依我國法登記或立案",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "物聯網",
+     "人工智慧",
+     "5G",
+     "資安",
+     "虛擬及擴增實境",
+     "半導體",
+     "淨零"
+    ],
+    "consortium": "聯合提案者應自行協調一主辦單位提出申請",
+    "financial": "無資本額限制",
+    "exclusions": [
+     "縣市政府及公立學校",
+     "已執行完畢或執行中的計畫",
+     "補助項目不含廣告行銷費及製作費"
+    ],
+    "other": [
+     "計畫內容應具協助相關業者強化國際鏈結的公共性",
+     "同一單位每年原則以一案為限",
+     "計畫期程原則上於當年度執行完畢"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "電子郵件線上申請，不收紙本",
+    "system_url": null,
+    "submission_address": "國發會電子信箱（原文地址遭遮蔽）",
+    "steps": [
+     "於115年1月26日至2月28日間，把申請表、計畫書及立案或登記證明文件寄到國發會電子信箱",
+     "檔案過大時可附雲端連結並開放權限",
+     "資料不全者限期補正一次"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "補助申請表（含計畫摘要及收支明細表）",
+     "annex": "附件1",
+     "note": "申請表含摘要原則上不超過3頁"
+    },
+    {
+     "name": "完整計畫書",
+     "annex": null,
+     "note": "格式不拘，可用Word或PPT，須含計畫目標、內容、工作績效指標、收支預算明細表、執行期程、團隊介紹及實績"
+    },
+    {
+     "name": "公司立案或登記證明文件",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "公職人員及關係人身分關係揭露表",
+     "annex": null,
+     "note": "符合身分關係的申請單位才需填寫"
+    }
+   ],
+   "review": {
+    "stages": [
+     "業者、專家、學者審查，必要時請申請單位說明",
+     "書面通知審核結果",
+     "通過者依審查意見修正計畫書，經同意後執行"
+    ],
+    "criteria": [
+     "計畫內容的重要性、完整性、創新性及可行性",
+     "申請單位的專業執行能力",
+     "經費編列合理性",
+     "計畫的整體效益"
+    ]
+   },
+   "timeline": {
+    "execution_period": "預計4月上旬完成審查，原則上於115年10月15日前執行完畢",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "亞矽暨AI政策執行中心",
+     "name": "林小姐",
+     "tel": "(02)2518-2552#12",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "國家發展委員會強化創新創業國際鏈結補助作業要點",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTcwNy83YWQyZDcyOS1jMDc2LTQ0OTMtYjYyZS0yNDhmMDQzMjhiYzIub2R0&n=5ZyL5a6255m85bGV5aeU5ZOh5pyD5by35YyW5Ym15paw5Ym15qWt5ZyL6Zqb6Y%2bI57WQ6KOc5Yqp5L2c5qWt6KaB6bueLm9kdA%3d%3d&icon=.odt",
+     "kind": "odt",
+     "sha256": "1a2a18fd85911e0900179f73aa5bca5f41ac15de5eda8de78e619d734202b32e",
+     "doc_version": "中華民國114年3月18日發產字第1141000217號令修正"
+    },
+    {
+     "title": "國家發展委員會強化創新創業國際鏈結補助申請表",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTcwNy9iYTE2MDIyNy00ZDM4LTQ2OTctYTFiZC00MGQwMTNiNDZjM2Qub2R0&n=6ZmE5Lu2MeeUs%2biri%2bihqC5vZHQ%3d&icon=.odt",
+     "kind": "odt",
+     "sha256": "6aa3e4ea9311809ee1a137f6f4e01125800af2383ee9dc657b3a9467fb8d526a",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "自115年1月26日起至115年2月28日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "自115年1月26日起至115年2月28日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "本會補助金額不超過計畫總經費百分之五十，並以新臺幣三百萬元為限。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "經核定補助之案件，於計畫執行結束後採一次撥款方式辦理。",
+     "doc": "D2"
+    },
+    {
+     "field": "eligibility",
+     "quote": "只要是依我國法登記或立案的公司、行號、法人、機構或團體(不包含縣市政府及公立學校)，均可提出申請。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "為符合淨零碳排趨勢，使用線上申請，恕不接受紙本文件申請。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "請於申請期間內將申請表(包含計畫摘要及收支明細表)、計畫書及公司立案或登記證明文件",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "審查標準：就計畫內容之重要性、完整性、創新性及可行性，申請單位之專業執行能力、經費編列合理性及計畫之整體效益等綜合考量。",
+     "doc": "D2"
+    },
+    {
+     "field": "timeline",
+     "quote": "本年度的補助計畫預計在4月上旬完成審查，通過審核者應於本會所定期限內，根據審查意見修正計畫書",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "聯絡電話：林小姐(02)2518-2552#12",
+     "doc": "D1"
+    },
+    {
+     "field": "executing_org",
+     "quote": "承辦單位：亞矽暨AI政策執行中心",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "required_documents": "high",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "公告頁的收件電子信箱與承辦單位Email在原文中遭遮蔽（顯示為[email protected]），無法取得實際地址",
+    "作業要點版本為114年3月18日修正，公告則是115年度",
+    "公告頁條次「十二」重複出現",
+    "作業要點規定國發會得以專案補助方式辦理，不受公告申請期間限制",
+    "原文清單中的D15為經濟部中小及新創企業署個資同意書，與本計畫無關，未採用"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "115年度受理期間為2026-01-26至2026-02-28；查核日2026-12-01時已截止"
+  }
+ }
+}

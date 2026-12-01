@@ -1,0 +1,272 @@
+{
+ "id": "p-142a6f57a0",
+ "title": "AI+產業智慧共創實證計畫",
+ "fields": {
+  "executing_org": "台北市電腦商業同業公會",
+  "summary": "國內依法登記的獨資、合夥、有限合夥事業或公司都可以申請，可單一企業提出，也可2家以上企業聯合提出。計畫須在同一場域導入至少3項AI技術，結合5G O-RAN建構完整解決方案，並完成PoS驗證。政府補助款不得超過計畫總經費50%，其餘自籌。申請一律在線上系統送件，受理期間為114年8月21日至10月7日（已順延），採批次審查、擇優補助。",
+  "eligibility_summary": "申請者須為國內依法登記的獨資、合夥、有限合夥事業或公司，且不得為銀行拒絕往來戶，淨值須為正值。陸資投資企業及分公司不得申請。同一事業主體或同一負責人的數個事業主體，同一時期申請及執行的總件數不得超過3件。聯合申請時，每家企業都須符合上述資格。",
+  "amount_text": "補助不超過計畫總經費 50%，其餘由申請人自籌（原文未訂單案金額上限）",
+  "amount_unit": "每案",
+  "amount_payment": "全程審查、全程一次簽約，由受託法人或團體依約分期撥付；聯合型計畫的補助款先撥付主導企業，再由主導企業轉撥其他執行企業",
+  "self_funding_rule": "補助款以外的經費由申請人自籌；國外差旅費及每項無形資產引進、委託研究或驗證的補助比例都須低於50%",
+  "deadline_text": "受理期間自114年8月21日起至114年10月5日，依行政程序法第48條第4項規定順延至114年10月7日；最遲請於受理期間最後一日下午5時前完成線上申請作業，逾期不予受理",
+  "apply_url": "https://ndc5gsc.tca.org.tw/",
+  "applicant_labels": [
+   "企業",
+   "主導企業",
+   "聯合型計畫"
+  ],
+  "themes": [
+   "人工智慧應用",
+   "5G O-RAN",
+   "智慧場域實證",
+   "海外輸出"
+  ],
+  "amount_ratio_pct": 50,
+  "opens_on": "2025-08-21",
+  "closes_on": "2025-10-07",
+  "closes_at": "2025-10-07T17:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://www.ndc.gov.tw/nc_9469_39282"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "台北市電腦商業同業公會（計畫管理單位，受國家發展委員會委託）",
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立（依商業登記法、有限合夥法或公司法登記之本國事業）",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": "可由單一企業申請，或2家以上企業聯合申請（聯合型計畫），須互推1家主導企業，成員間須簽訂合作契約書；需求規格書鼓勵多家共同參與，其中至少三分之二為國內業者，並納入至少一家具創新能力的AI新創企業",
+    "financial": "不得為銀行拒絕往來戶，淨值（股東權益）須為正值；淨值以最近一年度會計師財務簽證查核報告書為準",
+    "exclusions": [
+     "陸資投資企業",
+     "本國設立及外國營利事業在臺設立之分公司",
+     "銀行拒絕往來戶",
+     "淨值為負",
+     "同一事業主體或同一負責人之數個事業主體，同一時期申請及執行本計畫總件數超過3件",
+     "已開發或已生產之產品或營運模式",
+     "使用中國大陸廠牌資通訊產品"
+    ],
+    "other": [
+     "須聲明最近三年未有嚴重違反環保、勞工、食安或身心障礙者權益保障相關法律且情節重大之情事",
+     "計畫經費不得用於電信業者應自行負擔之公眾網路基礎建設",
+     "資訊安全項目經費應占總經費7%以上"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://ndc5gsc.tca.org.tw/",
+    "submission_address": "臺北市中正區許昌街 42 號 9 樓",
+    "steps": [
+     "備妥應備申請資料，至線上系統填寫並送件",
+     "計畫辦公室進行資格文件初審",
+     "出席專業審查會議並簡報，同時提供第1至7項文件之用印正本",
+     "財務審查",
+     "出席審議會並簡報、答詢，經核定後函知結果",
+     "依審查意見修正計畫書後簽約執行"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "計畫申請表",
+     "annex": "附件貳",
+     "note": null
+    },
+    {
+     "name": "申請企業基本資料表",
+     "annex": "附件貳",
+     "note": "聯合申請企業均須檢附"
+    },
+    {
+     "name": "建議迴避之人員清單",
+     "annex": "附件貳",
+     "note": "聯合申請企業均須檢附"
+    },
+    {
+     "name": "企業申請計畫之個資同意書",
+     "annex": "附件貳",
+     "note": null
+    },
+    {
+     "name": "公職人員利益衝突迴避法第 14 條第 2 項公職人員之關係人身分關係揭露表",
+     "annex": "附件貳",
+     "note": null
+    },
+    {
+     "name": "公職人員利益衝突迴避法第 14 條第 2 項公職人員之關係人身分關係揭露表（事前）",
+     "annex": "附件貳",
+     "note": null
+    },
+    {
+     "name": "企業信用證明",
+     "annex": null,
+     "note": "票據交換機構於收件截止日前半年內出具之非拒絕往來戶及最近3年無退票紀錄證明，或會計師簽證財務報表、金融或徵信機構信用證明"
+    },
+    {
+     "name": "營利事業所得稅結算申報書",
+     "annex": null,
+     "note": "主導企業附最近3年、聯合申請企業附最近1年；實收資本額達3,000萬元以上者，另須附會計師財務簽證查核報告書"
+    },
+    {
+     "name": "計畫書電子檔",
+     "annex": "附件參",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "資格文件初審",
+     "專業審查（專業審查會）",
+     "財務審查（財團法人台灣中小企業聯合輔導基金會）",
+     "審議會審議核定"
+    ],
+    "criteria": [
+     "目標市場規劃與競爭分析",
+     "創新性與營運韌性",
+     "技術及服務可行性",
+     "國際市場推動與海外輸出",
+     "資訊安全規劃",
+     "計畫預期效益",
+     "團隊執行能力、整合程度及分工合理性",
+     "計畫合理性",
+     "其他有利審查項目"
+    ]
+   },
+   "timeline": {
+    "execution_period": "114年8月21日起至115年9月30日（2025-08-21 至 2026-09-30）",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "台北市電腦商業同業公會（受理單位）",
+     "name": null,
+     "tel": "02-2701-9808",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "國家發展委員會促進5G及人工智慧導入智慧城鄉物聯網創新應用補助辦法",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTI4Mi8yYzQ4Y2JkYi1iNmY3LTQwZGMtOTJlZC1iNTNkMTQxY2Q0ZTEucGRm&n=5ZyL5a6255m85bGV5aeU5ZOh5pyD5L%2bD6YCyNUflj4rkurrlt6XmmbrmhaflsI7lhaXmmbrmhafln47phInnianoga%2fntrLlibXmlrDmh4nnlKjoo5zliqnovqbms5UucGRm&icon=.pdf",
+     "kind": "pdf",
+     "sha256": "662b584fa5e09b01f9d03cb2727362d3f860495d0a2a66be6b692cf34cc7234a",
+     "doc_version": "110年4月21日發布"
+    },
+    {
+     "title": "國家發展委員會「AI+產業智慧共創實證計畫」徵案需求規格書",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTI4Mi9jMjQ1MGJhYi1kNmYyLTQ3ZGItOTY5MS1iMWQ5NjFmN2QzMzcucGRm&n=5ZyL5a6255m85bGV5aeU5ZOh5pyDQUkg55Si5qWt5pm65oWn5YWx5Ym15a%2bm6K2J6KiI55Wr5b615qGI6ZyA5rGC6KaP5qC85pu4LnBkZg%3d%3d&icon=.pdf",
+     "kind": "pdf",
+     "sha256": "7a025053782185c6557ff916f09eb1331d5616bf891e0db3a3a631056d437669",
+     "doc_version": "114年8月"
+    },
+    {
+     "title": "國家發展委員會AI+產業智慧共創實證計畫申請須知",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTI4Mi9lOTA2ODUyOC1jZWJlLTRkNmEtODlkOS1iNjM3NDU5NDgwYjkucGRm&n=5ZyL5a6255m85bGV5aeU5ZOh5pyDQUkg55Si5qWt5pm65oWn5YWx5Ym15a%2bm6K2J6KiI55Wr55Sz6KuL6aCI55%2blLnBkZg%3d%3d&icon=.pdf",
+     "kind": "pdf",
+     "sha256": "93d298abd57b28cdbee950418d0cac4f5ff4d0fe90a7c37c4ce71e9c17e420b8",
+     "doc_version": "114年8月"
+    },
+    {
+     "title": "申請公告（發產字第1141001409A號）",
+     "url": "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNjY3Ny8zOTI4Mi80MDExMGYzNi01NzJmLTQ5ZjktOTk1OC0yZjEzOTQwNDM3YWMucGRm&n=55Sz6KuL5YWs5ZGKLnBkZg%3d%3d&icon=.pdf",
+     "kind": "pdf",
+     "sha256": "4dee4b90bb342b34e1af1c45ff8d11fc62bc98d8b117e5862a4f29809c3625ec",
+     "doc_version": "114年8月21日"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "執行單位：台北市電腦商業同業公會",
+     "doc": "D3"
+    },
+    {
+     "field": "application_period",
+     "quote": "受理期間：自114年8月21日起至114年10月5日(依行政程序法第48條第4項規定順延至114年10月7日)。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "補助比例：廠商提出申請之政府補助款比例，不得超過計畫總經費之50%，其餘部分由申請人自籌。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "計畫係全程審查，通過之計畫 1 次全程簽約",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "非屬銀行拒絕往來戶，且淨值（股東權益）為正值。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "不得為本國設立及外國營利事業在臺設立之分公司。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "收件方式：採線上申請方式辦理(https://ndc5gsc.tca.org.tw/)，最遲請於受理期間最後一日下午5時前完成線上申請作業，逾期不予受理。",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "上述申請應備資料 1~7 項，申請企業須於出席專業審查會議時提供已用印之正本。",
+     "doc": "D4"
+    },
+    {
+     "field": "review",
+     "quote": "受理方式：本計畫採批次受理申請，批次審查後擇優補助。",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "計畫期程：自114年8月21日起至115年9月30日。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "或逕洽受理單位（聯絡電話：02-2701-9808)索取。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "受理期間：自114年8月21日起至114年10月5日(依行政程序法第48條第4項規定順延至114年10月7日)。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "high",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "原文為114年度（2025）梯次；未見115或116年度新公告",
+    "申請須知與公告函只寫「自公告日起45個日曆天」，公告頁則寫明114/8/21至10/5並順延至10/7，本表以公告頁為準",
+    "原文未訂單案補助金額上限，只規定補助比例不超過50%",
+    "D5公告函為OCR文字，部分內容有亂碼",
+    "D8附件內容是經濟部A+企業創新研發淬鍊計畫的計畫書格式，與本計畫無關，未採用；D6、D7、D9至D17亦與本計畫無關",
+    "申請須知另列傳真(02) 2701-9553及送件地址，但規定採線上申請",
+    "D5（pdf）為掃描圖檔 PDF，已以 OCR 讀取，請以原檔為準"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間（最後一日下午5時前完成線上申請）",
+   "period_note": "原定114/10/5截止，依行政程序法第48條第4項順延至114/10/7"
+  }
+ }
+}

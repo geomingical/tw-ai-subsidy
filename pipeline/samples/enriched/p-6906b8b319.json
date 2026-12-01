@@ -1,0 +1,162 @@
+{
+ "id": "p-6906b8b319",
+ "title": "115年數位服務創新補助計畫（含「AI核心數位服務」類別）",
+ "fields": {
+  "summary": "數位發展部數位產業署115年數位服務創新補助計畫，對象是行業分類為J582、J62、J63的國內軟體與資訊服務企業。計畫補助企業研發前瞻技術或創新解決方案，分為創新技術開發、AI核心數位服務、企業營運應用、終端消費應用、永續社會應用5類，每家企業限提1案。經費僅能編列研發經費，公告未載明補助金額。受理期間自2026-04-09公告日起至2026-05-18下午5時止，全程使用工商憑證在線上申請。",
+  "eligibility_summary": "須為國內依法登記的獨資、合夥、有限合夥事業或公司，行業分類為J582軟體出版業、J62電腦程式設計諮詢服務業或J63資訊服務業。不得為銀行拒絕往來戶，淨值須為正值。陸資投資企業、本國設立的分公司及外國營利事業在臺分公司均不得申請。每家企業擇1類別，限提1案。",
+  "amount_text": "公告未載明補助金額；經費限研發經費，各科目按比例編列補助款及自籌款",
+  "amount_unit": "每案",
+  "self_funding_rule": "各科目按比例編列補助款及自籌款，須符合會計科目與編列原則",
+  "deadline_text": "自公告日起至115年5月18日下午5時截止，逾期申請不予受理；截止日下午4時59分59秒前以電子方式申請（線上系統於下午5時關閉）",
+  "apply_url": "https://digiplus.adi.gov.tw",
+  "applicant_labels": [
+   "軟體與資訊服務企業",
+   "獨資、合夥、有限合夥事業或公司"
+  ],
+  "themes": [
+   "數位服務創新",
+   "AI核心數位服務",
+   "軟體研發",
+   "數位轉型"
+  ],
+  "opens_on": "2026-04-09",
+  "closes_on": "2026-05-18",
+  "closes_at": "2026-05-18T17:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032062/ch05/type3/gov87/num13/Eg.pdf"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "J582軟體出版業",
+     "J62電腦程式設計、諮詢及相關服務業",
+     "J63資訊服務業"
+    ],
+    "consortium": null,
+    "financial": "非屬銀行拒絕往來戶，公司淨值（權益總計或權益總額）為正值",
+    "exclusions": [
+     "陸資投資企業",
+     "本國設立的分公司",
+     "外國營利事業在臺設立的分公司"
+    ],
+    "other": [
+     "5類別中自行擇定1類別",
+     "每企業以提1案為上限",
+     "經費限研發經費，可編列6項科目"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請，不受理紙本",
+    "system_url": "https://digiplus.adi.gov.tw",
+    "submission_address": null,
+    "steps": [
+     "至DIGITAL＋數位創新補助平台網站下載申請須知（含計畫書格式）",
+     "使用工商憑證登入線上系統",
+     "於2026-05-18 16:59:59前完成電子申請"
+    ],
+    "requires_certificate": "True"
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": [
+     "計畫創新性：研發標的具創新力、競爭力及發展潛力",
+     "計畫可行性：計畫具明確的執行步驟與可行的工作規劃",
+     "效益合理性：計畫預期成果產出合理且可衡量之績效指標"
+    ]
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "財團法人台灣中小企業聯合輔導基金會",
+     "name": null,
+     "tel": "02-23966070",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "數位發展部數位產業署公告 產服字第1156000208號（行政院公報第032卷第062期）",
+     "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032062/ch05/type3/gov87/num13/Eg.pdf",
+     "kind": "pdf",
+     "sha256": "a32728cd425e6cd726c6602ac3e1e3c90d0ef1b7d264e228a9e1f0dea3ab43a9",
+     "doc_version": "2026-04-09"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "自公告日起至115年5月18日下午5時截止，逾期申請不予",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "全程採線上申請（網址：https://digiplus.adi.gov.tw，並須",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "（一）國內依法登記成立之獨資、合夥、有限合夥事業或公司，且申請企",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "六、本計畫企業所編列計畫經費僅限定為研發經費，計畫經費編列科目為：",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "或驗證費、（5）國內差旅費、（6）創新服務推廣費等6項，各科目按比例",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "（一）計畫創新性：研發標的具創新力、競爭力及發展潛力。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "八、諮詢服務：財團法人台灣中小企業聯合輔導基金會（臺北市中正區漢口街",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "自公告日起至115年5月18日下午5時截止，逾期申請不予",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "low",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "公告未載明補助金額與補助比例，詳見申請須知（原文未提供）",
+    "應備文件列於申請須知，本次原文未含申請須知",
+    "公告未載明執行單位；財團法人台灣中小企業聯合輔導基金會僅列為諮詢窗口"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "線上系統送出時間（系統於截止日下午5時關閉）",
+   "period_note": "受理期間自2026-04-09公告日起至2026-05-18下午5時止；須於16:59:59前完成送出"
+  }
+ }
+}

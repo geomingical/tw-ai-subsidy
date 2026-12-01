@@ -1,0 +1,302 @@
+{
+ "_doc_files": {
+  "D1": "docs/moa_smartag2/手冊.raw.txt",
+  "D2": "docs/moa_smartag2/手冊.docx.txt",
+  "D3": "docs/moa_smartag2/公告頁.txt"
+ },
+ "name": "116年度AI增能共創智慧農業2.0—技術模組整合擴散應用輔導計畫",
+ "program_year_roc": 116,
+ "agency": "農業部（農業科技司）",
+ "parent_agency": "農業部",
+ "executing_org": null,
+ "level": "中央",
+ "funding_type": "輔導",
+ "ai_relevance": "AI為主題",
+ "themes": [
+  "智慧農業技術導入",
+  "AI/數位化/自動化技術擴散"
+ ],
+ "summary": "輔導技服業者、農企業、農民團體把農業部公告的智慧農業技術導入場域；依類型每場域最高 5 萬／50 萬／100 萬元，輔導經費不超過總經費 50% 且須小於自籌款；紙本掛號郵寄。",
+ "application_period": {
+  "opens": "2026-11-06",
+  "closes_at": "2026-12-15T17:00:00+08:00",
+  "rolling": false,
+  "until_budget_exhausted": false,
+  "deadline_basis": "郵戳",
+  "note": "手冊寫『前送達農業部』又寫『以郵戳日期為憑』；公告頁寫『掛號郵寄(郵戳為憑)』"
+ },
+ "funding": {
+  "max_per_case_ntd": null,
+  "unit": "每場域",
+  "max_ratio_pct": 50,
+  "self_funding_rule": "申請輔導經費須小於自籌款",
+  "tiers": [
+   {
+    "label": "單一技術導入型",
+    "max_ntd": 50000,
+    "unit": "每場域",
+    "condition": "申請人限技服業者；每項計畫至少導入5個場域"
+   },
+   {
+    "label": "多元技術套組型",
+    "max_ntd": 500000,
+    "unit": "每場域",
+    "condition": "串接3項以上農業部智慧農業技術；至少3場域"
+   },
+   {
+    "label": "多元整廠擴散型",
+    "max_ntd": 1000000,
+    "unit": "每場域",
+    "condition": "串接2項以上且涵蓋資料蒐集、自動控制及決策應用；至少1場域"
+   }
+  ],
+  "payment": null
+ },
+ "eligibility": {
+  "applicant_types": [
+   "技術服務業者",
+   "農企業",
+   "農民團體"
+  ],
+  "registration": "農企業須依法辦理公司、有限合夥或商業登記；技服業者須通過智慧農業科技服務機構能量登錄",
+  "sme_definition": null,
+  "establishment_age": null,
+  "region": [
+   "全國"
+  ],
+  "industries": [
+   "農業"
+  ],
+  "consortium": "每項計畫僅受理單一業者/農民團體獨立提案，不開放聯合申請",
+  "financial": "公司申請日前1年度淨值應為正值，且非銀行拒絕往來戶",
+  "exclusions": [
+   "陸資投資企業"
+  ],
+  "other": []
+ },
+ "how_to_apply": {
+  "channel": "郵寄",
+  "system_url": null,
+  "submission_address": "100臺北市中正區南海路37號（農業部）",
+  "steps": [
+   "備妥申請文件紙本1式2份",
+   "掛號郵寄，信封註明計畫名稱",
+   "收案與審查（補件限一次、2個工作日內）",
+   "核定函知、20個工作天內函送契約"
+  ],
+  "requires_certificate": null
+ },
+ "required_documents": [
+  {
+   "name": "計畫申請書（分單一、多元）",
+   "annex": "附件一",
+   "note": "加蓋單位印鑑及負責人章"
+  },
+  {
+   "name": "申請人資格證明文件",
+   "annex": null,
+   "note": "技服業者：能量登錄公文；農企業：登記證明；農民團體：設立許可"
+  },
+  {
+   "name": "計畫同意書與承諾書",
+   "annex": "附件二",
+   "note": null
+  },
+  {
+   "name": "蒐集個人資料告知事項暨個人資料提供同意書及保密契約書",
+   "annex": "附件三",
+   "note": null
+  },
+  {
+   "name": "建議審查迴避人員清單",
+   "annex": "附件四",
+   "note": "無也要填『無』"
+  },
+  {
+   "name": "科技輔導服務合作意向書",
+   "annex": "附件五",
+   "note": null
+  }
+ ],
+ "review": {
+  "stages": [
+   "收案與資格審查",
+   "審查",
+   "核定函知"
+  ],
+  "criteria": []
+ },
+ "timeline": {
+  "execution_period": "116年計畫核定日至116年11月30日止",
+  "briefings": [
+   "2026-11-17 10:00 視訊",
+   "2026-11-23 14:00 農業部1011會議室"
+  ]
+ },
+ "contacts": [
+  {
+   "org": "農業部",
+   "name": "陳小姐",
+   "tel": "02-23124007",
+   "email": "hitech@moa.gov.tw"
+  },
+  {
+   "org": "農業部",
+   "name": "詹小姐",
+   "tel": "02-23812991分機2201",
+   "email": "ycchan@moa.gov.tw"
+  }
+ ],
+ "documents": [
+  {
+   "title": "116年AI增能共創智慧農業2.0-技術模組整合擴散應用作業手冊(pdf)",
+   "url": "https://www.moa.gov.tw/redirect_files.php?id=62021",
+   "kind": "pdf",
+   "sha256": "bededbba42d4006fc175ce03dd01372969e197d26298480c5b8deb4959caa4bd",
+   "doc_version": null
+  },
+  {
+   "title": "同上(docx)",
+   "url": "https://www.moa.gov.tw/redirect_files.php?id=62022",
+   "kind": "docx",
+   "sha256": "a859550f5f0cc78a3537e580a022f9da12115eae75c759a49f16cb62ae9fdb05",
+   "doc_version": null
+  }
+ ],
+ "source_urls": [
+  "https://www.moa.gov.tw/theme_data.php?id=10343&sub_theme=hot&theme=news"
+ ],
+ "evidence": [
+  {
+   "field": "application_period.closes_at",
+   "doc": "D1",
+   "quote": "於公告日起至115年12月15日下午5時前送達農業部"
+  },
+  {
+   "field": "application_period.deadline_basis",
+   "doc": "D1",
+   "quote": "以郵戳日期為憑，逾期概不受理"
+  },
+  {
+   "field": "application_period.deadline_basis",
+   "doc": "D3",
+   "quote": "請於本(115)年12月15日下午5時前備妥文件掛號郵寄(郵戳為憑)"
+  },
+  {
+   "field": "application_period.opens",
+   "doc": "D3",
+   "quote": "發布日期：115-11-06"
+  },
+  {
+   "field": "funding.tiers",
+   "doc": "D2",
+   "quote": "輔導金額上限 | 最高5萬元/場域 | 最高50萬元/場域 | 最高100萬元/場域"
+  },
+  {
+   "field": "funding.tiers",
+   "doc": "D2",
+   "quote": "每項計畫至少 導入 5 個場域"
+  },
+  {
+   "field": "funding.max_ratio_pct",
+   "doc": "D1",
+   "quote": "申請輔導經費以計畫總經費之50%為上限"
+  },
+  {
+   "field": "funding.self_funding_rule",
+   "doc": "D1",
+   "quote": "申請輔導經費須小於自籌款"
+  },
+  {
+   "field": "eligibility.applicant_types",
+   "doc": "D1",
+   "quote": "智慧農業科技服務機構（以下簡稱：技服業者）：須為智慧農業技術服務業者能量登錄通過身分"
+  },
+  {
+   "field": "eligibility.applicant_types",
+   "doc": "D1",
+   "quote": "農民團體：指依農會法、漁會法、合作社法所組織之農會、漁會及農業合作社"
+  },
+  {
+   "field": "eligibility.exclusions",
+   "doc": "D1",
+   "quote": "依法辦理公司、有限合夥或商業登記之事業，並不得為陸資投資企業"
+  },
+  {
+   "field": "eligibility.financial",
+   "doc": "D1",
+   "quote": "申請日前1年度之公司淨值（股東權益）應為正值，且非屬銀行拒絕往來戶"
+  },
+  {
+   "field": "eligibility.consortium",
+   "doc": "D1",
+   "quote": "每項計畫僅受理單一業者/農民團體獨立提案，不開放聯合申請或共同研提"
+  },
+  {
+   "field": "how_to_apply.channel",
+   "doc": "D1",
+   "quote": "統一採掛號郵寄方式"
+  },
+  {
+   "field": "how_to_apply.submission_address",
+   "doc": "D1",
+   "quote": "100臺北市中正區南海路37號"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D2",
+   "quote": "建議審查迴避人員清單 | 如無迴避人員，仍須於表格內填「無」"
+  },
+  {
+   "field": "required_documents",
+   "doc": "D2",
+   "quote": "科技輔導服務合作意向書 | 計畫申請人應加蓋「單位印鑑」及「負責人章」檢附。 | 附件五"
+  },
+  {
+   "field": "timeline.execution_period",
+   "doc": "D1",
+   "quote": "自116年計畫核定日至116年11月30日止"
+  },
+  {
+   "field": "timeline.briefings",
+   "doc": "D3",
+   "quote": "本年11月17日上午10時(視訊會議)、11月23日下午2時(本部1011會議室)"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "02-23124007陳小姐、02-23812991分機2201詹小姐"
+  },
+  {
+   "field": "contacts",
+   "doc": "D1",
+   "quote": "hitech@moa.gov.tw、ycchan@moa.gov.tw"
+  },
+  {
+   "field": "review_flags",
+   "doc": "D1",
+   "quote": "115年12月7日前仍具有該身分"
+  },
+  {
+   "field": "review_flags",
+   "doc": "D1",
+   "quote": "須於115年12月31日前完成能量登錄並通過資格審查"
+  }
+ ],
+ "field_confidence": {
+  "application_period": "medium",
+  "funding": "medium",
+  "eligibility": "medium",
+  "how_to_apply": "high",
+  "required_documents": "high",
+  "contacts": "high",
+  "timeline": "high"
+ },
+ "review_flags": [
+  "截止依據：手冊同時寫『前送達』與『以郵戳日期為憑』",
+  "技服業者身分基準日：一處寫115/12/7前具身分，註腳寫115/12/31前完成登錄，需人工確認",
+  "PDF 表格（類型/上限）pdftotext 亂序，改用同份 DOCX 表格才正確",
+  "農業部列表另有 id=10330 標成『115年度』的同名公告，dedupe 需合併"
+ ],
+ "extracted_at": "2026-11-30T19:30:00+08:00"
+}

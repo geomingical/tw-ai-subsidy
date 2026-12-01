@@ -1,0 +1,4617 @@
+[
+  {
+    "id": "moa-smart-agri-2-116",
+    "title": "116年度AI增能共創智慧農業2.0—技術模組整合擴散應用輔導計畫",
+    "agency": "農業部（農業科技司）",
+    "parent_agency": "農業部",
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [
+      "技術服務業者",
+      "農企業",
+      "農民團體"
+    ],
+    "themes": [
+      "智慧農業技術導入",
+      "AI/數位化/自動化技術擴散"
+    ],
+    "summary": "輔導技服業者、農企業、農民團體把農業部公告的智慧農業技術導入場域；依類型每場域最高 5 萬／50 萬／100 萬元，輔導經費不超過總經費 50% 且須小於自籌款；紙本掛號郵寄。",
+    "eligibility_summary": "對象：技術服務業者、農企業、農民團體。農企業須依法辦理公司、有限合夥或商業登記；技服業者須通過智慧農業科技服務機構能量登錄。排除：陸資投資企業",
+    "amount_text": "單一技術導入型每場域最高 5 萬元；多元技術套組型每場域最高 50 萬元；多元整廠擴散型每場域最高 100 萬元；補助不超過總經費 50%，且申請輔導經費須小於自籌款",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": "每場域",
+    "amount_payment": null,
+    "amount_tiers": [
+      {
+        "label": "單一技術導入型",
+        "max_ntd": 50000,
+        "unit": "每場域",
+        "condition": "申請人限技服業者；每項計畫至少導入 5 個場域"
+      },
+      {
+        "label": "多元技術套組型",
+        "max_ntd": 500000,
+        "unit": "每場域",
+        "condition": "串接 3 項以上農業部智慧農業技術；至少 3 個場域"
+      },
+      {
+        "label": "多元整廠擴散型",
+        "max_ntd": 1000000,
+        "unit": "每場域",
+        "condition": "串接 2 項以上且涵蓋資料蒐集、自動控制及決策應用；至少 1 個場域"
+      }
+    ],
+    "self_funding_rule": "補助不超過總經費 50%，且申請輔導經費須小於自籌款",
+    "opens_on": "2026-11-06",
+    "closes_on": "2026-12-15",
+    "closes_at": "2026-12-15T17:00:00+08:00",
+    "deadline_text": "2026-12-15 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "closing_soon",
+    "official_url": "https://www.moa.gov.tw/theme_data.php?id=10343&sub_theme=hot&theme=news",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.moa.gov.tw/theme_data.php?id=10343&sub_theme=hot&theme=news"
+    ],
+    "notes": "農業部全球資訊網公告：即日起開放申請，115年12月15日下午5時前備妥文件掛號郵寄（郵戳為憑）。對象含智慧農業科技服務機構、農企業或農民團體。本次未從該新聞頁本文完整抽出各類型金額上限，細節以申請作業手冊／附件為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "full",
+    "detail": {
+      "executing_org": null,
+      "eligibility": {
+        "applicant_types": [
+          "技術服務業者",
+          "農企業",
+          "農民團體"
+        ],
+        "registration": "農企業須依法辦理公司、有限合夥或商業登記；技服業者須通過智慧農業科技服務機構能量登錄",
+        "sme_definition": null,
+        "establishment_age": null,
+        "region": [
+          "全國"
+        ],
+        "industries": [
+          "農業"
+        ],
+        "consortium": "每項計畫僅受理單一業者/農民團體獨立提案，不開放聯合申請",
+        "financial": "公司申請日前1年度淨值應為正值，且非銀行拒絕往來戶",
+        "exclusions": [
+          "陸資投資企業"
+        ],
+        "other": []
+      },
+      "how_to_apply": {
+        "channel": "郵寄",
+        "system_url": null,
+        "submission_address": "100臺北市中正區南海路37號（農業部）",
+        "steps": [
+          "備妥申請文件紙本1式2份",
+          "掛號郵寄，信封註明計畫名稱",
+          "收案與審查（補件限一次、2個工作日內）",
+          "核定函知、20個工作天內函送契約"
+        ],
+        "requires_certificate": null
+      },
+      "required_documents": [
+        {
+          "name": "計畫申請書（分單一、多元）",
+          "annex": "附件一",
+          "note": "加蓋單位印鑑及負責人章"
+        },
+        {
+          "name": "申請人資格證明文件",
+          "annex": null,
+          "note": "技服業者：能量登錄公文；農企業：登記證明；農民團體：設立許可"
+        },
+        {
+          "name": "計畫同意書與承諾書",
+          "annex": "附件二",
+          "note": null
+        },
+        {
+          "name": "蒐集個人資料告知事項暨個人資料提供同意書及保密契約書",
+          "annex": "附件三",
+          "note": null
+        },
+        {
+          "name": "建議審查迴避人員清單",
+          "annex": "附件四",
+          "note": "無也要填『無』"
+        },
+        {
+          "name": "科技輔導服務合作意向書",
+          "annex": "附件五",
+          "note": null
+        }
+      ],
+      "review": {
+        "stages": [
+          "收案與資格審查",
+          "審查",
+          "核定函知"
+        ],
+        "criteria": []
+      },
+      "timeline": {
+        "execution_period": "116年計畫核定日至116年11月30日止",
+        "briefings": [
+          "2026-11-17 10:00 視訊",
+          "2026-11-23 14:00 農業部1011會議室"
+        ]
+      },
+      "contacts": [
+        {
+          "org": "農業部",
+          "name": "陳小姐",
+          "tel": "02-23124007",
+          "email": "hitech@moa.gov.tw"
+        },
+        {
+          "org": "農業部",
+          "name": "詹小姐",
+          "tel": "02-23812991分機2201",
+          "email": "ycchan@moa.gov.tw"
+        }
+      ],
+      "documents": [
+        {
+          "title": "116年AI增能共創智慧農業2.0-技術模組整合擴散應用作業手冊(pdf)",
+          "url": "https://www.moa.gov.tw/redirect_files.php?id=62021",
+          "kind": "pdf",
+          "sha256": "bededbba42d4006fc175ce03dd01372969e197d26298480c5b8deb4959caa4bd",
+          "doc_version": null
+        },
+        {
+          "title": "同上(docx)",
+          "url": "https://www.moa.gov.tw/redirect_files.php?id=62022",
+          "kind": "docx",
+          "sha256": "a859550f5f0cc78a3537e580a022f9da12115eae75c759a49f16cb62ae9fdb05",
+          "doc_version": null
+        }
+      ],
+      "evidence": [
+        {
+          "field": "application_period.closes_at",
+          "doc": "D1",
+          "quote": "於公告日起至115年12月15日下午5時前送達農業部"
+        },
+        {
+          "field": "application_period.deadline_basis",
+          "doc": "D1",
+          "quote": "以郵戳日期為憑，逾期概不受理"
+        },
+        {
+          "field": "application_period.deadline_basis",
+          "doc": "D3",
+          "quote": "請於本(115)年12月15日下午5時前備妥文件掛號郵寄(郵戳為憑)"
+        },
+        {
+          "field": "application_period.opens",
+          "doc": "D3",
+          "quote": "發布日期：115-11-06"
+        },
+        {
+          "field": "funding.tiers",
+          "doc": "D2",
+          "quote": "輔導金額上限 | 最高5萬元/場域 | 最高50萬元/場域 | 最高100萬元/場域"
+        },
+        {
+          "field": "funding.tiers",
+          "doc": "D2",
+          "quote": "每項計畫至少 導入 5 個場域"
+        },
+        {
+          "field": "funding.max_ratio_pct",
+          "doc": "D1",
+          "quote": "申請輔導經費以計畫總經費之50%為上限"
+        },
+        {
+          "field": "funding.self_funding_rule",
+          "doc": "D1",
+          "quote": "申請輔導經費須小於自籌款"
+        },
+        {
+          "field": "eligibility.applicant_types",
+          "doc": "D1",
+          "quote": "智慧農業科技服務機構（以下簡稱：技服業者）：須為智慧農業技術服務業者能量登錄通過身分"
+        },
+        {
+          "field": "eligibility.applicant_types",
+          "doc": "D1",
+          "quote": "農民團體：指依農會法、漁會法、合作社法所組織之農會、漁會及農業合作社"
+        },
+        {
+          "field": "eligibility.exclusions",
+          "doc": "D1",
+          "quote": "依法辦理公司、有限合夥或商業登記之事業，並不得為陸資投資企業"
+        },
+        {
+          "field": "eligibility.financial",
+          "doc": "D1",
+          "quote": "申請日前1年度之公司淨值（股東權益）應為正值，且非屬銀行拒絕往來戶"
+        },
+        {
+          "field": "eligibility.consortium",
+          "doc": "D1",
+          "quote": "每項計畫僅受理單一業者/農民團體獨立提案，不開放聯合申請或共同研提"
+        },
+        {
+          "field": "how_to_apply.channel",
+          "doc": "D1",
+          "quote": "統一採掛號郵寄方式"
+        },
+        {
+          "field": "how_to_apply.submission_address",
+          "doc": "D1",
+          "quote": "100臺北市中正區南海路37號"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D2",
+          "quote": "建議審查迴避人員清單 | 如無迴避人員，仍須於表格內填「無」"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D2",
+          "quote": "科技輔導服務合作意向書 | 計畫申請人應加蓋「單位印鑑」及「負責人章」檢附。 | 附件五"
+        },
+        {
+          "field": "timeline.execution_period",
+          "doc": "D1",
+          "quote": "自116年計畫核定日至116年11月30日止"
+        },
+        {
+          "field": "timeline.briefings",
+          "doc": "D3",
+          "quote": "本年11月17日上午10時(視訊會議)、11月23日下午2時(本部1011會議室)"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "02-23124007陳小姐、02-23812991分機2201詹小姐"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "hitech@moa.gov.tw、ycchan@moa.gov.tw"
+        },
+        {
+          "field": "review_flags",
+          "doc": "D1",
+          "quote": "115年12月7日前仍具有該身分"
+        },
+        {
+          "field": "review_flags",
+          "doc": "D1",
+          "quote": "須於115年12月31日前完成能量登錄並通過資格審查"
+        }
+      ],
+      "field_confidence": {
+        "application_period": "medium",
+        "funding": "medium",
+        "eligibility": "medium",
+        "how_to_apply": "high",
+        "required_documents": "high",
+        "contacts": "high",
+        "timeline": "high"
+      },
+      "review_flags": [
+        "截止依據：手冊同時寫『前送達』與『以郵戳日期為憑』",
+        "技服業者身分基準日：一處寫115/12/7前具身分，註腳寫115/12/31前完成登錄，需人工確認",
+        "PDF 表格（類型/上限）pdftotext 亂序，改用同份 DOCX 表格才正確",
+        "農業部列表另有 id=10330 標成『115年度』的同名公告，dedupe 需合併"
+      ],
+      "extracted_at": "2026-11-30T19:30:00+08:00",
+      "deadline_basis": "郵戳",
+      "period_note": "手冊寫『前送達農業部』又寫『以郵戳日期為憑』；公告頁寫『掛號郵寄(郵戳為憑)』"
+    },
+    "correction_notes": [
+      "已依申請作業手冊修正：每場域上限依類型為 5 萬、50 萬、100 萬元；補助不超過總經費 50%，且須小於自籌款。"
+    ],
+    "origin": [
+      "programs.csv",
+      "samples/extracted"
+    ]
+  },
+  {
+    "id": "deeptech-cross-116",
+    "title": "116年度深科技驅動中小企業跨域創新計畫—企業跨域研發補助",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": "經濟部",
+    "executing_org": "財團法人中衛發展中心（受理窗口：SBIR計畫專案辦公室）",
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "中小企業",
+      "新創"
+    ],
+    "applicant_labels": [
+      "中小企業",
+      "新創"
+    ],
+    "themes": [
+      "代理式AI與領域應用(Agentic AI)",
+      "永續AI與災防管理(Sustainable AI)",
+      "物理AI與服務(Physical AI)"
+    ],
+    "summary": "補助 2 家以上中小企業組成跨域研發聯盟，就三個 AI 主軸擇一提出研發計畫；每案最高 900 萬元、補助款不超過總經費 50%，線上申請。",
+    "eligibility_summary": "對象：中小企業、新創。依法辦理國內公司登記、商業登記、有限合夥登記之營利事業。排除：5年內政府計畫重大違約、停權期間未滿、陸資投資（含轉委託單位）、外國營利事業在臺分公司及本國企業分公司、解散/撤銷/停業/歇業、重複申請相同或類似政府補助",
+    "amount_text": "每案最高新臺幣 900 萬元；補助不超過總經費 50%；補助款≦自籌款≦實收資本額（受理截止日前）",
+    "amount_max_ntd": 9000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": "每案",
+    "amount_payment": "執行單位撥付主導廠商；保留補助款總額30%為尾款",
+    "amount_tiers": [],
+    "self_funding_rule": "補助款≦自籌款≦實收資本額（受理截止日前）",
+    "opens_on": "2026-10-14",
+    "closes_on": "2026-12-07",
+    "closes_at": "2026-12-07T17:30:00+08:00",
+    "deadline_text": "2026-12-07 17:30（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "closing_soon",
+    "official_url": "https://sbir.sme.gov.tw/cross/info",
+    "apply_url": "https://sbir.sme.gov.tw/cross/info",
+    "source_urls": [
+      "https://sbir.sme.gov.tw/cross/info",
+      "https://sbir.sme.gov.tw/cross/download",
+      "https://www.sme.gov.tw/api/v1/rest/datastore/2275"
+    ],
+    "notes": "來源：新創圓夢網找資金開放資料（2026-11-09更新）及中企署業務消息API（2026-10-14公告申請須知）。主軸含代理式AI與領域應用（Agentic AI）、永續AI與災防管理、物理AI與服務，僅可擇一。至少2家中小企業組聯盟。每案補助上限900萬元、不得逾總經費50%。線上申請。",
+    "last_verified": "2026-11-30",
+    "detail_level": "full",
+    "detail": {
+      "executing_org": "財團法人中衛發展中心（受理窗口：SBIR計畫專案辦公室）",
+      "eligibility": {
+        "applicant_types": [
+          "中小企業",
+          "新創"
+        ],
+        "registration": "依法辦理國內公司登記、商業登記、有限合夥登記之營利事業",
+        "sme_definition": "實收資本額新臺幣一億元以下，或經常僱用員工數未滿二百人",
+        "establishment_age": null,
+        "region": [
+          "全國"
+        ],
+        "industries": [],
+        "consortium": "至少2家（含）以上中小企業組聯盟，推派1家主導廠商；成員間不得為關係人",
+        "financial": "3年內無欠繳應納稅捐",
+        "exclusions": [
+          "5年內政府計畫重大違約",
+          "停權期間未滿",
+          "陸資投資（含轉委託單位）",
+          "外國營利事業在臺分公司及本國企業分公司",
+          "解散/撤銷/停業/歇業",
+          "重複申請相同或類似政府補助"
+        ],
+        "other": [
+          "研發活動僅限我國管轄區域內",
+          "每一企業以參與1案為上限"
+        ]
+      },
+      "how_to_apply": {
+        "channel": "線上系統",
+        "system_url": "https://sbir.sme.gov.tw/cross/info",
+        "submission_address": null,
+        "steps": [
+          "線上填寫計畫申請表與計畫書並上傳應備文件",
+          "資格文件審查（可於3個工作天內補件）",
+          "實體會議審查",
+          "核定通知、簽約"
+        ],
+        "requires_certificate": null
+      },
+      "required_documents": [
+        {
+          "name": "計畫申請表",
+          "annex": "附件A",
+          "note": null
+        },
+        {
+          "name": "計畫書",
+          "annex": "附件B",
+          "note": null
+        },
+        {
+          "name": "最近一年年度損益及稅額計算表（新創未滿1年以最近一期營業稅申報書替代）",
+          "annex": null,
+          "note": "聯盟成員均須檢附"
+        },
+        {
+          "name": "最近一個月納稅義務人違章欠稅查復表（國稅與地方稅）",
+          "annex": null,
+          "note": "聯盟成員均須檢附"
+        },
+        {
+          "name": "最近一期勞保局投保單位被保險人名冊及投保人數資料",
+          "annex": null,
+          "note": "聯盟成員均須檢附"
+        },
+        {
+          "name": "蒐集個人資料告知事項暨個人資料提供同意書",
+          "annex": "附件E",
+          "note": "相關人員親簽"
+        },
+        {
+          "name": "公職人員及關係人身分關係揭露表（如適用）",
+          "annex": "附件K",
+          "note": null
+        },
+        {
+          "name": "跨域研發聯盟合作協議書",
+          "annex": "附件G",
+          "note": null
+        },
+        {
+          "name": "申請者自我檢查表",
+          "annex": "附件D",
+          "note": "加蓋公司及負責人印章"
+        },
+        {
+          "name": "計畫切結書",
+          "annex": "附件L",
+          "note": null
+        }
+      ],
+      "review": {
+        "stages": [
+          "資格文件審查",
+          "實體會議審查",
+          "核定"
+        ],
+        "criteria": [
+          "未來商業市場潛力",
+          "創新性與可行性",
+          "聯盟成員協作關係"
+        ]
+      },
+      "timeline": {
+        "execution_period": "公告核定日之當月第一日起至116年10月15日止（2027-10-15）",
+        "briefings": []
+      },
+      "contacts": [
+        {
+          "org": "SBIR計畫專案辦公室",
+          "name": null,
+          "tel": "0800-888-968",
+          "email": "sbir1@admail.csd.org.tw"
+        }
+      ],
+      "documents": [
+        {
+          "title": "116年度深科技驅動中小企業跨域創新計畫-申請須知（115年10月14日核定版）",
+          "url": "https://sbir.sme.gov.tw/download/home/116年度深科技驅動中小企業跨域創新計畫-申請須知WCenJV.pdf",
+          "kind": "pdf",
+          "sha256": "fcdc8915604332c510098699b6fb86fb3466552f1ba9fe9ca64964103fa20b78",
+          "doc_version": "115年10月14日核定版"
+        },
+        {
+          "title": "附件D：申請者自我檢查表",
+          "url": "https://sbir.sme.gov.tw/download/home/附件D：申請者自我檢查表xfKhry.docx",
+          "kind": "docx",
+          "sha256": "5410da83c830afd365d28a2cc80a44d4749a3631a01ee9500a1ed889f94aef99",
+          "doc_version": null
+        }
+      ],
+      "evidence": [
+        {
+          "field": "application_period.closes_at",
+          "doc": "D1",
+          "quote": "受理申請時間：公告日起至 115 年 12 月 7 日 17 時 30 分止，逾期申請者不予受理"
+        },
+        {
+          "field": "funding.max_per_case_ntd",
+          "doc": "D1",
+          "quote": "每案補助金額上限新臺幣900萬元"
+        },
+        {
+          "field": "funding.max_ratio_pct",
+          "doc": "D1",
+          "quote": "補助款不得超過申請補助計畫全案總經費之50%"
+        },
+        {
+          "field": "funding.self_funding_rule",
+          "doc": "D1",
+          "quote": "補助款≦自籌款≦實收資本額"
+        },
+        {
+          "field": "funding.payment",
+          "doc": "D1",
+          "quote": "保留補助款總額之30%作為計畫尾款"
+        },
+        {
+          "field": "eligibility.consortium",
+          "doc": "D1",
+          "quote": "至少由 2 家(含)以上中小企業共同組成聯盟申請"
+        },
+        {
+          "field": "eligibility.sme_definition",
+          "doc": "D1",
+          "quote": "實收資本額在新臺幣一億元以下，或經常僱用員工數未滿二百人"
+        },
+        {
+          "field": "eligibility.registration",
+          "doc": "D1",
+          "quote": "聯盟成員皆須為依法辦理國內公司登記、商業登記、有限合夥登記之營利事業"
+        },
+        {
+          "field": "eligibility.exclusions",
+          "doc": "D1",
+          "quote": "申請企業及其轉委託單位有陸資投資之情事"
+        },
+        {
+          "field": "eligibility.financial",
+          "doc": "D1",
+          "quote": "於 3 年內有欠繳應納稅捐情事"
+        },
+        {
+          "field": "eligibility.other",
+          "doc": "D1",
+          "quote": "研發活動僅限於我國管轄區域內"
+        },
+        {
+          "field": "themes",
+          "doc": "D1",
+          "quote": "代理式 AI 與領域應用(Agentic AI)"
+        },
+        {
+          "field": "how_to_apply.system_url",
+          "doc": "D1",
+          "quote": "線上申請逕至 SBIR 官網申請(網址：https://sbir.sme.gov.tw/cross/info)"
+        },
+        {
+          "field": "how_to_apply.channel",
+          "doc": "D1",
+          "quote": "每一企業以參與 1 案為上限，且皆採線上申請作業"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D1",
+          "quote": "(四)最近一個月申請公司之「納稅義務人違章欠稅查復表」"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D1",
+          "quote": "(八)檢附「跨域研發聯盟合作協議書」(附件 G)"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D3",
+          "quote": "申請者自我檢查表"
+        },
+        {
+          "field": "review",
+          "doc": "D2",
+          "quote": "八、審查原則：採實體會議審查"
+        },
+        {
+          "field": "timeline.execution_period",
+          "doc": "D1",
+          "quote": "計畫執行期間為公告核定日之當月第一日起算至116年10月15日止"
+        },
+        {
+          "field": "executing_org",
+          "doc": "D1",
+          "quote": "執 行 單 位 ： 財團法人中衛發展中心"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "諮 詢 電 話 ： 0800-888-968"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "sbir1@admail.csd.org.tw"
+        },
+        {
+          "field": "documents.doc_version",
+          "doc": "D1",
+          "quote": "115 年 10 月 14 日核定版"
+        }
+      ],
+      "field_confidence": {
+        "application_period": "high",
+        "funding": "high",
+        "eligibility": "high",
+        "how_to_apply": "high",
+        "required_documents": "high",
+        "review": "medium",
+        "contacts": "high",
+        "timeline": "high"
+      },
+      "review_flags": [
+        "opens 取自中企署 API 公告日 20261014（須知未寫具體開始日）"
+      ],
+      "extracted_at": "2026-11-30T19:30:00+08:00",
+      "deadline_basis": "系統送出時間",
+      "period_note": "公告日起至115年12月7日17時30分止"
+    },
+    "correction_notes": [],
+    "origin": [
+      "programs.csv",
+      "samples/extracted"
+    ]
+  },
+  {
+    "id": "p-6185f5a513",
+    "title": "小型企業創新研發計畫（SBIR）",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "中企署業務消息API於2026-11-26仍公告「115年度11月份決審會議核定名單」，可見115年持續運作。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "115年採按月決審（查核時已見11月核定名單）",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "rolling",
+    "source_status": "常態／循環受理",
+    "status": "rolling",
+    "official_url": "https://sbir.sme.gov.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://sbir.sme.gov.tw/"
+    ],
+    "notes": "中企署業務消息API於2026-11-26仍公告「115年度11月份決審會議核定名單」，可見115年持續運作。一般SBIR不限AI，但常為AI研發申請入口。個別梯次截止日以官網當期公告為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-ffa6c9ff3e",
+    "title": "協助傳統產業技術開發計畫（CITD）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方消息頁可見「116年度CITD研發補助開跑…即將開放申請，並於12月初舉辦4場廣宣說明會」。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "2026-11-30查核時尚未在官網消息頁讀到116年收件截止日",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "即將開放（116年度）",
+    "status": "pending",
+    "official_url": "https://keid.nat.gov.tw/citdweb/Web/CITD_News.aspx",
+    "apply_url": null,
+    "source_urls": [
+      "https://keid.nat.gov.tw/citdweb/Web/CITD_News.aspx"
+    ],
+    "notes": "官方消息頁可見「116年度CITD研發補助開跑…即將開放申請，並於12月初舉辦4場廣宣說明會」。計畫首頁：https://keid.nat.gov.tw/citdweb/Web/CITD_index.aspx 。非純AI計畫，但傳統產業技術開發常含智慧化／數位化題材。金額與類別以即將公布之116年須知為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-c8ea6c58c1",
+    "title": "產業人才投資方案（含AI／生成式AI等在職訓練補助）",
+    "agency": "勞動部勞動力發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "投資",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "個人"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "生成式AI"
+    ],
+    "summary": null,
+    "eligibility_summary": "發展署新聞頁 https://www.wda.gov.tw/News_Content.aspx?n=31&s=16685&sms=10306 說明該方案開辦AI等課程，並指出符合資格之在職勞工可獲訓練費用補助。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "依各開班課程報名截止（非單一計畫截止日）",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "rolling",
+    "source_status": "常態／循環受理",
+    "status": "rolling",
+    "official_url": "https://ojt.wda.gov.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://ojt.wda.gov.tw/"
+    ],
+    "notes": "發展署新聞頁 https://www.wda.gov.tw/News_Content.aspx?n=31&s=16685&sms=10306 說明該方案開辦AI等課程，並指出符合資格之在職勞工可獲訓練費用補助。報名入口為在職訓練網。屬訓練費用補助，不是研發計畫補助；補助比例與三年累計上限請以官網最新簡章為準（本次未完整轉錄百分比數字）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-5b7f685f18",
+    "title": "加強投資AI新創實施方案",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "投資",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "新創"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "新創"
+    ],
+    "summary": null,
+    "eligibility_summary": "來源：新創圓夢網找資金開放資料（2026-03-30更新）。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "無單一截止日（洽搭配投資人／專案辦公室）",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "rolling",
+    "source_status": "持續媒合（投資案，非補助款）",
+    "status": "rolling",
+    "official_url": "https://www.investai.org.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.investai.org.tw/"
+    ],
+    "notes": "來源：新創圓夢網找資金開放資料（2026-03-30更新）。對象為國內AI新創及數位經濟相關企業（不得為上市櫃）。資料載單次投資上限1億元、單一企業不得超過1.5億元，且投資比率等有限制。這是投資方案，不是傳統補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-0c0a876abd",
+    "title": "中小微企業AI創新應用輔導計畫（115年度）",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方歷史區公告（發布2026-03-30）：自公告日起至115年4月30日17時止，隨到隨審，紙本郵寄或親送資策會（台北市民生東路四段133號8樓）。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-04-30",
+    "closes_at": "2026-04-30T17:00:00+08:00",
+    "deadline_text": "2026-04-30 17:00（Asia/Taipei）；後續另有國際鏈結招募",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://wwwcdn.sme.gov.tw/article-tw-2814-14405",
+    "apply_url": null,
+    "source_urls": [
+      "https://wwwcdn.sme.gov.tw/article-tw-2814-14405"
+    ],
+    "notes": "官方歷史區公告（發布2026-03-30）：自公告日起至115年4月30日17時止，隨到隨審，紙本郵寄或親送資策會（台北市民生東路四段133號8樓）。2026-11-30 以 https://www.sme.gov.tw/article-tw-2275-14405 抓取回404，故以 wwwcdn 歷史區頁為可驗證URL。中企署消息API顯示6月仍有美／日國際鏈結招募與核定名單。輔導資源API仍列有此計畫。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-141919ebc8",
+    "title": "提升中小企業智慧化經營效能計畫",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "中企署輔導資源API列為輔導／諮詢類，重點為中小企業數位化與AI落地。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "計畫專頁仍在；本期收件狀態未從首頁本文確認",
+    "status": "pending",
+    "official_url": "https://smelearning.sme.gov.tw/smeai/",
+    "apply_url": null,
+    "source_urls": [
+      "https://smelearning.sme.gov.tw/smeai/"
+    ],
+    "notes": "中企署輔導資源API列為輔導／諮詢類，重點為中小企業數位化與AI落地。業務消息API於2026-07-20公告該計畫與「中小微企業數位轉型計畫」工服輔導案核定名單，可確認115年有執行。截止日請看專頁最新公告，本次未從首頁抽出。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-7fd9ca1464",
+    "title": "中小微企業數位轉型計畫",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "官網標題即為本計畫；輔導資源API有列。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "計畫專頁仍在；本期收件狀態未從首頁本文確認",
+    "status": "pending",
+    "official_url": "https://www.support.sme.gov.tw/cloudsme/web/index.php",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.support.sme.gov.tw/cloudsme/web/index.php"
+    ],
+    "notes": "官網標題即為本計畫；輔導資源API有列。非純AI，但案例與資源常含AI工具導入。2026-07-20有核定名單公告。細節以專頁「計畫與資源申請」為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-da306b5d5d",
+    "title": "次世代產業新創企業發展計畫（含深科技新創共創獎勵）",
+    "agency": "經濟部中小及新創企業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "獎勵",
+    "ai_relevance": null,
+    "audiences": [
+      "新創"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "新創"
+    ],
+    "summary": null,
+    "eligibility_summary": "輔導資源API列本計畫，說明聚焦半導體、AI、健康照護等新創。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-04-30",
+    "closes_at": "2026-04-30T17:00:00+08:00",
+    "deadline_text": "深科技新創共創等獎勵：找資金資料載115-04-30 17:00已截止",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "115年獎勵案已截止；計畫入口仍在",
+    "status": "closed",
+    "official_url": "https://startup.sme.gov.tw/taccplus/",
+    "apply_url": null,
+    "source_urls": [
+      "https://startup.sme.gov.tw/taccplus/"
+    ],
+    "notes": "輔導資源API列本計畫，說明聚焦半導體、AI、健康照護等新創。獎勵申請另見 https://taccplus-subsidy.com/technology/index.aspx （深科技新創共創，資料載每案獎勵金150萬元）。消息API於2026-06-01有核定名單。是否再開116年梯次需持續追蹤。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-d0495408ab",
+    "title": "115年AI創新服務研發補助計畫（DIGITAL+）",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已核對行政院公報第032卷第116期（2026-06-26刊登）PDF：分「AI創新應用服務」（上限500萬元）與「AI Agent整合服務」（上限2,000萬元），線上申請 https://digiplus.adi.gov.tw/ （須工商憑證）。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "須知公告日起算30日當日16:59:59（115年6月25日公告，約至2026-07-25前後；確切截止日以須知／系統為準）",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://moda.gov.tw/ADI/news/events/20044",
+    "apply_url": null,
+    "source_urls": [
+      "https://moda.gov.tw/ADI/news/events/20044"
+    ],
+    "notes": "已核對行政院公報第032卷第116期（2026-06-26刊登）PDF：分「AI創新應用服務」（上限500萬元）與「AI Agent整合服務」（上限2,000萬元），線上申請 https://digiplus.adi.gov.tw/ （須工商憑證）。公報PDF：https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032116/ch05/type3/gov87/num10/Eg.pdf 。注意DIGITAL+計畫列表頁仍殘留112年舊案，不可當作現況。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-9addf87e57",
+    "title": "115年AI領航智慧服務代理人推動計畫（DIGITAL+主題型）",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已核對行政院公報第032卷第176期（2026-09-21）PDF。",
+    "amount_text": "上限 670 萬元",
+    "amount_max_ntd": 6700000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "公告日起算30日當日16:59:59（公報公告日為115-09-21，約至2026-10-21前後；確切截止日以須知／系統為準）",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf"
+    ],
+    "notes": "已核對行政院公報第032卷第176期（2026-09-21）PDF。對應「AI新十大建設」百工百業AI化。類別為「智慧服務法遵代理人」與「傳統SaaS軟體AI代理人化」，補助經費上限各為新臺幣670萬元。申請網址同樣為 https://digiplus.adi.gov.tw/ 。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-9c8b9e2eee",
+    "title": "115年數位環境模型生成與數位去偏見解決方案補助計畫（DIGITAL+主題型）",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已核對行政院公報第032卷第144期（2026-08-06刊登，署函115年8月5日）PDF。",
+    "amount_text": "上限 1000 萬元，不超過總經費 50%",
+    "amount_max_ntd": 10000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-09-10",
+    "closes_at": "2026-09-10T17:00:00+08:00",
+    "deadline_text": "2026-09-10 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032144/ch05/type3/gov87/num8/Eg.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032144/ch05/type3/gov87/num8/Eg.pdf"
+    ],
+    "notes": "已核對行政院公報第032卷第144期（2026-08-06刊登，署函115年8月5日）PDF。每案補助上限1,000萬元、不得逾總經費50%；須與1家大專院校共同研發，並與場域營運業者合作驗證。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-6906b8b319",
+    "title": "115年數位服務創新補助計畫（含「AI核心數位服務」類別）",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已核對行政院公報第032卷第062期（2026-04-09）PDF。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-18",
+    "closes_at": "2026-05-18T17:00:00+08:00",
+    "deadline_text": "2026-05-18 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032062/ch05/type3/gov87/num13/Eg.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032062/ch05/type3/gov87/num13/Eg.pdf"
+    ],
+    "notes": "已核對行政院公報第032卷第062期（2026-04-09）PDF。五個類別含「AI核心數位服務」。線上申請 https://digiplus.adi.gov.tw/ ，截止當日16:59:59前、系統17時關閉。金額分項本次未全部轉錄，以公報附件為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-a5a969b96f",
+    "title": "A＋企業創新研發淬鍊計畫－AI應用躍昇計畫（114年度）",
+    "agency": "經濟部產業技術司（A+計畫專案辦公室）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方修正公告頁確認114年申請時程延至114年12月31日。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2025-12-31",
+    "closes_at": null,
+    "deadline_text": "展延至2025-12-31，隨到隨審（114年度）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（查核時未見115／116年新公告）",
+    "status": "closed",
+    "official_url": "https://service.moea.gov.tw/EE514/tw/aiip/50-6916.html",
+    "apply_url": null,
+    "source_urls": [
+      "https://service.moea.gov.tw/EE514/tw/aiip/50-6916.html"
+    ],
+    "notes": "官方修正公告頁確認114年申請時程延至114年12月31日。原始公告：https://service.moea.gov.tw/EE514/tw/aiip/50-6753.html 。最新消息總覽 https://service.moea.gov.tw/EE514/tw/aiip/50.html 在2026-11-30未列出該計畫之115／116年申請事項。是否再開下一年度需持續盯該消息頁。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-15a833f63b",
+    "title": "領航企業研發深耕計畫",
+    "agency": "經濟部產業技術司",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "A+體系下大型研發深耕計畫。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "計畫專頁存在；本期收件時程未從該頁本文確認",
+    "status": "pending",
+    "official_url": "https://service.moea.gov.tw/EE514/tw/aiip/217.html",
+    "apply_url": null,
+    "source_urls": [
+      "https://service.moea.gov.tw/EE514/tw/aiip/217.html"
+    ],
+    "notes": "A+體系下大型研發深耕計畫。投資臺灣入口網說明頁：https://investtaiwan.nat.gov.tw/showPagechtPolicy111_02?lang=cht&search=Policy111_02 。門檻高（投資臺灣頁面載明在臺研發投資與人力等條件，含新興AI模型及平臺技術領域）。適合追蹤，但不屬一般中小企業補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-c507bc4cbd",
+    "title": "製造業AI應用開發及擴散計畫（TIIP主題式）",
+    "agency": "經濟部產業發展署（產業升級創新平臺）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方公告頁明文：自公告日起至114年7月31日止。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2025-07-31",
+    "closes_at": null,
+    "deadline_text": "2025-07-31",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://eii.nat.gov.tw/tiip/news_page.php?m=1&pk=1106",
+    "apply_url": null,
+    "source_urls": [
+      "https://eii.nat.gov.tw/tiip/news_page.php?m=1&pk=1106"
+    ],
+    "notes": "官方公告頁明文：自公告日起至114年7月31日止。依據《經濟部協助產業創新活動補助獎勵及輔導辦法》。TIIP入口：https://eii.nat.gov.tw/tiip/index.php 。屬已結束之114年主題式案，列入清單以便對照下一波主題式AI案。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-5577d5f403",
+    "title": "中小製造業接班傳承AI應用數位轉型（主題式研發計畫，115年度）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "產發署115年度政府資訊公開頁標題即為本計畫。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "115年度須知已掛於政府資訊公開；收件是否仍開放本次未從頁面本文確認",
+    "status": "pending",
+    "official_url": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17250",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17250"
+    ],
+    "notes": "產發署115年度政府資訊公開頁標題即為本計畫。相關新聞：https://www.ida.gov.tw/ctlr?PRO=news.rwdNewsView&id=43106 。雲世代站「找補助」亦列出。本次未從公開頁本文讀到截止日（可能在申請須知PDF內），故截止日留空，不採用二手網站日期。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-f60b212da8",
+    "title": "智慧機械－產業聚落供應鏈數位串流暨AI應用（主題式研發計畫）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "產發署政府資訊公開頁發布日期顯示為2026-08-27，附申請須知PDF。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "115年度須知已掛於政府資訊公開；收件是否仍開放本次未從頁面本文確認",
+    "status": "pending",
+    "official_url": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17213",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17213"
+    ],
+    "notes": "產發署政府資訊公開頁發布日期顯示為2026-08-27，附申請須知PDF。聯絡單位為知識經濟產業組。截止日應以須知PDF為準，本次未開啟該PDF全文，故留空。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-9553aeed81",
+    "title": "雲市集工業館－AI工具庫點數補助計畫（115年度）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方公開頁有「雲市集工業館－AI_工具庫點數補助計畫申請須知(115).pdf」。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "115年度須知已掛於政府資訊公開（發布2026-09-09）；是否已截止本次未從頁面本文確認",
+    "status": "closed",
+    "official_url": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17251",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17251"
+    ],
+    "notes": "官方公開頁有「雲市集工業館－AI_工具庫點數補助計畫申請須知(115).pdf」。入口亦可從 https://keid.nat.gov.tw/cloud/Web/home.aspx 進入「雲端解方&AI工具庫」。二手文章常寫截止115-10-30、每家最高15萬點，但本次未在官方頁本文核對到這些數字，故不寫入deadline欄。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-438c08b8c5",
+    "title": "產業升級創新平臺輔導計畫（TIIP，常設入口）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "產業高值／創新優化／新興育成／主題式研發等類型的共同入口。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "依各子計畫公告",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "rolling",
+    "source_status": "常設申請入口（各子計畫時程不同）",
+    "status": "rolling",
+    "official_url": "https://eii.nat.gov.tw/tiip/index.php",
+    "apply_url": null,
+    "source_urls": [
+      "https://eii.nat.gov.tw/tiip/index.php"
+    ],
+    "notes": "產業高值／創新優化／新興育成／主題式研發等類型的共同入口。AI相關多以「主題式研發計畫」出現（如製造業AI、智慧機械+AI、接班傳承AI）。追蹤時應同時監看「主題式公告」與最新消息，而不是只收藏單一舊案。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-142a6f57a0",
+    "title": "AI+產業智慧共創實證計畫",
+    "agency": "國家發展委員會",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "新創"
+    ],
+    "summary": null,
+    "eligibility_summary": "來源：新創圓夢網找資金開放資料（2026-07-22更新）。",
+    "amount_text": "補助不超過總經費 50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "受理期間為公告日起45個日曆天（最後一日17:00）；資料未寫死公告日",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "找資金資料顯示計畫期程至115-09-30；應已過受理窗（需追蹤下一波）",
+    "status": "closed",
+    "official_url": "https://www.ndc.gov.tw/nc_9469_39282",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ndc.gov.tw/nc_9469_39282"
+    ],
+    "notes": "來源：新創圓夢網找資金開放資料（2026-07-22更新）。線上申請 https://ndc5gsc.tca.org.tw/ 。補助比例不得逾總經費50%。法源資料指向《國家發展委員會促進5G及人工智慧導入智慧城鄉物聯網創新應用補助辦法》。2026-11-30 直接抓取國發會該頁回403，URL仍作為官方連結保留。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-9ec20a5349",
+    "title": "強化創新創業國際鏈結補助（115年度）",
+    "agency": "國家發展委員會",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "新創"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "新創"
+    ],
+    "summary": null,
+    "eligibility_summary": "找資金開放資料（2026-07-20更新）寫明115年受理已截止，補助不超過總經費50%、以新臺幣300萬元為限；線上把申請表與計畫書寄至 startup@ndc.gov.tw 。",
+    "amount_text": "補助不超過總經費 50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-02-28",
+    "closes_at": null,
+    "deadline_text": "2026-01-26 至 2026-02-28",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤下一年度）",
+    "status": "closed",
+    "official_url": "https://www.ndc.gov.tw/nc_9469_39707",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ndc.gov.tw/nc_9469_39707"
+    ],
+    "notes": "找資金開放資料（2026-07-20更新）寫明115年受理已截止，補助不超過總經費50%、以新臺幣300萬元為限；線上把申請表與計畫書寄至 startup@ndc.gov.tw 。對象為依我國法登記或立案之公司、行號、法人、機構或團體。資料集要點：data.gov.tw/dataset/172657。直接抓取該國發會頁亦為403。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-cc36c20431",
+    "title": "115年度智慧雨林產業創生計畫－智慧製造領域",
+    "agency": "經濟部中小及新創企業署（大南方新矽谷）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧製造"
+    ],
+    "summary": null,
+    "eligibility_summary": "找資金開放資料（2026-01-15更新）：製造業者＋資服＋大專校院三方協作，導入AI解方。",
+    "amount_text": "補助不超過總經費 50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-01-20",
+    "closes_at": "2026-01-20T17:00:00+08:00",
+    "deadline_text": "2026-01-20 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://startup.sme.gov.tw/sirirp/News/22",
+    "apply_url": null,
+    "source_urls": [
+      "https://startup.sme.gov.tw/sirirp/News/22"
+    ],
+    "notes": "找資金開放資料（2026-01-15更新）：製造業者＋資服＋大專校院三方協作，導入AI解方。示範案原則500萬元、主題案1,000萬至2,000萬元，補助不得逾50%；資服上限150萬、大專校院上限500萬（國科會）。中企署消息API於2026-09-18公告主題／示範／擴散案核定名單。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-8e51b47333",
+    "title": "115年度智慧雨林產業創生計畫－智慧商業服務領域",
+    "agency": "經濟部商業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "找資金開放資料（2026-05-04更新）。",
+    "amount_text": "補助不超過總經費 50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-12",
+    "closes_at": "2026-05-12T17:00:00+08:00",
+    "deadline_text": "2026-05-12 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://startup.sme.gov.tw/sirirp/News/33",
+    "apply_url": null,
+    "source_urls": [
+      "https://startup.sme.gov.tw/sirirp/News/33"
+    ],
+    "notes": "找資金開放資料（2026-05-04更新）。場域須在嘉義、臺南、高雄或屏東；與中央廚房等商業服務場景相關。商業服務業者每年度補助上限資料載為3,000萬元、不得逾總經費50%；大專校院每年度上限500萬（國科會）。線上上傳網址資料記載為 https://pse.is/115kitchen 。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-524174c76a",
+    "title": "115年度智慧雨林產業創生計畫－健康照護領域",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "找資金開放資料（2026-03-30更新）載明已截止收件。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-01-20",
+    "closes_at": "2026-01-20T17:00:00+08:00",
+    "deadline_text": "2026-01-20 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://aihc.org.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://aihc.org.tw/"
+    ],
+    "notes": "找資金開放資料（2026-03-30更新）載明已截止收件。示範案資服上限650萬、主題案單年度上限1,500萬（最長2年），皆不得逾該業者執行經費50%；大專校院上限500萬（國科會）。場域須在大南方（嘉義、臺南、高雄、屏東）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-1c915c5beb",
+    "title": "115年度農業AI賦能業界參與計畫",
+    "agency": "農業部",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方公告頁可讀到補助上限：第一年（115年）委託客製開發AI系統以50萬元為上限；第二年工具推廣以30萬元為上限；補助不逾總經費50%。",
+    "amount_text": "補助不超過總經費 50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "本次未從該公告頁本文抽出收件截止日",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年是否續辦；另見上方智慧農業2.0）",
+    "status": "closed",
+    "official_url": "https://www.moa.gov.tw/theme_data.php?id=9086&theme=publication",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.moa.gov.tw/theme_data.php?id=9086&theme=publication"
+    ],
+    "notes": "官方公告頁可讀到補助上限：第一年（115年）委託客製開發AI系統以50萬元為上限；第二年工具推廣以30萬元為上限；補助不逾總經費50%。申請上傳：農業雲市集 https://agdigi.atri.org.tw/Apply 。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-9b7b2c865f",
+    "title": "115年度次世代數位醫療平臺第二、三類AI中心補助計畫",
+    "agency": "衛生福利部",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "2026-11-30 成功抓取該頁，標題與「(公告版)第二、三類AI中心補助計畫_徵求說明書」附件可確認計畫存在。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "官方補助公告頁存在；收件狀態與截止日需看徵求說明書",
+    "status": "pending",
+    "official_url": "https://www.mohw.gov.tw/cp-7284-87900-1.html",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.mohw.gov.tw/cp-7284-87900-1.html"
+    ],
+    "notes": "2026-11-30 成功抓取該頁，標題與「(公告版)第二、三類AI中心補助計畫_徵求說明書」附件可確認計畫存在。截止日與金額在說明書PDF中，本次未解析該PDF，故不填deadline。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-62399ee3e8",
+    "title": "IC設計攻頂補助計畫（114年度）",
+    "agency": "國家科學及技術委員會／晶創臺灣推動辦公室（執行或公告頁）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "晶創辦公室公告頁主旨為「公告本部『IC設計攻頂補助計畫』114年度計畫申請事項」，並載受理至114年2月27日下午5點。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2025-02-27",
+    "closes_at": "2025-02-27T17:00:00+08:00",
+    "deadline_text": "2025-02-27 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（114年度）",
+    "status": "closed",
+    "official_url": "https://cbi.nstc.gov.tw/Page/2D59ED09564CB593/eb8b63bc-2ea2-4eba-99a8-959f11cede09",
+    "apply_url": null,
+    "source_urls": [
+      "https://cbi.nstc.gov.tw/Page/2D59ED09564CB593/eb8b63bc-2ea2-4eba-99a8-959f11cede09"
+    ],
+    "notes": "晶創辦公室公告頁主旨為「公告本部『IC設計攻頂補助計畫』114年度計畫申請事項」，並載受理至114年2月27日下午5點。投資臺灣等後續新聞有114年核定結果，屬歷史案；是否再開下一年度請追蹤 https://cbi.nstc.gov.tw/ 。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-833b1e7fd9",
+    "title": "DIGITAL+數位創新補助平臺（總入口）",
+    "agency": "數位發展部數位產業署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "115年多件AI相關補助規定由此平臺線上送件。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": "依各子計畫公告／公報",
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "rolling",
+    "source_status": "常設申請入口（列表頁內容可能過期）",
+    "status": "rolling",
+    "official_url": "https://digiplus.adi.gov.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://digiplus.adi.gov.tw/"
+    ],
+    "notes": "115年多件AI相關補助規定由此平臺線上送件。但2026-11-30計畫列表頁 https://digiplus.adi.gov.tw/plan_table.html 仍顯示112年舊案，追蹤時應以行政院公報與數產署活動報報／電子公布欄為準，不要只爬列表頁。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "taoyuan-smart-mfg-115",
+    "title": "115年桃園市中小企業智慧製造補助計畫",
+    "agency": "桃園市政府經濟發展局",
+    "parent_agency": "桃園市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "桃園市",
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [
+      "中小企業",
+      "製造業"
+    ],
+    "themes": [
+      "製程技術",
+      "營運數位化",
+      "新產品/新技術開發",
+      "節能減碳"
+    ],
+    "summary": "稅籍或工廠登記在桃園的中小企業，導入至少 1 項數位工具或 AI 解決方案並實際落地，每家補助最高 30 萬元；Email 線上送件。",
+    "eligibility_summary": "對象：中小企業、製造業。國內依法設立商業/公司登記之中小企業優先。排除：銀行拒絕往來戶、陸資投資企業、停權期間未滿、最近5年政府計畫重大違約",
+    "amount_text": "每家最高新臺幣 30 萬元",
+    "amount_max_ntd": 300000,
+    "amount_ratio_pct": null,
+    "amount_unit": "每家",
+    "amount_payment": "期末驗收通過後憑發票一次撥付全額補助款",
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": "2026-11-12",
+    "closes_on": "2027-01-21",
+    "closes_at": "2027-01-21T17:00:00+08:00",
+    "deadline_text": "2027-01-21 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "open",
+    "official_url": "https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566",
+    "apply_url": null,
+    "source_urls": [
+      "https://edb.tycg.gov.tw/News_Content.aspx?n=3749&s=1972566"
+    ],
+    "notes": "經發局官方公告（上版115-11-12）：稅籍或工廠登記於桃園市之中小企業，須導入至少1項數位工具或人工智慧（AI）解決方案並落地應用。每家補助上限30萬元。線上email送件。計畫執行截止不得逾116/5/31。",
+    "last_verified": "2026-11-30",
+    "detail_level": "full",
+    "detail": {
+      "executing_org": null,
+      "eligibility": {
+        "applicant_types": [
+          "中小企業",
+          "製造業"
+        ],
+        "registration": "國內依法設立商業/公司登記之中小企業優先",
+        "sme_definition": "實收資本額1億元以下或經常僱用員工未滿200人，符合其一",
+        "establishment_age": null,
+        "region": [
+          "桃園市"
+        ],
+        "industries": [],
+        "consortium": null,
+        "financial": "最近一年度淨值為正；3年內無欠繳稅捐",
+        "exclusions": [
+          "銀行拒絕往來戶",
+          "陸資投資企業",
+          "停權期間未滿",
+          "最近5年政府計畫重大違約"
+        ],
+        "other": [
+          "每1企業以申請1案為原則",
+          "執行期間不得採購或使用中國廠牌資通訊產品或服務"
+        ]
+      },
+      "how_to_apply": {
+        "channel": "Email",
+        "system_url": null,
+        "submission_address": "sophie.hsu@itri.org.tw",
+        "steps": [
+          "Email 寄送應備文件",
+          "資格審查（2個工作天內補件）",
+          "計畫評選（書審）",
+          "修正計畫書、簽約",
+          "期中書面/期末實地訪視",
+          "驗收後撥款"
+        ],
+        "requires_certificate": null
+      },
+      "required_documents": [
+        {
+          "name": "立案證明（公司/商業/工廠/有限合夥登記影本）",
+          "annex": null,
+          "note": "加蓋公司印鑑及負責人章"
+        },
+        {
+          "name": "最近一年度營所稅結算申報書封面與損益表、資產負債表，或114年度會計師簽證財報",
+          "annex": null,
+          "note": "115年新設以最近一期401/403"
+        },
+        {
+          "name": "受輔導意願書",
+          "annex": "附件一",
+          "note": null
+        },
+        {
+          "name": "個資同意書",
+          "annex": "附件二",
+          "note": null
+        },
+        {
+          "name": "提案計畫書PDF（15頁內）",
+          "annex": "附件三",
+          "note": "中文標楷體"
+        }
+      ],
+      "review": {
+        "stages": [
+          "資格審查（隨到隨審）",
+          "計畫評選（書審）"
+        ],
+        "criteria": [
+          "合理性30%",
+          "可行性30%",
+          "效益性40%"
+        ]
+      },
+      "timeline": {
+        "execution_period": "截止受理次日起可開始，最遲116年5月31日結束",
+        "briefings": [
+          "12/10、12/17 線上說明會"
+        ]
+      },
+      "contacts": [
+        {
+          "org": null,
+          "name": "許淑意",
+          "tel": "02-2543-2538#737",
+          "email": "sophie.hsu@itri.org.tw"
+        },
+        {
+          "org": null,
+          "name": "呂映昇",
+          "tel": "02-2543-2538#701",
+          "email": "anson.lu@itri.org.tw"
+        }
+      ],
+      "documents": [
+        {
+          "title": "附件三、提案計畫書格式",
+          "url": "https://ws.tycg.gov.tw/Download.ashx?...（附件三 pdf）",
+          "kind": "pdf",
+          "sha256": "69a4afe9400a10b86873d608c8a1b82c2a6b319f8dbebc374b444fc3d247ebd1",
+          "doc_version": "F2"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "application_period.closes_at",
+          "doc": "D1",
+          "quote": "即日起至 116年1月21日（四）17:00 截止受理提案"
+        },
+        {
+          "field": "application_period.opens",
+          "doc": "D2",
+          "quote": "自115年11月12日至116年1月21日止開放申請"
+        },
+        {
+          "field": "funding.max_per_case_ntd",
+          "doc": "D1",
+          "quote": "每家最高可申請之補助款額度，以新臺幣30萬元為上限"
+        },
+        {
+          "field": "funding.payment",
+          "doc": "D1",
+          "quote": "申請撥付全額補助款"
+        },
+        {
+          "field": "eligibility.region",
+          "doc": "D1",
+          "quote": "稅籍或工廠登記需登記於桃園市"
+        },
+        {
+          "field": "eligibility.sme_definition",
+          "doc": "D1",
+          "quote": "實收資本額在新臺幣 1 億元以下（含 1 億元） · 經常僱用員工人數未滿 200 人"
+        },
+        {
+          "field": "eligibility.financial",
+          "doc": "D1",
+          "quote": "最近一年度公司淨值（股東權益）為正值"
+        },
+        {
+          "field": "eligibility.exclusions",
+          "doc": "D1",
+          "quote": "屬陸資投資企業"
+        },
+        {
+          "field": "ai_relevance",
+          "doc": "D1",
+          "quote": "導入至少 1 （含）項以上數位工具或人工智慧 (AI) 解決方案"
+        },
+        {
+          "field": "how_to_apply.channel",
+          "doc": "D1",
+          "quote": "一律採線上送件。請寄至電子郵件信箱：sophie.hsu@itri.org.tw"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D1",
+          "quote": "提案計畫書 PDF 檔：格式如附件三。 ( 總頁數請勿超過 15 頁 )"
+        },
+        {
+          "field": "review.criteria",
+          "doc": "D1",
+          "quote": "合理性30%、可行性30%、效益性40%"
+        },
+        {
+          "field": "review.stages",
+          "doc": "D1",
+          "quote": "資格審查（採隨到隨審）"
+        },
+        {
+          "field": "timeline.execution_period",
+          "doc": "D1",
+          "quote": "計畫截止日不得逾 116年5月31日"
+        },
+        {
+          "field": "timeline.briefings",
+          "doc": "D2",
+          "quote": "12/10、12/17辦理線上說明會"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "02-2543-2538＃737許淑意"
+        },
+        {
+          "field": "documents",
+          "doc": "D3",
+          "quote": "上版日期：115-11-12"
+        }
+      ],
+      "field_confidence": {
+        "application_period": "high",
+        "funding": "high",
+        "eligibility": "high",
+        "how_to_apply": "high",
+        "required_documents": "high",
+        "contacts": "high",
+        "review": "high"
+      },
+      "review_flags": [
+        "公告未具名執行單位（聯絡信箱為 itri.org.tw，推測工研院，未寫入 executing_org）",
+        "未寫補助比例上限",
+        "說明會只有月/日，年份需由公告年推定"
+      ],
+      "extracted_at": "2026-11-30T19:30:00+08:00",
+      "deadline_basis": "Email送出時間",
+      "period_note": "資格審查採隨到隨審"
+    },
+    "correction_notes": [],
+    "origin": [
+      "programs.csv",
+      "samples/extracted"
+    ]
+  },
+  {
+    "id": "p-ac9c257adb",
+    "title": "115年度新北產業AI化輔導計畫",
+    "agency": "新北市政府經濟發展局",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "地方",
+    "county": "新北市",
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方專頁確認：受輔導企業徵選已於115年10月2日截止；AI服務供應商徵選已於115年1月19日截止。",
+    "amount_text": "上限 4 萬元，不超過總經費 50%",
+    "amount_max_ntd": 40000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-10-02",
+    "closes_at": null,
+    "deadline_text": "2026-10-02（受輔導企業徵選；官方頁載明已截止）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://www.economic.ntpc.gov.tw/Custom/AITransformation",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.economic.ntpc.gov.tw/Custom/AITransformation"
+    ],
+    "notes": "官方專頁確認：受輔導企業徵選已於115年10月2日截止；AI服務供應商徵選已於115年1月19日截止。每家最高補助4萬元（含稅），自籌50%。另見 https://ntpc-ai.ntpc.gov.tw/ 。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-b186522d4d",
+    "title": "115年度臺北市產業發展獎勵補助計畫第2梯次主題式研發補助（徵件主題：AI創新應用）",
+    "agency": "臺北市政府產業發展局",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺北市",
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "生成式AI"
+    ],
+    "summary": null,
+    "eligibility_summary": "官方公告：主題為AI創新應用（含生成式AI、Agentic AI等），每案補助200萬元（計畫總經費至少400萬），預計15案，收件115/11/2–11/30。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-30",
+    "closes_at": null,
+    "deadline_text": "2026-11-30",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "截止日為2026-11-30（查核當日官網仍發布系統壅塞應變）",
+    "status": "closed",
+    "official_url": "https://industry-incentive.taipei/news_detail/497",
+    "apply_url": null,
+    "source_urls": [
+      "https://industry-incentive.taipei/news_detail/497"
+    ],
+    "notes": "官方公告：主題為AI創新應用（含生成式AI、Agentic AI等），每案補助200萬元（計畫總經費至少400萬），預計15案，收件115/11/2–11/30。線上系統 https://www.industry-incentive.taipei/application/ 。查核當日首頁有「主題式研發補助截止日線上系統擁塞應變措施」。單純採購現成AI不屬補助範圍。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-e85ac1079a",
+    "title": "教育部中小學教師教學創新行動計畫－AI前瞻教學創新計畫",
+    "agency": "教育部",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "學研"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方徵件頁（更新2026-11-23）：申請期限民國115年12月1日起至116年2月28日止。",
+    "amount_text": "上限 12 萬元",
+    "amount_max_ntd": 120000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": "2026-12-01",
+    "closes_on": "2027-02-28",
+    "closes_at": null,
+    "deadline_text": "2027-02-28",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "即將／開始受理（申請期115/12/1–116/2/28）",
+    "status": "open",
+    "official_url": "https://proj.moe.edu.tw/ai-teaching/News_Content.aspx?n=8446&s=24707",
+    "apply_url": null,
+    "source_urls": [
+      "https://proj.moe.edu.tw/ai-teaching/News_Content.aspx?n=8446&s=24707"
+    ],
+    "notes": "官方徵件頁（更新2026-11-23）：申請期限民國115年12月1日起至116年2月28日止。對象為中小學現職編制內合格專任教師。主題含AI Agent與自主學習、AI×學科、新型態評量、人機協作。每案原則10萬、最高12萬元。屬教師教學創新補助，非企業研發補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-7c4b31f72e",
+    "title": "116年教育部資訊科技AI素養強化計畫－中心學校聯合甄選",
+    "agency": "教育部（資訊及科技教育司／AI人才方舟計畫）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": null,
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "學研"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "臺北市教育局轉知官方資訊（https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=EA793E8578E8B7DD）：申請即日起至115年12月31日，於 https://aik12school.nutn.edu.tw/ 註冊申請。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-12-31",
+    "closes_at": null,
+    "deadline_text": "2026-12-31",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "open",
+    "official_url": "https://pads.moe.edu.tw/",
+    "apply_url": null,
+    "source_urls": [
+      "https://pads.moe.edu.tw/"
+    ],
+    "notes": "臺北市教育局轉知官方資訊（https://www.doe.gov.taipei/News_Content.aspx?n=9AA0CC873BD001A2&s=EA793E8578E8B7DD）：申請即日起至115年12月31日，於 https://aik12school.nutn.edu.tw/ 註冊申請。對象為中心學校，不是企業。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-f077cf73f9",
+    "title": "116年度教育部補助創新典範資訊軟體人才培育計畫",
+    "agency": "教育部資訊及科技教育司",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "生成式AI",
+      "人才培育"
+    ],
+    "summary": null,
+    "eligibility_summary": "教育部官方徵件須知（上版115-09-16）：鼓勵大專校院培育能有效運用生成式AI並與領域專家協作的資訊軟體人才。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-09",
+    "closes_at": null,
+    "deadline_text": "2026-11-09",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://www.moe.gov.tw/News_Content.aspx?n=4F8ED5441E33EA7B&s=DEDA42FBC2BDC49F",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.moe.gov.tw/News_Content.aspx?n=4F8ED5441E33EA7B&s=DEDA42FBC2BDC49F"
+    ],
+    "notes": "教育部官方徵件須知（上版115-09-16）：鼓勵大專校院培育能有效運用生成式AI並與領域專家協作的資訊軟體人才。線上申請至115年11月9日前完成（https://apply.itsa.org.tw）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-04988bd3f7",
+    "title": "教育部人文智慧AI人才淬鍊計畫（116–118年執行）",
+    "agency": "教育部",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "人才培育"
+    ],
+    "summary": null,
+    "eligibility_summary": "計畫徵件頁載明全國公私立大學校院申請，每案最高400萬、典範特色項目可另加160萬；申請至115年10月2日中午12點。",
+    "amount_text": "上限 400 萬元",
+    "amount_max_ntd": 4000000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-10-02",
+    "closes_at": "2026-10-02T12:00:00+08:00",
+    "deadline_text": "2026-10-02 12:00",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://sites.google.com/view/digihumanity/%E6%95%B8%E4%BD%8D%E4%BA%BA%E6%96%87%E5%8D%B0%E8%B7%A1/%E8%A8%88%E7%95%AB%E5%BE%B5%E4%BB%B6",
+    "apply_url": null,
+    "source_urls": [
+      "https://sites.google.com/view/digihumanity/%E6%95%B8%E4%BD%8D%E4%BA%BA%E6%96%87%E5%8D%B0%E8%B7%A1/%E8%A8%88%E7%95%AB%E5%BE%B5%E4%BB%B6"
+    ],
+    "notes": "計畫徵件頁載明全國公私立大學校院申請，每案最高400萬、典範特色項目可另加160萬；申請至115年10月2日中午12點。屬高教人才培育，非企業補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "mohw-ltc-smart-116",
+    "title": "116年度「智慧科技應用於住宿式長照機構照護之研究計畫」補（捐）助科技發展計畫",
+    "agency": "衛生福利部（附屬醫療及社會福利機構管理會）",
+    "parent_agency": "衛生福利部",
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補(捐)助研究",
+    "ai_relevance": "數位轉型含AI",
+    "audiences": [
+      "公部門或醫療機構"
+    ],
+    "applicant_labels": [
+      "醫療機構(限所屬)"
+    ],
+    "themes": [
+      "智慧生理監測",
+      "巡房機器人",
+      "住宿式長照"
+    ],
+    "summary": "衛福部所屬醫療機構才可申請的研究補（捐）助：在住宿式長照機構導入智慧生理監測與巡房機器人並做實證評估；總經費 94.7 萬元，公文函送。一般企業不能申請。",
+    "eligibility_summary": "僅限衛生福利部所屬醫療機構。一般公司、民間機構或非所屬醫院不能申請。",
+    "amount_text": "本案總補助經費（含資本門45萬元）最高新臺幣 94.7 萬元",
+    "amount_max_ntd": 947000,
+    "amount_ratio_pct": null,
+    "amount_unit": "本案總補助經費（含資本門45萬元）",
+    "amount_payment": "依契約分期撥付",
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": "2026-11-27",
+    "closes_on": "2026-12-03",
+    "closes_at": "2026-12-03T17:00:00+08:00",
+    "deadline_text": "2026-12-03 17:00（Asia/Taipei，以衛福部收文為憑）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "closing_soon",
+    "official_url": "https://www.mohw.gov.tw/cp-7407-88603-1.html",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.mohw.gov.tw/cp-7407-88603-1.html"
+    ],
+    "notes": "衛福部官方公告頁確認：申請至115年12月3日下午5時止，以公文函送計畫書一式5份及電子檔1份，逾時不受理。屬研究補（捐）助，對象為可函送之申請單位（詳徵求說明書）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "full",
+    "detail": {
+      "executing_org": null,
+      "eligibility": {
+        "applicant_types": [
+          "醫療機構(限所屬)"
+        ],
+        "registration": null,
+        "sme_definition": null,
+        "establishment_age": null,
+        "region": [
+          "全國"
+        ],
+        "industries": [
+          "醫療/長照"
+        ],
+        "consortium": null,
+        "financial": null,
+        "exclusions": [],
+        "other": [
+          "每一單位每一年度以補(捐)助一項為限",
+          "涉及人體研究須檢附倫理委員會核准或送審證明"
+        ]
+      },
+      "how_to_apply": {
+        "channel": "公文函送",
+        "system_url": null,
+        "submission_address": "台北市南港區忠孝東路六段488號9樓（衛生福利部）",
+        "steps": [
+          "依附錄一格式撰寫計畫書",
+          "公文函送計畫書一式5份＋Word電子檔",
+          "書面或會議審查（75分以上合格）",
+          "函知結果、簽約"
+        ],
+        "requires_certificate": null
+      },
+      "required_documents": [
+        {
+          "name": "計畫申請書（附錄一格式）一式五份",
+          "annex": "附錄一",
+          "note": null
+        },
+        {
+          "name": "Word 格式計畫書電子檔一份",
+          "annex": null,
+          "note": null
+        },
+        {
+          "name": "過去三年曾受衛福部委託或補助之計畫名稱（如適用）",
+          "annex": null,
+          "note": null
+        }
+      ],
+      "review": {
+        "stages": [
+          "書面或會議審查"
+        ],
+        "criteria": [
+          "符合徵求重點15",
+          "計畫可行性25",
+          "新穎及延續性20",
+          "組織專業執行能力20",
+          "經費編列合理性20"
+        ]
+      },
+      "timeline": {
+        "execution_period": "116年○月○日至116年12月31日止（說明書未填開始日）",
+        "briefings": []
+      },
+      "contacts": [
+        {
+          "org": "衛生福利部附屬醫療及社會福利機構管理會",
+          "name": "黃雅玲",
+          "tel": "(049)2332161#3305",
+          "email": "hm01127@mohw.gov.tw"
+        }
+      ],
+      "documents": [
+        {
+          "title": "116徵求說明書_智慧科技應用於住宿式長照機構照護之研究計畫",
+          "url": "https://www.mohw.gov.tw/dl-103696-b21b7618-090b-4197-b3d5-a8fa22d51c61.html",
+          "kind": "pdf",
+          "sha256": "1c448c547d1d3e40688ad28bc25bc900e8b2944cfb016280a9e02e28edd13d3f",
+          "doc_version": "中華民國115年○月（範本未填）"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "application_period.closes_at",
+          "doc": "D2",
+          "quote": "申請期限：公告日起至115年12月3日下午5時止（本部收文為憑）"
+        },
+        {
+          "field": "application_period.note",
+          "doc": "D1",
+          "quote": "申請時間：自公告日起7日止(含假日)"
+        },
+        {
+          "field": "application_period.opens",
+          "doc": "D2",
+          "quote": "建檔日期： 115-11-27"
+        },
+        {
+          "field": "eligibility.applicant_types",
+          "doc": "D1",
+          "quote": "申請機構：衛生福利部所屬醫療機構"
+        },
+        {
+          "field": "funding.max_per_case_ntd",
+          "doc": "D1",
+          "quote": "本案總補助經費計新臺幣（以下同）94萬7,000元整(含資本門45萬元)"
+        },
+        {
+          "field": "how_to_apply",
+          "doc": "D1",
+          "quote": "計畫申請書一式五份及一份含word格式的計畫書電子檔"
+        },
+        {
+          "field": "how_to_apply.submission_address",
+          "doc": "D1",
+          "quote": "函送衛生福利部(台北市南港區忠孝東路六段488號9樓)提出申請"
+        },
+        {
+          "field": "how_to_apply.channel",
+          "doc": "D2",
+          "quote": "請申請單位以公文函送申請計畫書一式5份及電子檔1份"
+        },
+        {
+          "field": "review",
+          "doc": "D1",
+          "quote": "總平均分數達75分（含）以上之計畫為合格"
+        },
+        {
+          "field": "eligibility.other",
+          "doc": "D1",
+          "quote": "每一單位每一年度以補(捐)助一項為限"
+        },
+        {
+          "field": "timeline.execution_period",
+          "doc": "D1",
+          "quote": "計畫預計執行期限：116年○月○日至116年12月31日止"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "黃雅玲行政專員。（電話：(049)2332161#3305；電子郵件：hm01127@mohw.gov.tw）"
+        }
+      ],
+      "field_confidence": {
+        "application_period": "high",
+        "funding": "high",
+        "eligibility": "high",
+        "how_to_apply": "high",
+        "required_documents": "medium",
+        "timeline": "low",
+        "contacts": "high"
+      },
+      "review_flags": [
+        "說明書日期與執行開始日留有『○月○日』範本空白",
+        "截止日只在公告頁寫明，PDF 為相對日期（公告日起7日）",
+        "programs.csv 原記『對象為可函送之申請單位』，實際限衛福部所屬醫療機構，網站應標示『一般企業不適用』"
+      ],
+      "extracted_at": "2026-11-30T19:30:00+08:00",
+      "deadline_basis": "送達/收文",
+      "period_note": "公告頁：至115年12月3日下午5時（本部收文為憑）；說明書：自公告日起7日止(含假日)"
+    },
+    "correction_notes": [
+      "已依徵求說明書修正：申請資格嚴格限於衛生福利部所屬醫療機構，不是一般企業補助。"
+    ],
+    "origin": [
+      "programs.csv",
+      "samples/extracted"
+    ]
+  },
+  {
+    "id": "p-07e1931c57",
+    "title": "國科會工程處116年度學門主題式計畫（含「次世代AI資料中心之高性能電源轉換與系統管理技術」）",
+    "agency": "國家科學及技術委員會工程技術研究發展處",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "學研"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "國科會官方計畫徵求頁：同公告亦含矽光子／智慧自動化主題。",
+    "amount_text": "上限 700 萬元",
+    "amount_max_ntd": 7000000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2027-01-07",
+    "closes_at": null,
+    "deadline_text": "2027-01-07",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "open",
+    "official_url": "https://www.nstc.gov.tw/folksonomy/rfpDetail/24cc264b-3285-40e5-a0a4-edcf97c02c8f",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.nstc.gov.tw/folksonomy/rfpDetail/24cc264b-3285-40e5-a0a4-edcf97c02c8f"
+    ],
+    "notes": "國科會官方計畫徵求頁：同公告亦含矽光子／智慧自動化主題。AI資料中心主題每年度申請經費上限700萬元；執行自116/8/1起至多3年。屬學術／研究機構專題，須經學校或機構彙整函送，不是中小企業補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "smebiz-single-shop",
+    "title": "提升商業服務業營運效能強化韌性計畫－個案補助（單店導入）",
+    "agency": "經濟部商業發展署",
+    "parent_agency": "經濟部",
+    "executing_org": "中華民國資訊軟體服務商業同業公會",
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "數位轉型含AI",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [
+      "商業服務業店家"
+    ],
+    "themes": [
+      "智慧轉型方案訂閱",
+      "AI解決方案"
+    ],
+    "summary": "商業服務業店家導入『商業服務業智慧轉型專區』上架的方案（含 AI 解決方案），訂閱滿 6 個月、使用滿 3 個月後可請款；補助方案總額 50%、上限 10 萬元，每店一次。",
+    "eligibility_summary": "對象：商業服務業店家。公司/商業/有限合夥登記，或無上述登記而有稅籍登記之營利事業（營業項目符合附件3）。排除：陸資企業、外國營利事業在臺分公司及本國企業分公司、歇業或停業",
+    "amount_text": "每店家（限1次）最高新臺幣 10 萬元；補助不超過總經費 50%",
+    "amount_max_ntd": 100000,
+    "amount_ratio_pct": 50,
+    "amount_unit": "每店家（限1次）",
+    "amount_payment": "使用方案滿3個月後向執行單位申請補助款",
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": "2026-04-20",
+    "closes_on": "2027-10-20",
+    "closes_at": "2027-10-20T23:59:59+08:00",
+    "deadline_text": "2027-10-20或補助經費用罄（以先到者為準）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": true,
+    "rolling_note": true,
+    "intake": "open",
+    "source_status": "受理中（截至2026-11-30查核）",
+    "status": "open",
+    "official_url": "https://www.smebiz.org.tw/project-tenacity_shop.php",
+    "apply_url": "https://aishop.smebiz.org.tw",
+    "source_urls": [
+      "https://www.smebiz.org.tw/project-tenacity_shop.php",
+      "https://www.smebiz.org.tw/download.php"
+    ],
+    "notes": "官方計畫頁確認：補助店家新導入智慧轉型方案（方案基本要求含人工智慧應用）且訂閱滿6個月，補助方案總額50%、單一店家一次、上限10萬元。受理期間自115/4/20起至116/10/20或經費用罄。線上系統 https://aishop.smebiz.org.tw 。須填AI成熟度評估量表。",
+    "last_verified": "2026-11-30",
+    "detail_level": "full",
+    "detail": {
+      "executing_org": "中華民國資訊軟體服務商業同業公會",
+      "eligibility": {
+        "applicant_types": [
+          "商業服務業店家"
+        ],
+        "registration": "公司/商業/有限合夥登記，或無上述登記而有稅籍登記之營利事業（營業項目符合附件3）",
+        "sme_definition": null,
+        "establishment_age": null,
+        "region": [
+          "全國"
+        ],
+        "industries": [
+          "G批發及零售業",
+          "H運輸及倉儲業",
+          "I住宿及餐飲業",
+          "J出版影音及資通訊業",
+          "…（詳須知）"
+        ],
+        "consortium": null,
+        "financial": null,
+        "exclusions": [
+          "陸資企業",
+          "外國營利事業在臺分公司及本國企業分公司",
+          "歇業或停業"
+        ],
+        "other": [
+          "須受國際經貿局勢變動直接或間接影響",
+          "不得重複受本計畫個案補助或輔導"
+        ]
+      },
+      "how_to_apply": {
+        "channel": "線上系統",
+        "system_url": "https://aishop.smebiz.org.tw",
+        "submission_address": null,
+        "steps": [
+          "以統編註冊帳號（工商憑證IC卡或上傳負責人身分證驗證）",
+          "線上填申請書、聲明書、AI成熟度評估量表並上傳存摺",
+          "資格驗證通過後向服務提供者購買上架方案",
+          "使用滿3個月後申請補助款"
+        ],
+        "requires_certificate": "工商憑證IC卡（或改上傳負責人身分證影本）"
+      },
+      "required_documents": [
+        {
+          "name": "店家補助申請書",
+          "annex": "附件4",
+          "note": "線上填寫"
+        },
+        {
+          "name": "受國際經貿局勢變動影響聲明書",
+          "annex": "附件5",
+          "note": null
+        },
+        {
+          "name": "AI成熟度評估量表",
+          "annex": null,
+          "note": null
+        },
+        {
+          "name": "店家匯款帳戶存摺影本",
+          "annex": null,
+          "note": "以公司戶為主"
+        }
+      ],
+      "review": {
+        "stages": [
+          "資格驗證"
+        ],
+        "criteria": []
+      },
+      "timeline": {
+        "execution_period": null,
+        "briefings": []
+      },
+      "contacts": [
+        {
+          "org": "執行單位諮詢窗口（店家補助）",
+          "name": null,
+          "tel": "(02)7702-2252",
+          "email": null
+        },
+        {
+          "org": "中華民國資訊軟體服務商業同業公會",
+          "name": null,
+          "tel": "(02)2553-3988分機681",
+          "email": null
+        }
+      ],
+      "documents": [
+        {
+          "title": "個案補助申請須知-單店導入(115年10月)",
+          "url": "https://www.smebiz.org.tw/getfile.php?k=download&f=1&c=pZz4Hw8pZ5&nid=40",
+          "kind": "pdf",
+          "sha256": "5bc1c11e48fb8794c085dcfa0314cc3a889fe9e622e2c44cf6a3b85e1740fee3",
+          "doc_version": "115年10月修正"
+        },
+        {
+          "title": "個案補助申請須知-單店導入(公告版)(115年5月修正版)",
+          "url": "https://www.smebiz.org.tw/getfile.php?k=download&f=1&c=298IK1amLY&nid=36",
+          "kind": "pdf",
+          "sha256": "32a6cc2473ffe2545973f41b660b0de2a8a8485e9f56a2580f56bc98fb6039c7",
+          "doc_version": "115年5月修正（舊版）"
+        }
+      ],
+      "evidence": [
+        {
+          "field": "application_period",
+          "doc": "D1",
+          "quote": "受理期間：115年4月20日起至116年10月20日或補助經費用罄止"
+        },
+        {
+          "field": "funding",
+          "doc": "D1",
+          "quote": "補助金額以方案總額之50%為上限，單一店家補助1次為限，補助金額上限為新臺幣10萬元"
+        },
+        {
+          "field": "funding.condition",
+          "doc": "D1",
+          "quote": "訂閱期間達6個月（含）以上"
+        },
+        {
+          "field": "funding.payment",
+          "doc": "D1",
+          "quote": "實際使用智慧轉型方案滿3個月後，由店家向執行單位申請補助款"
+        },
+        {
+          "field": "eligibility.registration",
+          "doc": "D1",
+          "quote": "依法辦理公司登記、商業登記、有限合夥登記，或無上述登記而有稅籍登記之營利事業"
+        },
+        {
+          "field": "eligibility.exclusions",
+          "doc": "D1",
+          "quote": "非為陸資企業、外國營利事業在臺設立之分公司及本國企業分公司"
+        },
+        {
+          "field": "eligibility.other",
+          "doc": "D1",
+          "quote": "受國際經貿局勢變動而受到直接或間接影響"
+        },
+        {
+          "field": "eligibility.industries",
+          "doc": "D1",
+          "quote": "G批發及零售業、H運輸及倉儲業、I住宿及餐飲業"
+        },
+        {
+          "field": "how_to_apply.system_url",
+          "doc": "D1",
+          "quote": "將資料上傳至本計畫店家申請管理系統（https://aishop.smebiz.org.tw）"
+        },
+        {
+          "field": "how_to_apply.requires_certificate",
+          "doc": "D1",
+          "quote": "1.工商憑證IC卡、2.上傳店家負責人身分證影本"
+        },
+        {
+          "field": "required_documents",
+          "doc": "D1",
+          "quote": "店家補助申請書（附件4）、受國際經貿局勢變動影響聲明書（附件5）及AI成熟度評估量表"
+        },
+        {
+          "field": "contacts",
+          "doc": "D1",
+          "quote": "請洽執行單位諮詢窗口：(02)7702-2252"
+        },
+        {
+          "field": "executing_org",
+          "doc": "D1",
+          "quote": "執行單位：中華民國資訊軟體服務商業同業公會"
+        },
+        {
+          "field": "documents.doc_version",
+          "doc": "D1",
+          "quote": "中華民國115年10月修正"
+        },
+        {
+          "field": "ai_relevance",
+          "doc": "D2",
+          "quote": "包含現行以公告之第一梯AI解決方案"
+        }
+      ],
+      "field_confidence": {
+        "application_period": "high",
+        "funding": "high",
+        "eligibility": "high",
+        "how_to_apply": "high",
+        "required_documents": "high",
+        "contacts": "medium"
+      },
+      "review_flags": [
+        "下載專區同時有 115年5月 與 115年10月 兩版須知；版本 diff 顯示 10月版刪除『扣繳憑單』條款、移除『（暫定）』字樣（見 samples/version_diff_smebiz.json）",
+        "受理截止時刻未載明",
+        "已反映 115 年 10 月修正版申請須知：相較 115 年 5 月公告版，已移除扣繳憑單條款。"
+      ],
+      "extracted_at": "2026-11-30T19:30:00+08:00",
+      "deadline_basis": "系統送出時間",
+      "period_note": "至116年10月20日或補助經費用罄止；截止時刻未載明"
+    },
+    "correction_notes": [
+      "已反映 115 年 10 月修正版申請須知：相較 115 年 5 月公告版，已移除扣繳憑單條款。"
+    ],
+    "origin": [
+      "programs.csv",
+      "samples/extracted"
+    ]
+  },
+  {
+    "id": "p-036840503c",
+    "title": "提升產業競爭力－研發轉型支持（個案補助）",
+    "agency": "經濟部產業發展署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "產發署115年度公開頁有申請須知PDF（1150824修訂）及共同入口網站連結。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "115年度須知已掛於政府資訊公開；本期是否仍受理須看須知PDF／共同入口",
+    "status": "pending",
+    "official_url": "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17247",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.ida.gov.tw/ctlr?PRO=executive.ExecutiveInfoView&id=17247"
+    ],
+    "notes": "產發署115年度公開頁有申請須知PDF（1150824修訂）及共同入口網站連結。協助受國際情勢／關稅影響之研發轉型。二次來源稱可含AI且收件至115/11/30或經費用罄，但本次未從公開頁HTML讀到截止日與「必須AI」原文，故deadline留空。電子公告：https://www.ida.gov.tw/ctlr?PRO=news.NewsView&id=43070 （發布2026-01-21）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-46696b501e",
+    "title": "116年度土壤及地下水污染整治基金補助研究與模場試驗專案（土水科研模場，主題含AI）",
+    "agency": "環境部／環境管理署",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "環境部官方新聞圖文確認：徵求主題含「人工智慧決策與風險管理」及優先領域「AI導入」；總預算5,000萬；模場型最高700萬（2年、每年上限350萬）。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-09-07",
+    "closes_at": null,
+    "deadline_text": "2026-09-07（第1階段構想書）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883",
+    "apply_url": null,
+    "source_urls": [
+      "https://enews.moenv.gov.tw/moenv-news/zh-tw/News/13883"
+    ],
+    "notes": "環境部官方新聞圖文確認：徵求主題含「人工智慧決策與風險管理」及優先領域「AI導入」；總預算5,000萬；模場型最高700萬（2年、每年上限350萬）。構想書截至115年9月7日，發文至環境管理署。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-ac3566755b",
+    "title": "115年度原鄉產業智慧共榮計畫－AI應用技術輔導",
+    "agency": "經濟部產業發展署（執行：工研院；資訊刊登於產業競爭力發展中心）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "產業競爭力發展中心刊登之申請須知（更新日期115/04/28）確認：受理至115年5月15日17時；每輔導個案經費上限150萬元，受輔導業者無須自籌款。",
+    "amount_text": "上限 150 萬元",
+    "amount_max_ntd": 1500000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-15",
+    "closes_at": "2026-05-15T17:00:00+08:00",
+    "deadline_text": "2026-05-15 17:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://assist.nat.gov.tw/wSite/ct?ctNode=232&mp=2&xItem=291973",
+    "apply_url": null,
+    "source_urls": [
+      "https://assist.nat.gov.tw/wSite/ct?ctNode=232&mp=2&xItem=291973"
+    ],
+    "notes": "產業競爭力發展中心刊登之申請須知（更新日期115/04/28）確認：受理至115年5月15日17時；每輔導個案經費上限150萬元，受輔導業者無須自籌款。申請單位須符合原住民機構／持股或員工比例等資格。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-1a08d5e521",
+    "title": "115年度亞灣智慧科技產業推動計畫－推動在地製造業AI導入評估診斷輔導",
+    "agency": "經濟部產業發展署（亞灣智慧科技創新園區，高雄）",
+    "parent_agency": null,
+    "executing_org": null,
+    "level": "中央",
+    "county": null,
+    "bureau": null,
+    "funding_type": "輔導",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方須知頁標題已確認為115年度在地製造業AI導入評估診斷輔導。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "須知頁存在；截止日未從靜態HTML讀出",
+    "status": "pending",
+    "official_url": "https://eii.nat.gov.tw/asianewbayarea/news/2026051201/",
+    "apply_url": null,
+    "source_urls": [
+      "https://eii.nat.gov.tw/asianewbayarea/news/2026051201/"
+    ],
+    "notes": "官方須知頁標題已確認為115年度在地製造業AI導入評估診斷輔導。頁面主體為動態載入，本次未抽出受理期間與金額。屬輔導／診斷，執行地在高雄，主辦為產發署而非高雄市政府。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "programs.csv"
+    ]
+  },
+  {
+    "id": "p-3a288cc9ff",
+    "title": "116年臺北智慧城市創新實證補助計畫",
+    "agency": "臺北市資訊局",
+    "parent_agency": "臺北市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺北市",
+    "bureau": "資訊局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧城市"
+    ],
+    "summary": null,
+    "eligibility_summary": "主辦：資訊局。主軸「AI應用驅動市政建設創新」。受理至115/12/8 16:00，紙本親送或掛號。計畫簡介https://smartcity.taipei/cp.aspx?n=EE28FC5BC61D920F 。計畫全文PDF（官網附件）已pdftotext核對補助上限。116年實證主題https://smartcity.taipei/cp.aspx?n=…",
+    "amount_text": "部分補助、不得超過案件總金額49%；單一機關徵案主題最高150萬元，跨機關聯合徵案主題最高200萬元（資訊局編列預算）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-12-08",
+    "closes_at": "2026-12-08T16:00:00+08:00",
+    "deadline_text": "2026-12-08 16:00（115/12/8 下午4時）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "open",
+    "status": "closing_soon",
+    "official_url": "https://smartcity.taipei/News_Content.aspx?n=691F6EC135F4CD04&s=F2E751E93B575918&sms=4EA7B245784BE1A0",
+    "apply_url": null,
+    "source_urls": [
+      "https://smartcity.taipei/News_Content.aspx?n=691F6EC135F4CD04&s=F2E751E93B575918&sms=4EA7B245784BE1A0"
+    ],
+    "notes": "主辦：資訊局。主軸「AI應用驅動市政建設創新」。受理至115/12/8 16:00，紙本親送或掛號。計畫簡介https://smartcity.taipei/cp.aspx?n=EE28FC5BC61D920F 。計畫全文PDF（官網附件）已pdftotext核對補助上限。116年實證主題https://smartcity.taipei/cp.aspx?n=C41E404AE56F5106 。各徵案機關非自辦補助，見各該局處列。另https://doit.gov.taipei/cp.aspx?n=92AE81528370CCB3 為試辦計畫頁。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-56cf3fe7f5",
+    "title": "115年度青年AI工具補助計畫",
+    "agency": "臺北市青年局",
+    "parent_agency": "臺北市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺北市",
+    "bureau": "青年局",
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "學研",
+      "個人"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方計畫PDF（youth.gov.taipei file.download API，HTTP 200）。",
+    "amount_text": "每人每年最高4,000元；臺北市低收入戶或中低收入戶最高8,000元（實報實銷，每年1次、最多2項工具）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-10",
+    "closes_at": null,
+    "deadline_text": "2026-11-10（115/11/10）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://youth.gov.taipei/api/v1/file.download?file_id=e212be1e-814c-4664-848d-c12cd3543008",
+    "apply_url": null,
+    "source_urls": [
+      "https://youth.gov.taipei/api/v1/file.download?file_id=e212be1e-814c-4664-848d-c12cd3543008"
+    ],
+    "notes": "官方計畫PDF（youth.gov.taipei file.download API，HTTP 200）。對象：18–35歲、設籍本市6個月以上、具大專校院學籍或應屆畢業、曾修習AI課程或本局以戰代訓。補助期間115/8/1–10/31，最遲115/11/10提出申請。中國大陸開發工具不予補助。網站https://youth.gov.taipei/",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-6cee27fac2",
+    "title": "新北市115學年度理解導向學習共同體計畫（鼓勵導入Gemini、NotebookLM等AI工具）",
+    "agency": "新北市教育局",
+    "parent_agency": "新北市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "新北市",
+    "bureau": "教育局",
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "新北科技教育網（教育局體系）公告，對象為本市公私立各級學校。",
+    "amount_text": null,
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-07-31",
+    "closes_at": "2026-07-31T16:00:00+08:00",
+    "deadline_text": "2026-07-31 16:00（115/7/31 下午4時）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://ete.ntpc.edu.tw/p/406-1012-13266,r274.php?Lang=zh-tw",
+    "apply_url": null,
+    "source_urls": [
+      "https://ete.ntpc.edu.tw/p/406-1012-13266,r274.php?Lang=zh-tw"
+    ],
+    "notes": "新北科技教育網（教育局體系）公告，對象為本市公私立各級學校。官方公告HTML未載明每校補助金額，金額欄空白。另見「AI智能團就是你，獎金好康不囉唆」活動，重慶國小轉載教育局計畫https://www.cges.ntpc.edu.tw/p/406-1000-12453,r22.php?Lang=zh-tw ，HTML未載明獎金與截止日，不另列獨立列（避免金額不實）。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-7ecb30061b",
+    "title": "115年度桃園市地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "桃園市經濟發展局",
+    "parent_agency": "桃園市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "桃園市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "智慧製造"
+    ],
+    "summary": null,
+    "eligibility_summary": "已下載並轉換「115年SBIR申請須知」（https://taoyuan-sbir.tycg.gov.tw/download/file/20 ，Word）。",
+    "amount_text": "補助款最高不超過總經費50%；單一提案上限100萬元，共同提案上限200萬元（每家上限100萬元）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-06-01",
+    "closes_at": "2026-06-01T12:00:00+08:00",
+    "deadline_text": "2026-06-01 12:00（115/6/1 中午12時）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://taoyuan-sbir.tycg.gov.tw/download/1",
+    "apply_url": null,
+    "source_urls": [
+      "https://taoyuan-sbir.tycg.gov.tw/download/1"
+    ],
+    "notes": "已下載並轉換「115年SBIR申請須知」（https://taoyuan-sbir.tycg.gov.tw/download/file/20 ，Word）。須知載明涉及「AI應用服務」「智慧製造」「低碳應用」等優先領域，得於總分5%內酌予加分。線上申請。招商網https://invest.tycg.gov.tw/cp.aspx?n=848 。主辦：經發局。116年徵件本調查時尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-30cf696dd3",
+    "title": "115年度AI好幫手─智慧協作工具徵選與應用計畫",
+    "agency": "桃園市教育局",
+    "parent_agency": "桃園市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "桃園市",
+    "bureau": "教育局",
+    "funding_type": null,
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "學研"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "生成式AI"
+    ],
+    "summary": null,
+    "eligibility_summary": "桃園市政府教育局函（學校轉載之正式函文PDF，已pdftotext）。",
+    "amount_text": "入選團隊將提供相關經費進行系統完整開發（函文未載明金額）；獲獎教師嘉獎1次",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-10-11",
+    "closes_at": null,
+    "deadline_text": "2026-10-11（115/10/11）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://www.tyai.tyc.edu.tw/uploads/1789089771631Gceyfbtb.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.tyai.tyc.edu.tw/uploads/1789089771631Gceyfbtb.pdf"
+    ],
+    "notes": "桃園市政府教育局函（學校轉載之正式函文PDF，已pdftotext）。對象：本市公私立高中職、國中、國小現職教師及行政人員。主題：以生成式AI設計或開發教育現場工具。報名https://sites.google.com/ms.tyc.edu.tw/aiagent 。開發經費具體數額函文未寫，故金額僅記函文原文。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-a5baabd8b7",
+    "title": "115年度基隆市政府地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "基隆市產業發展處",
+    "parent_agency": "基隆市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "基隆市",
+    "bureau": "產業發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "產發處公告：徵件至115/5/4。",
+    "amount_text": "個別申請上限100萬元；聯合申請上限200萬元（每家上限100萬元）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-04",
+    "closes_at": null,
+    "deadline_text": "2026-05-04（115/5/4）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://www.klcg.gov.tw/tw/economy/2627-313777.html",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.klcg.gov.tw/tw/economy/2627-313777.html"
+    ],
+    "notes": "產發處公告：徵件至115/5/4。申請須知PDF https://www.keelungsbir.tw/downloads/115%E5%B9%B4%E5%BA%A6%E5%9F%BA%E9%9A%86%E5%B8%82%E6%94%BF%E5%BA%9C%E5%9C%B0%E6%96%B9%E7%94%A2%E6%A5%AD%E5%89%B5%E6%96%B0%E7%A0%94%E7%99%BC%E6%8E%A8%E5%8B%95%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf 已pdftotext：技術審查得酌予加分項目含「(五)AI 人工智慧應用與技術」。申請系統https://www.keelungsbir.tw/ 。116年徵件本調查時尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-1dbea263aa",
+    "title": "115年新竹市政府地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "新竹市產業發展處",
+    "parent_agency": "新竹市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "新竹市",
+    "bureau": "產業發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "申請須知PDF https://www.hccitysbir.org/files/filedownload/928/original/35157650976a013abc68286.pdf 已pdftotext。",
+    "amount_text": "個別申請上限100萬元；聯合申請上限200萬元（每家上限100萬元）；補助不超過總經費50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-06-22",
+    "closes_at": "2026-06-22T17:00:00+08:00",
+    "deadline_text": "2026-06-22 17:00（115/6/22 下午5時）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://www.hccitysbir.org/download/115",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.hccitysbir.org/download/115"
+    ],
+    "notes": "申請須知PDF https://www.hccitysbir.org/files/filedownload/928/original/35157650976a013abc68286.pdf 已pdftotext。受理115/5/19–6/22 17:00。鼓勵加分含：對接五大信賴產業（半導體、人工智慧（AI）、軍工、安控及次世代通訊）；計畫開發標的呼應AI新十大建設（全民智慧生活圈、百工百業智慧應用）。主辦：新竹市政府（產業發展處業務）；執行：中國生產力中心。116年徵件本調查時尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-f95dc050fe",
+    "title": "新竹市青年發展中心115年度AI領航青年數位工具補助計畫",
+    "agency": "新竹市青年發展中心",
+    "parent_agency": "新竹市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "新竹市",
+    "bureau": "青年發展中心",
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "個人"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "官方專頁：16–40歲設籍新竹市青年；購買期間115/4/2–10/31；線上申請自115/8/14起至115/11/30或經費用罄。",
+    "amount_text": "一般青年：購買金額50%、每人上限3,000元；特定對象及文化語言保存者：90%、上限6,000元。計畫總經費570萬元。同一人每年最多補助一次。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-30",
+    "closes_at": null,
+    "deadline_text": "2026-11-30（115/11/30，或申請額滿／經費用罄）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": true,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "open",
+    "status": "closed",
+    "official_url": "https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null",
+    "apply_url": null,
+    "source_urls": [
+      "https://youthhsinchu.hccg.gov.tw/youth/app/artwebsite?id=64&module=artwebsite&serno=null"
+    ],
+    "notes": "官方專頁：16–40歲設籍新竹市青年；購買期間115/4/2–10/31；線上申請自115/8/14起至115/11/30或經費用罄。調查日（2026-11-30，Asia/Taipei）即截止日，專頁仍載明受理至當日。申辦平台https://dgservice.hccg.gov.tw/ 。排除中國（含港澳）開發工具及集合式平台／儲值額度。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-aa31db532f",
+    "title": "115年度新竹縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "新竹縣產業發展處",
+    "parent_agency": "新竹縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "新竹縣",
+    "bureau": "產業發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "申請須知PDF https://hchg-sbir.org/wp-content/uploads/2026/05/115e5b9b4e5baa6e696b0e7abb9e7b8a3e59cb0e696b9e59e8bsbire794b3e8ab8be9a088e79fa50512.pdf 已pdftotext。",
+    "amount_text": "申請人總補助經費不得超過總經費50%，補助上限100萬元",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-07-01",
+    "closes_at": "2026-07-01T17:00:59+08:00",
+    "deadline_text": "2026-07-01 17:00:59（115/7/1 下午5時00分59秒）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "closed",
+    "status": "closed",
+    "official_url": "https://hchg-sbir.org/2026/05/15/115年度新竹縣地方型sbir正式公告-最高補助100萬/",
+    "apply_url": null,
+    "source_urls": [
+      "https://hchg-sbir.org/2026/05/15/115年度新竹縣地方型sbir正式公告-最高補助100萬/"
+    ],
+    "notes": "申請須知PDF https://hchg-sbir.org/wp-content/uploads/2026/05/115e5b9b4e5baa6e696b0e7abb9e7b8a3e59cb0e696b9e59e8bsbire794b3e8ab8be9a088e79fa50512.pdf 已pdftotext。收件至115/7/1 17:00:59。在地特色加分內涵含：以AI人工智慧、低碳循環、生物醫學、精緻農業、文創觀光或五大信賴產業（半導體、人工智慧、軍工、安控、次世代通訊）、AI新十大建設為研發標的。主辦：新竹縣政府。116年徵件本調查時尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-8355b9605b",
+    "title": "115年度苗栗縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "苗栗縣工商發展處",
+    "parent_agency": "苗栗縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "苗栗縣",
+    "bureau": "工商發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "智慧農業"
+    ],
+    "summary": null,
+    "eligibility_summary": "已下載並pdftotext核對115年申請須知PDF（工商發展處公告附件）。",
+    "amount_text": "每案補助上限100萬元，且不得超過計畫總經費50%",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-06-10",
+    "closes_at": null,
+    "deadline_text": "2026-06-10（Asia/Taipei）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=9707&s=946111",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.miaoli.gov.tw/economic_development/News_Content.aspx?n=9707&s=946111"
+    ],
+    "notes": "已下載並pdftotext核對115年申請須知PDF（工商發展處公告附件）。須知明文：優先輔導地方特色產業含「農產加工及智慧農業」；另積極鼓勵五大信賴產業（含人工智慧）、AI新十大建設（全民智慧生活圈、百工百業智慧應用）及淨零轉型，符合者酌予加分或提高補助經費。受理期間須知載115/4/8–6/10。找資金JSON亦列本計畫。查核日未見到116年度官方須知或受理公告。搜尋：工商發展處地方型SBIR專區、須知PDF、找資金開放資料。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-1ab6c8b82f",
+    "title": "115年度苗栗縣特定對象青年AI數位職能提升計畫",
+    "agency": "苗栗縣勞工及青年發展處",
+    "parent_agency": "苗栗縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "苗栗縣",
+    "bureau": "勞工及青年發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [
+      "個人"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已下載計畫PDF並pdftotext核對（亦見新住民照顧輔導資訊網轉載）。",
+    "amount_text": "購買AI相關軟體，每人補助上限新臺幣6,000元；同一申請人一次為限。計畫預計經費60萬元、預期100人次。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-30",
+    "closes_at": null,
+    "deadline_text": "2026-11-30（郵戳為憑）或經費用罄；購買（付款）日須於2026-10-31前",
+    "deadline_precision": "date",
+    "until_budget_exhausted": true,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "查核日為受理截止日（或經費用罄）",
+    "status": "closed",
+    "official_url": "https://www.miaoli.gov.tw/labor_youth/News.aspx?n=11064&sms=15368",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.miaoli.gov.tw/labor_youth/News.aspx?n=11064&sms=15368"
+    ],
+    "notes": "已下載計畫PDF並pdftotext核對（亦見新住民照顧輔導資訊網轉載）。對象：設籍苗栗縣18–40歲且符合就業服務法第24條特定對象之青年（含低收入／中低收入、原住民、身障、新住民及其子女等）。補助通用型／影像類／辦公類／學習類AI軟體（排除大陸地區產品）。官網專區更新日期顯示115-11-30。搜尋：勞工及青年發展處補助公開專區、AI數位職能。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-3f2737a743",
+    "title": "115年度臺中市地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "臺中市經濟發展局",
+    "parent_agency": "臺中市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺中市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "經發局申請階段頁提供須知PDF。",
+    "amount_text": "個別申請每案上限100萬元；聯合申請上限200萬元（每家上限分別為100萬元）。補助總額官方須知載本府預算1,400萬元及經濟部協助款992萬9,000元，合計2,392萬9,000元。受美加關稅影響者得獲補助經費加碼10%（補助上限仍為100萬元）。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-06-26",
+    "closes_at": "2026-06-26T12:00:00+08:00",
+    "deadline_text": "2026-06-26 12:00（Asia/Taipei；以送達為準，非郵戳）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://www.economic.taichung.gov.tw/16103/16153/16163/1717445/2764073/3273388/3273389/3274843",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.economic.taichung.gov.tw/16103/16153/16163/1717445/2764073/3273388/3273389/3274843"
+    ],
+    "notes": "經發局申請階段頁提供須知PDF。查核日對economic.taichung.gov.tw之須知PDF直接下載遇TLS失敗，但WebSearch已檢得該PDF全文：審查加分條件含「屬臺中市十大產業」，名單明文包括「AI人工智慧」。收件115/5/25 09:00至115/6/26 12:00，全面紙本。管考手冊並見AI工具租賃憑證規定。找資金JSON亦列本計畫。116年度須知查核日尚未見官方公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-708b639542",
+    "title": "臺中市智慧機械軟體與AI軟體研發補助計畫",
+    "agency": "臺中市經濟發展局",
+    "parent_agency": "臺中市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺中市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": "AI為主題",
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已curl核對臺中市政府法規系統：法規名稱「臺中市智慧機械軟體與AI軟體研發補助計畫」，公發布日107年7月6日，發文字號中市經發字第1070029424號函；查核日頁面未顯示廢止。",
+    "amount_text": "申請補助上限100萬元；廠商自籌款須達計畫總經費50%以上；須委託臺中市大專院校，委託研究費應佔總經費30%以上。計畫期程最長8個月、不得短於6個月。",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "pending",
+    "source_status": "法規仍在；查核日未找到115或116年官方受理公告",
+    "status": "pending",
+    "official_url": "https://law.taichung.gov.tw/LawContent.aspx?id=GL003471",
+    "apply_url": null,
+    "source_urls": [
+      "https://law.taichung.gov.tw/LawContent.aspx?id=GL003471"
+    ],
+    "notes": "已curl核對臺中市政府法規系統：法規名稱「臺中市智慧機械軟體與AI軟體研發補助計畫」，公發布日107年7月6日，發文字號中市經發字第1070029424號函；查核日頁面未顯示廢止。內容為經發局辦理，申請資格須公司設籍臺中並結合本市大專院校進行智慧機械軟體或AI軟體研發。搜尋「115／116年 受理公告 經濟發展局」及民間彙整，僅見舊年（如107年智慧機械相關）訊息，未找到本（115）或116年收件公告。動態追蹤應盯經發局最新消息。金額、期程取自法規本文。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-51d2190a04",
+    "title": "臺中市115年「中小學數位學習實施計畫」補助校園數位內容及教學軟體自購經費計畫",
+    "agency": "臺中市教育局",
+    "parent_agency": "臺中市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺中市",
+    "bureau": "教育局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "學研"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已下載並pdftotext核對計畫PDF。",
+    "amount_text": "每校申請額度上限新臺幣30萬元（競爭型；實支實付）",
+    "amount_max_ntd": 300000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-09-04",
+    "closes_at": null,
+    "deadline_text": "申請計畫書至2026-09-04；補件至2026-09-18；成果至2027-07-30",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（學校申請階段）",
+    "status": "closed",
+    "official_url": "https://school.tc.edu.tw/open-message/193529/get-file/6a8db185232c2d342b0686fe.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://school.tc.edu.tw/open-message/193529/get-file/6a8db185232c2d342b0686fe.pdf"
+    ],
+    "notes": "已下載並pdftotext核對計畫PDF。對象為本市高中職以下公私立學校，非一般企業。依據教育部會議事項：採購AI軟體時建議優先考慮教育型AI（具倫理護欄、使用本國教育內容、導入教學法）。計畫期程自核定日至116/7/31。另搜尋見「高級中等學校科技輔助自主學習暨強化數位教學」類公文，本次未完整核對其補助額度與是否以AI為必要標的，故不另列。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-9daa6605c0",
+    "title": "115年度彰化縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "彰化縣經濟暨綠能發展處",
+    "parent_agency": "彰化縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "彰化縣",
+    "bureau": "經濟暨綠能發展處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "已下載並pdftotext核對「彰化縣地方產業創新研發推動計畫（地方型SBIR）作業要點」PDF（申辦頁附件，要點依據本府115年度施政計畫）。",
+    "amount_text": "個別申請每案上限100萬元；聯合申請上限200萬元（每家上限分別為100萬元）。補助不得超過總經費50%。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-04-30",
+    "closes_at": null,
+    "deadline_text": "2026-04-30（Asia/Taipei）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://www.chcg.gov.tw/DTO/greenenergy/06service/service01_con.aspx?data_id=27965&topsn=4593",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.chcg.gov.tw/DTO/greenenergy/06service/service01_con.aspx?data_id=27965&topsn=4593"
+    ],
+    "notes": "已下載並pdftotext核對「彰化縣地方產業創新研發推動計畫（地方型SBIR）作業要點」PDF（申辦頁附件，要點依據本府115年度施政計畫）。六大領域為智慧機械、車輛運輸、民生化工、生技與食品、紡織、創新服務；智慧機械類含資通訊、自動化系統、雲端系統等。要點並提及運用數位轉型、自動化與智慧化。須知／作業要點未將「人工智慧」單列為獨立領域名稱。官方申辦頁收件115/4/1–4/30，收件處為產業發展科。找資金JSON亦列本計畫。116年須知查核日尚未見官方公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-e109f9cf8a",
+    "title": "彰化縣政府補助智慧農業設施",
+    "agency": "彰化縣農業處",
+    "parent_agency": "彰化縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "彰化縣",
+    "bureau": "農業處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧農業"
+    ],
+    "summary": null,
+    "eligibility_summary": "已下載並pdftotext核對「彰化縣政府補助智慧農業設施要點」（110年11月9日訂定）及作業流程、懶人包PDF。",
+    "amount_text": "政府補助款最高為設備採購總經費二分之一，每案最高30萬元（含稅）；設施面積超過0.5公頃或具特殊性之農產業，得專案辦理，每案最高100萬元（含稅）。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-11-30",
+    "closes_at": null,
+    "deadline_text": "每年11月30日前（親送或掛號郵寄）；查核日2026-11-30適逢年度截止日",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "open",
+    "source_status": "查核日為年度截止日（常設要點；未找到115年停止辦理或提前截止公告）",
+    "status": "closed",
+    "official_url": "https://www.chcg.gov.tw/DTO/agriculture/07other/other01_con.aspx?data_id=25638&topsn=6386",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.chcg.gov.tw/DTO/agriculture/07other/other01_con.aspx?data_id=25638&topsn=6386"
+    ],
+    "notes": "已下載並pdftotext核對「彰化縣政府補助智慧農業設施要點」（110年11月9日訂定）及作業流程、懶人包PDF。受理單位為農業處；補助智慧感測設備、智慧監控系統等，要點並要求提供生產物大數據分析。作業流程與要點第八點均載「每年應於十一月三十日前」提出。官網補助公告頁查核日仍在。本計畫非以「人工智慧」為名，但是官方「智慧農業」設備補助。金額以要點本文為準。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-ab86533884",
+    "title": "115年度南投縣政府地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "南投縣建設處",
+    "parent_agency": "南投縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "南投縣",
+    "bureau": "建設處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已下載並pdftotext核對「115年度南投縣SBIR申請須知」PDF（https://www.nantou.gov.tw/big5/upload/bqr4GHYMSt5cYdus.pdf ）。",
+    "amount_text": "補助款最高不超過總經費50%，且補助上限100萬元。115年核定16家、補助款共計1,177萬9,000元。",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-15",
+    "closes_at": null,
+    "deadline_text": "2026-04-15至2026-05-15（郵戳為憑）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（115/9/3已公告審查結果）",
+    "status": "closed",
+    "official_url": "https://www.nantou.gov.tw/big5/bureau/hotnews.php?dptid=376480000au180000&cid=3764",
+    "apply_url": null,
+    "source_urls": [
+      "https://www.nantou.gov.tw/big5/bureau/hotnews.php?dptid=376480000au180000&cid=3764"
+    ],
+    "notes": "已下載並pdftotext核對「115年度南投縣SBIR申請須知」PDF（https://www.nantou.gov.tw/big5/upload/bqr4GHYMSt5cYdus.pdf ）。須知「其他鼓勵事項」明文「符合AI智慧應用、ESG、SDGs議題」；特色產業之機械電子類含智能製造、智慧農機、智慧照護。須知本文截止日欄位印成「115年00月00日」，實際收件期間以建設處115/4/1公告為準：115/4/15–5/15函送SBIR計畫辦公室。115/9/3結果公告：https://www.nantou.gov.tw/big5/bureau/news_content.php?cid1=802&dptid=376480000au180000&id=168394 。南投縣工商發展投資策進會協助宣導。找資金JSON亦列本計畫。116年須知查核日尚未見官方公告。另建設處選單有「設備汰換與智慧用電補助計畫」，查得資料偏舊年節能家電，本次未核為115-116年AI計畫。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-9a4c5d1a06",
+    "title": "115年雲林縣政府智慧農業創新事業補助計畫",
+    "agency": "雲林縣農業處",
+    "parent_agency": "雲林縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "雲林縣",
+    "bureau": "農業處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧農業"
+    ],
+    "summary": null,
+    "eligibility_summary": "已WebFetch核對農業處公告頁。",
+    "amount_text": "智慧農業設備：採購金額須達1萬元以上，補助以不超過採購金額二分之一為原則，上限30萬元。示範計畫：同樣以不超過二分之一為原則，上限100萬元。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-04-10",
+    "closes_at": null,
+    "deadline_text": "2026-03-02至2026-04-10",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://agriculture.yunlin.gov.tw/News_Content.aspx?n=2445&s=581570",
+    "apply_url": null,
+    "source_urls": [
+      "https://agriculture.yunlin.gov.tw/News_Content.aspx?n=2445&s=581570"
+    ],
+    "notes": "已WebFetch核對農業處公告頁。補助項目：智慧環控系統、智慧感測系統、智慧生產機具、智慧產銷系統或其他創新設備。受理向設施或場址所在地農會／農業合作社等輔導單位提出。法規系統有「雲林縣政府智慧農業創新事業補助計畫申請作業要點」（修正日期115年2月4日）：https://law.yunlin.gov.tw/LawContent.aspx?id=GL001149 。要點目的為導入智慧農業科技、朝自動化、精準化、智慧化。公告本文未將「人工智慧」列為設備名稱，但是官方智慧農業補助。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-73bffdfa1b",
+    "title": "115年度嘉義縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "嘉義縣經濟發展處",
+    "parent_agency": "嘉義縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "嘉義縣",
+    "bureau": "經濟發展處",
+    "funding_type": "補助",
+    "ai_relevance": "AI為選項之一",
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "中央社訊息平台縣府發稿（2026-05-21，https://www.cna.com.tw/postwrite/chi/434065 ）及說明會報導：受理至7/10；四大徵件領域為精密機械、食品與生技、健康照護、跨域創新應用。",
+    "amount_text": "每案最高補助100萬元，補助比例最高可達計畫總經費50%",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-07-10",
+    "closes_at": null,
+    "deadline_text": "2026-07-10",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://economic.cyhg.gov.tw/News.aspx?n=1860&sms=15202",
+    "apply_url": null,
+    "source_urls": [
+      "https://economic.cyhg.gov.tw/News.aspx?n=1860&sms=15202"
+    ],
+    "notes": "中央社訊息平台縣府發稿（2026-05-21，https://www.cna.com.tw/postwrite/chi/434065 ）及說明會報導：受理至7/10；四大徵件領域為精密機械、食品與生技、健康照護、跨域創新應用。縣府發稿提到說明會在亞洲無人機AI創新應用研發中心舉辦，並以AI工具應用協助提案；報導亦引述處長鼓勵企業運用AI、數位科技。領域名稱本身不是「AI專項」。申請資料官方入口為經濟發展處地方型SBIR專區（上列URL）。查核日該專區WebFetch/curl遇504或TLS失敗，未能下載須知PDF逐字核對加分表，但已有縣府發稿可佐證AI工具／數位科技被納入推動論述。找資金JSON亦列本計畫（頁面另見https://www.cyhg.gov.tw/News_Content.aspx?n=18&s=238531 ）。116年須知查核日尚未見官方公告。諮詢專線發稿載05-3209066。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-5565bbcded",
+    "title": "115年度智慧農業設備補助計畫",
+    "agency": "嘉義縣農業處",
+    "parent_agency": "嘉義縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "嘉義縣",
+    "bureau": "農業處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧農業"
+    ],
+    "summary": null,
+    "eligibility_summary": "中央社訊息平台縣府發稿（2026-03-10，https://www.cna.com.tw/postwrite/chi/427654 ）：農業處啟動本計畫，受理至115/3/27；項目涵蓋環境感測、自動化控制、AI化產量預測系統及省力輔具等。",
+    "amount_text": "補助比例達50%；單案補助金額依產業最高可達50萬至500萬元（縣府發稿）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-03-27",
+    "closes_at": null,
+    "deadline_text": "2026-03-27",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止",
+    "status": "closed",
+    "official_url": "https://agriculture.cyhg.gov.tw/News_Content.aspx?n=474&s=252397",
+    "apply_url": null,
+    "source_urls": [
+      "https://agriculture.cyhg.gov.tw/News_Content.aspx?n=474&s=252397"
+    ],
+    "notes": "中央社訊息平台縣府發稿（2026-03-10，https://www.cna.com.tw/postwrite/chi/427654 ）：農業處啟動本計畫，受理至115/3/27；項目涵蓋環境感測、自動化控制、AI化產量預測系統及省力輔具等。發稿並寫單案依產業最高可達50萬至500萬元、補助比例50%，詳細規定與表單指向農業處上列URL。查核日WebFetch該農業處頁為504，故細項上限（有二手資料寫農50萬、漁100萬、畜500萬）未從須知PDF逐字核對，金額僅採發稿已寫明的「50萬至500萬元」區間。本計畫明文含AI化產量預測，故has_ai_program=yes。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-4318440816",
+    "title": "115年度臺南市地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "臺南市經濟發展局",
+    "parent_agency": "臺南市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺南市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "已下載並以pdftotext核對115年申請須知：計畫類別含「數位轉型」，原文為「運用AI、大數據分析、雲端運算、物聯網等技術」。",
+    "amount_text": "個別研發最高100萬元（不逾總經費50%）；共同研發最高200萬元（每家上限100萬元）；主題式聯盟最高500萬元（經發局115年新聞）",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-05",
+    "closes_at": "2026-05-05T11:59:59+08:00",
+    "deadline_text": "2026-05-05 11:59:59（Asia/Taipei）；系統於12:00:00關閉",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://economic.tainan.gov.tw/news_content.aspx?n=5153&s=8808214",
+    "apply_url": null,
+    "source_urls": [
+      "https://economic.tainan.gov.tw/news_content.aspx?n=5153&s=8808214"
+    ],
+    "notes": "已下載並以pdftotext核對115年申請須知：計畫類別含「數位轉型」，原文為「運用AI、大數據分析、雲端運算、物聯網等技術」。開放申請115/3/20 09:00至115/5/5 11:59:59。線上申請https://sbirtn.org.tw/ ；計畫網https://www.tainan-sbir.org.tw/ 。主題式聯盟500萬見經發局新聞https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8805584 。116年徵件查核日未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-a214f958b1",
+    "title": "115年臺南市產業數位轉型應用計畫（數位技術導入補助）",
+    "agency": "臺南市經濟發展局",
+    "parent_agency": "臺南市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "臺南市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "經發局官方新聞（刊登115-04-27）確認115年提供10案、每案最高20萬元、整體轉型規模須達40萬元，並提到亮點企業以AI應用與數據導入優化流程。",
+    "amount_text": "預計10案；每案最高20萬元（企業整體轉型規模須達40萬元）",
+    "amount_max_ntd": 200000,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": null,
+    "closes_at": null,
+    "deadline_text": null,
+    "deadline_precision": null,
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（查核日已過115年說明會；116年未見新公告）",
+    "status": "closed",
+    "official_url": "https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8810776",
+    "apply_url": null,
+    "source_urls": [
+      "https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8810776"
+    ],
+    "notes": "經發局官方新聞（刊登115-04-27）確認115年提供10案、每案最高20萬元、整體轉型規模須達40萬元，並提到亮點企業以AI應用與數據導入優化流程。市府新聞https://www.tainan.gov.tw/News_Content.aspx?n=13370&s=8821254 （發稿115-06-29）亦載「協助企業掌握AI應用與提供企業數位轉型補助」。本次在上述官方新聞本文未讀到收件截止日（二手報導常寫115/8/17，不予寫入deadline欄）。另有輔導、診斷、供應商媒合，不單是補助款。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-81071a6f8c",
+    "title": "115年度高雄市政府地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "高雄市經濟發展局",
+    "parent_agency": "高雄市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "高雄市",
+    "bureau": "經濟發展局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "已pdftotext核對須知：領域「數位科技－數位轉型組」原文「運用AI、IoT、區塊鏈、雲端、大數據、物聯網等智慧科技…」；評選鼓勵事項亦將「數位科技（運用AI、IoT、區塊鏈等智慧科技創新應用）」列為重點補助標的。",
+    "amount_text": "個別申請上限100萬元；聯合申請上限200萬元（每家上限100萬元）；補助不逾總經費50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-06-17",
+    "closes_at": null,
+    "deadline_text": "2026-06-17（須知載受理至6月17日止、依計畫網站時間認定；計畫懶人包另載下午17:00）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/490/RelFile/80518/523842/dda9a3e5-69f4-4daa-ba90-8979abec27b8.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/490/RelFile/80518/523842/dda9a3e5-69f4-4daa-ba90-8979abec27b8.pdf"
+    ],
+    "notes": "已pdftotext核對須知：領域「數位科技－數位轉型組」原文「運用AI、IoT、區塊鏈、雲端、大數據、物聯網等智慧科技…」；評選鼓勵事項亦將「數位科技（運用AI、IoT、區塊鏈等智慧科技創新應用）」列為重點補助標的。線上申請115/5/15–6/17，網站https://kh-sbir.kcg.gov.tw/ 。116年徵件查核日未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-7d21ced980",
+    "title": "115年高雄市政府農產業智慧農業補助計畫",
+    "agency": "高雄市農業局",
+    "parent_agency": "高雄市政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "高雄市",
+    "bureau": "農業局",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [],
+    "applicant_labels": [],
+    "themes": [
+      "智慧農業",
+      "數位轉型"
+    ],
+    "summary": null,
+    "eligibility_summary": "已pdftotext核對官方計畫：目的為協助農產業數位轉型、導入智慧農業。",
+    "amount_text": "補助比例原則1/2。智慧感控／環控／智慧生產機具每案上限30萬元，介接「高雄農來訊」上限50萬元，經營規模逾2公頃且審查通過得再提高上限最多20萬元；智慧化選別機上限80萬元；智慧服務農民團體上限50萬元、個別農民上限3萬元。個別農民3年內每案場上限2次或130萬元。",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-04-30",
+    "closes_at": null,
+    "deadline_text": "2026-04-30（親送或以郵戳為憑）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/287/RelFile/66611/515893/0511087c-8edc-4a19-9742-b7c702c19f91.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://orgws.kcg.gov.tw/001/KcgOrgUploadFiles/287/RelFile/66611/515893/0511087c-8edc-4a19-9742-b7c702c19f91.pdf"
+    ],
+    "notes": "已pdftotext核對官方計畫：目的為協助農產業數位轉型、導入智慧農業。補助項目「智慧服務」原文包含「產銷數據或AI分析」。受理115/3/1至4/30，由農會或合作社彙整向農業局提出。獲補助者須於115/11/30前完成採購或建置。此為市府自辦，不是農業部中央案。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-cec6d42454",
+    "title": "115年度屏東縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "屏東縣城鄉發展處（115年主政地方型SBIR；經濟發展處預計116/1/1新設）",
+    "parent_agency": "屏東縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "屏東縣",
+    "bureau": "城鄉發展處（115年主政地方型SBIR；經濟發展處預計116/1/1新設）",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已pdftotext核對須知：計畫類別含「數位應用」，原文「運用AI、雲端運算、數位平台、物聯網、大數據分析、感測技術與智慧監控系統等技術」。",
+    "amount_text": "個別申請上限100萬元；共同申請上限200萬元（每家上限100萬元）；補助不逾總計畫經費50%",
+    "amount_max_ntd": null,
+    "amount_ratio_pct": null,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-07-17",
+    "closes_at": "2026-07-17T15:00:00+08:00",
+    "deadline_text": "2026-07-17 15:00（Asia/Taipei）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://pthg-sbir.nptu.edu.tw/wp-content/uploads/2026/06/%E5%B1%8F%E6%9D%B1%E7%B8%A3115%E5%B9%B4%E5%BA%A6SBIR%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+    "apply_url": null,
+    "source_urls": [
+      "https://pthg-sbir.nptu.edu.tw/wp-content/uploads/2026/06/%E5%B1%8F%E6%9D%B1%E7%B8%A3115%E5%B9%B4%E5%BA%A6SBIR%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf"
+    ],
+    "notes": "已pdftotext核對須知：計畫類別含「數位應用」，原文「運用AI、雲端運算、數位平台、物聯網、大數據分析、感測技術與智慧監控系統等技術」。五大類組為傳產升級、數位科技／數位應用、太空加值、永續農業、永續觀光。收件截止115/7/17 15:00，送件至國立屏東大學屏商校區並上傳指定表單。計畫網https://pthg-sbir.nptu.edu.tw/ 。依縣府組織，115年工商業務在城鄉發展處；新聞載經濟發展處預計116年1月1日成立，116年主政機關可能調整。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-3605fbea59",
+    "title": "115年花蓮縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "花蓮縣青年發展中心（隸民政處；花蓮新創基地）",
+    "parent_agency": "花蓮縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "花蓮縣",
+    "bureau": "青年發展中心（隸民政處；花蓮新創基地）",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [
+      "新創"
+    ],
+    "summary": null,
+    "eligibility_summary": "已pdftotext核對須知：酌予鼓勵事項包含「扣合五大信賴產業（半導體、人工智慧、軍工、安控、次世代通訊）、AI新十大建設（全民智慧生活圈、百工百業智慧應用）、淨零轉型等中央政策」；優先補助標的含本縣重點優勢產業「大健康城市、石材石藝、智慧應用及農業生技」。",
+    "amount_text": "申請補助上限100萬元，且總補助經費不得超過總經費50%",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-29",
+    "closes_at": null,
+    "deadline_text": "2026-05-29（概念初審；完整計畫書繳交期限於初審通過名單公告後另訂）",
+    "deadline_precision": "date",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://ydc.org.tw/zh-hant/activity/competition/4/",
+    "apply_url": null,
+    "source_urls": [
+      "https://ydc.org.tw/zh-hant/activity/competition/4/"
+    ],
+    "notes": "已pdftotext核對須知：酌予鼓勵事項包含「扣合五大信賴產業（半導體、人工智慧、軍工、安控、次世代通訊）、AI新十大建設（全民智慧生活圈、百工百業智慧應用）、淨零轉型等中央政策」；優先補助標的含本縣重點優勢產業「大健康城市、石材石藝、智慧應用及農業生技」。概念初審至115/5/29，親送或郵寄花蓮新創基地（花蓮市海岸路17號）。找資金JSON亦有列本計畫。116年尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  },
+  {
+    "id": "p-1d65f8752a",
+    "title": "115年金門縣地方產業創新研發推動計畫（地方型SBIR）",
+    "agency": "金門縣產業發展處",
+    "parent_agency": "金門縣政府",
+    "executing_org": null,
+    "level": "地方",
+    "county": "金門縣",
+    "bureau": "產業發展處",
+    "funding_type": "補助",
+    "ai_relevance": null,
+    "audiences": [
+      "中小企業"
+    ],
+    "applicant_labels": [],
+    "themes": [],
+    "summary": null,
+    "eligibility_summary": "已pdftotext核對須知：計畫加強推動地方文創觀光、食品加工、民生產業，並「配合中央政策積極鼓勵半導體、人工智慧、軍工、安控、次世代通訊、AI新十大建設（全民智慧生活圈、百工百業智慧應用）與淨零轉型等產業領域」；審查亦將是否具備上述政策指標列為評分參考。",
+    "amount_text": "補助上限100萬元，且總補助經費不得超過總經費50%",
+    "amount_max_ntd": 1000000,
+    "amount_ratio_pct": 50,
+    "amount_unit": null,
+    "amount_payment": null,
+    "amount_tiers": [],
+    "self_funding_rule": null,
+    "opens_on": null,
+    "closes_on": "2026-05-15",
+    "closes_at": "2026-05-15T17:00:00+08:00",
+    "deadline_text": "2026-05-15 17:00（Asia/Taipei；收件期間115/4/15–5/15，見縣府產業發展處新聞）",
+    "deadline_precision": "datetime",
+    "until_budget_exhausted": false,
+    "rolling_note": false,
+    "intake": "closed",
+    "source_status": "已截止（需追蹤116年度）",
+    "status": "closed",
+    "official_url": "https://kinmensbir.org.tw/index.php",
+    "apply_url": null,
+    "source_urls": [
+      "https://kinmensbir.org.tw/index.php"
+    ],
+    "notes": "已pdftotext核對須知：計畫加強推動地方文創觀光、食品加工、民生產業，並「配合中央政策積極鼓勵半導體、人工智慧、軍工、安控、次世代通訊、AI新十大建設（全民智慧生活圈、百工百業智慧應用）與淨零轉型等產業領域」；審查亦將是否具備上述政策指標列為評分參考。須知本身未寫死日曆收件起訖，僅規定電子檔須於收件截止日當天下午17:00前寄出。日曆期間與17:00截止見縣府產業發展處新聞https://kmasd.kinmen.gov.tw/News_Content.aspx?n=C95E9B23137FF63C&s=6390AAEBDB629CD8&sms=A2C62D68901B977C 。116年尚未見公告。",
+    "last_verified": "2026-11-30",
+    "detail_level": "basic",
+    "detail": null,
+    "correction_notes": [],
+    "origin": [
+      "local_bureaus_all.csv"
+    ]
+  }
+]

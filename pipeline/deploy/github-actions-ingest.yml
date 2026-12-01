@@ -1,0 +1,27 @@
+# 舊稿，不要用。實際排程是儲存庫根目錄的 .github/workflows/ingest.yml，寫入 data/*.json，不使用 Supabase。
+name: ingest
+on:
+  schedule:
+    - cron: "0 0,3,6,9,12 * * 1-5"   # UTC → 台灣 08,11,14,17,20 點（工作日）
+    - cron: "10 11 * * 1-5"          # UTC 11:10 → 台灣 19:10 公報每日 XML
+    - cron: "0 22 * * *"             # UTC 22:00 → 台灣 06:00 每日全量
+  workflow_dispatch: {}
+concurrency: { group: ingest, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils libreoffice-writer-nogui
+      - run: pip install -r pipeline/requirements.txt
+      - name: fetch
+        working-directory: pipeline
+        run: python run_all.py
+      - name: extract + verify + upsert   # 下一步：把 fetch-output/*.jsonl 寫入 Supabase（raw_items → review_queue / program_versions）
+        working-directory: pipeline
+        run: echo "TODO: python -m process.load --supabase"
+      - uses: actions/upload-artifact@v4
+        with: { name: fetch-report, path: pipeline/fetch-output/fetch_report.json }

@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  overflow-x: clip;
+}
+
+body {
+  background:
+    radial-gradient(1200px 480px at 100% -10%, rgba(143, 45, 45, 0.08), transparent 55%),
+    radial-gradient(900px 420px at -10% 0%, rgba(29, 107, 86, 0.08), transparent 50%),
+    #f4f0e6;
+  color: #1c1917;
+}
+
+::selection {
+  background: #ead3c6;
+}
+
+.seal-mark {
+  background:
+    radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.18), transparent 40%),
+    #8f2d2d;
+}

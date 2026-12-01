@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ProgramDetail（網站詳情頁＋DB programs/program_versions 的抽取結果）",
+  "type": "object",
+  "required": ["name", "agency", "evidence", "field_confidence"],
+  "properties": {
+    "name": {"type": "string"},
+    "program_year_roc": {"type": ["integer", "null"], "description": "民國年度，例 116"},
+    "agency": {"type": "string", "description": "主辦機關（最末一級，如 經濟部中小及新創企業署）"},
+    "parent_agency": {"type": ["string", "null"]},
+    "executing_org": {"type": ["string", "null"], "description": "執行/受理單位（法人、公會、專案辦公室）"},
+    "level": {"enum": ["中央", "地方"]},
+    "funding_type": {"enum": ["補助", "獎勵", "輔導", "補(捐)助研究", "貸款", "其他"]},
+    "ai_relevance": {"enum": ["AI為主題", "AI為選項之一", "數位轉型含AI", "不相關"]},
+    "themes": {"type": "array", "items": {"type": "string"}},
+    "summary": {"type": "string", "description": "2-3 句白話摘要（網站列表用）"},
+    "application_period": {
+      "type": "object",
+      "properties": {
+        "opens": {"type": ["string", "null"], "description": "ISO 日期；『公告日起』時填公告日"},
+        "closes_at": {"type": ["string", "null"], "description": "ISO 8601 含 +08:00"},
+        "rolling": {"type": "boolean", "description": "隨到隨審/經費用罄止"},
+        "until_budget_exhausted": {"type": "boolean"},
+        "deadline_basis": {"enum": ["系統送出時間", "郵戳", "送達/收文", "Email送出時間", "未載明", null]},
+        "note": {"type": ["string", "null"]}
+      }
+    },
+    "funding": {
+      "type": "object",
+      "properties": {
+        "max_per_case_ntd": {"type": ["integer", "null"]},
+        "unit": {"type": ["string", "null"], "description": "每案/每家/每場域/總經費"},
+        "max_ratio_pct": {"type": ["number", "null"]},
+        "self_funding_rule": {"type": ["string", "null"]},
+        "tiers": {"type": "array", "items": {"type": "object", "properties": {"label": {"type": "string"}, "max_ntd": {"type": ["integer", "null"]}, "unit": {"type": "string"}, "condition": {"type": "string"}}}},
+        "payment": {"type": ["string", "null"]}
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "properties": {
+        "applicant_types": {"type": "array", "items": {"enum": ["中小企業", "一般企業", "新創", "商業服務業店家", "製造業", "農企業", "農民團體", "技術服務業者", "法人/研究機構", "大專校院", "醫療機構(限所屬)", "學校/教師", "個人", "非營利組織", "地方政府", "其他"]}},
+        "registration": {"type": ["string", "null"]},
+        "sme_definition": {"type": ["string", "null"]},
+        "establishment_age": {"type": ["string", "null"]},
+        "region": {"type": "array", "items": {"type": "string"}},
+        "industries": {"type": "array", "items": {"type": "string"}},
+        "consortium": {"type": ["string", "null"]},
+        "financial": {"type": ["string", "null"]},
+        "exclusions": {"type": "array", "items": {"type": "string"}},
+        "other": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "how_to_apply": {
+      "type": "object",
+      "properties": {
+        "channel": {"enum": ["線上系統", "Email", "郵寄", "公文函送", "親送", "混合"]},
+        "system_url": {"type": ["string", "null"]},
+        "submission_address": {"type": ["string", "null"]},
+        "steps": {"type": "array", "items": {"type": "string"}},
+        "requires_certificate": {"type": ["string", "null"], "description": "工商憑證/自然人憑證等"}
+      }
+    },
+    "required_documents": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string"}, "annex": {"type": ["string", "null"]}, "note": {"type": ["string", "null"]}}}},
+    "review": {"type": "object", "properties": {"stages": {"type": "array", "items": {"type": "string"}}, "criteria": {"type": "array", "items": {"type": "string"}}}},
+    "timeline": {"type": "object", "properties": {"execution_period": {"type": ["string", "null"]}, "briefings": {"type": "array", "items": {"type": "string"}}}},
+    "contacts": {"type": "array", "items": {"type": "object", "properties": {"org": {"type": ["string", "null"]}, "name": {"type": ["string", "null"]}, "tel": {"type": ["string", "null"]}, "email": {"type": ["string", "null"]}}}},
+    "documents": {"type": "array", "items": {"type": "object", "properties": {"title": {"type": "string"}, "url": {"type": "string"}, "kind": {"type": "string"}, "sha256": {"type": ["string", "null"]}, "doc_version": {"type": ["string", "null"]}}}},
+    "source_urls": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array", "description": "每個關鍵欄位至少一句原文引文；verify_quotes.py 會檢查引文確實出現在原文", "items": {"type": "object", "required": ["field", "quote", "doc"], "properties": {"field": {"type": "string"}, "quote": {"type": "string"}, "doc": {"type": "string"}}}},
+    "field_confidence": {"type": "object", "additionalProperties": {"enum": ["high", "medium", "low"]}},
+    "review_flags": {"type": "array", "items": {"type": "string"}, "description": "需要人工確認的矛盾或缺漏"}
+  }
+}

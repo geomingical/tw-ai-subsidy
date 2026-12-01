@@ -1,33 +1,37 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const links = [
-  { href: "/", label: "計畫目錄" },
+  { href: "/", label: "目錄" },
   { href: "/coverage", label: "涵蓋範圍" },
 ];
 
 export function SiteHeader() {
+  const pathname = usePathname();
   return (
-    <header className="border-b border-line/80 bg-paper/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4">
-        <Link href="/" className="group flex items-center gap-3">
-          <span className="seal-mark grid h-10 w-10 place-items-center rounded-md text-sm font-semibold tracking-widest text-paper">
-            補
-          </span>
-          <span>
-            <span className="block font-serif text-lg leading-tight text-ink">台灣政府 AI 補助</span>
-            <span className="block text-xs text-muted">非官方整理・以機關公告為準</span>
-          </span>
+    <header className="mx-auto max-w-page px-5 sm:px-8">
+      <div className="flex items-baseline justify-between gap-4 border-b border-rule pb-3 pt-6">
+        <Link href="/" className="k !text-terra hover:!text-ink">
+          台灣政府 AI 補助目錄
         </Link>
-        <nav className="flex items-center gap-1 text-sm">
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="rounded-full px-3 py-1.5 text-ink/80 hover:bg-white hover:text-ink"
-            >
-              {link.label}
-            </Link>
-          ))}
+        <nav aria-label="主要" className="flex items-baseline gap-5 text-[13.5px] leading-none">
+          {links.map((link) => {
+            const current = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href);
+            return (
+              <Link
+                key={link.href}
+                href={link.href}
+                aria-current={current ? "page" : undefined}
+                className={`border-b pb-1 tracking-[0.08em] transition-colors ${
+                  current ? "border-slate text-ink" : "border-transparent text-muted hover:text-terra"
+                }`}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
         </nav>
       </div>
     </header>

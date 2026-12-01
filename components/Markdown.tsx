@@ -30,7 +30,7 @@ function renderInline(text: string, keyPrefix: string): ReactNode[] {
       const label = match[1];
       if (href?.startsWith("/")) {
         nodes.push(
-          <Link key={`${keyPrefix}-${index}`} href={href} className="font-medium text-seal underline decoration-seal/30 underline-offset-2">
+          <Link key={`${keyPrefix}-${index}`} href={href} className="link font-medium">
             {label}
           </Link>,
         );
@@ -41,7 +41,7 @@ function renderInline(text: string, keyPrefix: string): ReactNode[] {
             href={href}
             target="_blank"
             rel="noreferrer"
-            className="font-medium text-pine underline decoration-pine/30 underline-offset-2"
+            className="link font-medium"
           >
             {label}
           </a>,

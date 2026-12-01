@@ -1,0 +1,158 @@
+{
+ "id": "p-d0495408ab",
+ "title": "115年AI創新服務研發補助計畫（DIGITAL+）",
+ "fields": {
+  "summary": "本計畫補助軟體與資訊服務業者開發 AI 創新解決方案，申請時須從兩類擇一：「AI創新應用服務」補助上限500萬元，以單一場景的輕量化 AI 服務為主；「AI Agent整合服務」補助上限2,000萬元，以跨流程、跨部門或跨組織的智慧服務為主。申請一律在線上辦理，並須使用工商憑證驗證及送件，收件至115年7月24日16時59分59秒止。",
+  "eligibility_summary": "申請者須為依法登記成立的獨資、合夥、有限合夥事業或公司，且行業分類須為 J582（軟體出版業）、J62（電腦程式設計、諮詢及相關服務業）或 J63（資訊服務業）。公告未列出其他排除條件。",
+  "amount_text": "AI創新應用服務補助上限新臺幣500萬元；AI Agent整合服務補助上限新臺幣2,000萬元（兩類擇一申請）",
+  "deadline_text": "申請至115年7月24日(五)16時59分59秒止",
+  "apply_url": "https://digiplus.adi.gov.tw/index.html",
+  "applicant_labels": [
+   "軟體與資訊服務業者",
+   "獨資",
+   "合夥",
+   "有限合夥事業",
+   "公司"
+  ],
+  "themes": [
+   "人工智慧",
+   "AI Agent",
+   "軟體與資訊服務",
+   "研發補助"
+  ],
+  "amount_max_ntd": 20000000,
+  "amount_tiers": [
+   {
+    "label": "AI創新應用服務",
+    "max_ntd": 5000000,
+    "unit": null,
+    "condition": "聚焦單一應用場景，運用AI技術打造產品化、可快速導入之輕量化AI服務"
+   },
+   {
+    "label": "AI Agent整合服務",
+    "max_ntd": 20000000,
+    "unit": null,
+    "condition": "跨流程、跨部門或跨組織之整合場景，運用AI Agent技術打造具整合能力之智慧服務"
+   }
+  ],
+  "closes_on": "2026-07-24",
+  "closes_at": "2026-07-24T16:59:59+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://moda.gov.tw/ADI/news/events/20044"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "依法登記成立",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "J582 軟體出版業",
+     "J62 電腦程式設計、諮詢及相關服務業",
+     "J63 資訊服務業"
+    ],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [],
+    "other": [
+     "補助類別須擇一申請"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://digiplus.adi.gov.tw/index.html",
+    "submission_address": null,
+    "steps": [
+     "從「AI創新應用服務」與「AI Agent整合服務」中擇一",
+     "以工商憑證登入線上系統進行驗證並送件"
+    ],
+    "requires_certificate": "工商憑證"
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": [
+     "{'date': '2026-07-08', 'time': '13:30', 'mode': '實體+線上同步辦理', 'location': '科技服務大樓Living Lab 台北市松山區民生東路4段133號2樓', 'register_url': 'https://ievents.iii.org.tw/EventS.aspx?t=0&id=3346'}"
+    ]
+   },
+   "contacts": [],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "受理期間:申請至 115年7月24日(五)16時59分59秒止",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "1.AI創新應用服務 (補助上限500萬元)",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "2.AI Agent整合服務 (補助上限2,000萬元)",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "申請對象:依法登記成立之獨資、合夥、有限合夥事業或公司",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "行業分類須為J582(軟體出版業)、J62(電腦程式設計、諮詢及相關服務業)或J63(資訊服務業)",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "申請方式:一律僅接受線上申請(須使用「工商憑證」進行驗證與送件)",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "地點:科技服務大樓Living Lab 台北市松山區民生東路4段133號2樓",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "【徵案說明會】實體+線上同步辦理",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "受理期間:申請至 115年7月24日(五)16時59分59秒止",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "medium",
+    "eligibility": "medium",
+    "how_to_apply": "medium"
+   },
+   "review_flags": [
+    "原文只有公告頁，沒有申請須知或簡章全文；補助比例、自籌款、應備文件、審查方式、執行期間及聯絡窗口都未載明",
+    "原文沒有寫受理起始日；公告建立日期為2026-07-03，不代表就是開始收件日",
+    "補助上限未寫明單位（每案或每家）",
+    "D2–D15 是數位產業署其他申請服務與流程文件，與本計畫無關，已排除"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間（線上申請截止時刻）",
+   "period_note": "收件至2026-07-24 16:59:59 止；原文未寫開始收件日"
+  }
+ }
+}

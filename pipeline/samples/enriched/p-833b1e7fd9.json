@@ -1,0 +1,274 @@
+{
+ "id": "p-833b1e7fd9",
+ "title": "DIGITAL+數位創新補助平臺（總入口）",
+ "fields": {
+  "executing_org": "財團法人台灣中小企業聯合輔導基金會",
+  "summary": "數位產業署 DIGITAL+數位創新補助平台下設多項主題型計畫，申請對象為行業別屬 J582、J62、J63 的國內企業。115 年度「AI創新服務研發補助計畫」中，AI創新應用服務類每案上限新臺幣 500 萬元，AI Agent整合服務類上限 2,000 萬元。「AI領航智慧服務代理人推動計畫」每案上限 670 萬元。補助比例都不得超過總經費 50%，且全程須以工商憑證在平台線上申請。",
+  "eligibility_summary": "申請者須為國內依法登記的獨資、合夥、有限合夥事業或公司，行業分類為 J582、J62、J63。不得為銀行拒絕往來戶，公司淨值須為正值。陸資投資企業及分公司不得申請。每家企業以 1 案為限，同一時期申請及執行的政府計畫不超過 3 件。AI領航計畫的單獨申請企業或聯合提案的主導企業須具備 AI 能量。",
+  "amount_text": "依子計畫而定：AI創新應用服務上限新臺幣 500 萬元，AI Agent整合服務上限 2,000 萬元，AI領航智慧服務代理人推動計畫每案上限 670 萬元；補助比例都不得超過全案總經費 50%",
+  "amount_unit": "每案",
+  "amount_payment": "簽約後依契約全程計畫書所定進度分期撥付；請領時須繳交銀行履約保證金保證書",
+  "self_funding_rule": "補助比例不得超過全案總經費 50%，其餘經費由申請企業自籌",
+  "deadline_text": "依各子計畫公告：AI創新服務研發補助計畫的收件期限為公告日至115年7月24日下午5時，現已截止；AI領航智慧服務代理人推動計畫申請至115年10月20日",
+  "apply_url": "https://digiplus.adi.gov.tw",
+  "applicant_labels": [
+   "申請企業",
+   "資服業者",
+   "主導企業"
+  ],
+  "themes": [
+   "AI應用研發",
+   "數位創新",
+   "資訊服務業",
+   "AI代理人"
+  ],
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "AI創新服務研發補助計畫－AI創新應用服務",
+    "max_ntd": 5000000,
+    "unit": "每案",
+    "condition": "115年度，補助不超過總經費50%"
+   },
+   {
+    "label": "AI創新服務研發補助計畫－AI Agent整合服務",
+    "max_ntd": 20000000,
+    "unit": "每案",
+    "condition": "115年度，補助不超過總經費50%"
+   },
+   {
+    "label": "AI領航智慧服務代理人推動計畫",
+    "max_ntd": 6700000,
+    "unit": "每案",
+    "condition": "115年度，分為智慧服務法遵代理人與傳統SaaS軟體AI代理人化兩類，補助不超過總經費50%"
+   }
+  ],
+  "source_urls": [
+   "https://digiplus.adi.gov.tw/"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "財團法人台灣中小企業聯合輔導基金會（DIGITAL+數位創新補助平台計畫專案辦公室）",
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "J582軟體出版業",
+     "J62電腦程式設計、諮詢及相關服務業",
+     "J63資訊服務業"
+    ],
+    "consortium": "AI領航計畫可由單一企業申請或多家企業聯合提案，聯合提案須由具 AI 能量的企業擔任主導企業。AI創新服務研發補助計畫以企業單獨申請為原則。",
+    "financial": "非屬銀行拒絕往來戶，且公司淨值（權益總計或權益總額）為正值",
+    "exclusions": [
+     "陸資投資企業",
+     "本國設立及外國營利事業在臺設立之分公司",
+     "申請標的為已開發之技術或服務",
+     "同一企業或負責人同一時期申請及執行的政府計畫超過3件",
+     "3年內執行本署研發補助計畫超過2件"
+    ],
+    "other": [
+     "AI領航計畫須具 AI 能量：具 AI 專職人力，或持有「人工智慧技術服務機構能量登錄」合格登錄證書",
+     "資訊安全經費應占總經費7%以上",
+     "不得使用來源自中國或具中資背景之開源模型"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://digiplus.adi.gov.tw",
+    "submission_address": null,
+    "steps": [
+     "於平台登入或註冊帳號",
+     "選擇申請的計畫項目",
+     "填寫計畫申請表",
+     "填寫及上傳計畫資料（計畫書）",
+     "上傳文件並完成聲明，以工商憑證驗證後送件"
+    ],
+    "requires_certificate": "True"
+   },
+   "required_documents": [
+    {
+     "name": "計畫申請表暨企業聲明/同意書",
+     "annex": "附件3",
+     "note": "系統填寫；聯合申請的企業須另外上傳已用印的 PDF"
+    },
+    {
+     "name": "建議迴避之人員清單",
+     "annex": "附件4",
+     "note": "系統填寫，無則免填"
+    },
+    {
+     "name": "近3年會計師簽證之財務查核報告書",
+     "annex": null,
+     "note": "若無，改上傳近3年營利事業所得稅結算申報書"
+    },
+    {
+     "name": "企業申請計畫之個資同意書",
+     "annex": "附件5",
+     "note": null
+    },
+    {
+     "name": "公職人員利益衝突迴避法第14條第2項公職人員之關係人身分關係揭露表（事前）",
+     "annex": "附件6",
+     "note": "無則免付"
+    },
+    {
+     "name": "計畫書",
+     "annex": "附件7",
+     "note": "部分線上填寫、部分上傳"
+    },
+    {
+     "name": "簡報電子檔",
+     "annex": null,
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "資格文件審查",
+     "財務暨專業審查（計畫書審查、簡報審查）",
+     "計畫核定"
+    ],
+    "criteria": [
+     "AI創新服務研發補助計畫：計畫創新性30%、計畫可行性50%、效益合理性20%、加分條件5%",
+     "AI領航計畫：計畫價值40%、規劃內容40%、可行性分析20%、加分條件"
+    ]
+   },
+   "timeline": {
+    "execution_period": "AI創新應用服務：自公告日起至116年3月31日（修正後）；AI Agent整合服務：自公告日起至116年11月16日；AI領航計畫：計畫結案日不得晚於116年10月30日",
+    "briefings": [
+     "2026-09-30 115年度「AI領航智慧服務代理人推動計畫」徵案說明會",
+     "2026-08-27 115年度「數位環境模型生成與數位去偏見解決方案補助計畫」徵案說明會",
+     "2026-07-20 115年度「後量子資安解決方案研發驗證補助計畫」徵案說明會"
+    ]
+   },
+   "contacts": [
+    {
+     "org": "DIGITAL+數位創新補助平台計畫專案辦公室",
+     "name": null,
+     "tel": "(02) 2396-6070",
+     "email": "digiplus@adi.gov.tw"
+    }
+   ],
+   "documents": [
+    {
+     "title": "115年AI創新服務研發補助計畫_申請須知(修正日期)",
+     "url": "https://digiplus.adi.gov.tw/api/v1/contentDownload/file?id=CA8DC6A9-ABAC-4CDE-8A63-4C283A555508&fname=115年AI創新服務研發補助計畫_申請須知(修正日期).pdf",
+     "kind": "pdf",
+     "sha256": "98ff195c52c3a321c5ae90d2ddb12cf35b847f7813d128412d89a5ba09c1f564",
+     "doc_version": "115年9月修訂公告"
+    },
+    {
+     "title": "115年AI領航智慧服務代理人推動計畫_公告",
+     "url": "https://digiplus.adi.gov.tw/api/v1/contentDownload/file?id=6AAE802D-2734-4DE0-9F5B-8A8764BDB5B3&fname=115年AI領航智慧服務代理人推動計畫_公告.pdf",
+     "kind": "pdf",
+     "sha256": "18fb84befd232b72c49bd26a28a4d16bd86b52beda1db0fb7939b023822e1290",
+     "doc_version": "115年9月21日"
+    },
+    {
+     "title": "115年AI領航智慧服務代理人推動計畫_申請須知",
+     "url": "https://digiplus.adi.gov.tw/api/v1/contentDownload/file?id=CB5D6E51-DCB5-47B1-AE50-3455BFB6D534&fname=115年AI領航智慧服務代理人推動計畫_申請須知.pdf",
+     "kind": "pdf",
+     "sha256": "dbb7257c412f6f8343018682388b9e99e6281f7f55c12faa998cc20c025df75d",
+     "doc_version": "115年9月修訂公告"
+    },
+    {
+     "title": "115年AI領航智慧服務代理人推動計畫_說明會簡報",
+     "url": "https://digiplus.adi.gov.tw/api/v1/contentDownload/file?id=559312EA-0FBB-4531-93AC-FA8AE5270061&fname=115年AI領航智慧服務代理人推動計畫_說明會簡報.pdf",
+     "kind": "pdf",
+     "sha256": "f8c10069a227a3f4cd94b86f47b6beddb8a902166d46cecb530c944645d4aa8a",
+     "doc_version": "115年9月"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "執行單位：財團法人台灣中小企業聯合輔導基金會",
+     "doc": "D4"
+    },
+    {
+     "field": "application_period",
+     "quote": "【公告】115年度AI領航智慧服務代理人推動計畫(申請至115年10月20日)",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "公告受理日期：自公告日起至 115 年 7 月 24 日（五）下午 5 時截止",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "補助經費以新臺幣 670 萬元/案為上限，補助案件之補助比例，不得超",
+     "doc": "D7"
+    },
+    {
+     "field": "funding",
+     "quote": "補助案件之補助比例，不得超過申請補助計畫全案總經費之 50％，",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "非屬銀行拒絕往來戶，且公司淨值（權益總計或權益總額）為正值",
+     "doc": "D4"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "全程採線上申請（網址：https://digiplus.adi.gov.tw，並須使用工商憑證）",
+     "doc": "D7"
+    },
+    {
+     "field": "required_documents",
+     "quote": "上傳近 3 年會計師簽證之財務查核報告書（需有會計師簽章、公",
+     "doc": "D7"
+    },
+    {
+     "field": "review",
+     "quote": "審查作業時程自申請企業文件齊備之日起至審查完竣（計畫核定）通",
+     "doc": "D7"
+    },
+    {
+     "field": "timeline",
+     "quote": "115年度「AI領航智慧服務代理人推動計畫」徵案說明會（舉辦日期：115年9月30日）",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "計畫辦公室地址：臺北市中正區漢口街一段 82 號 6 樓，諮詢專線：",
+     "doc": "D7"
+    },
+    {
+     "field": "status",
+     "quote": "【修正公告】115年度AI創新服務研發補助計畫(收件已截止)",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "low",
+    "funding": "medium",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "目標是平台總入口，本身沒有單一的金額或截止日；金額與期限都取自 115 年度子計畫，各子計畫條件不同",
+    "AI領航計畫截止時間的描述互相不一致：標題與簡報寫 10/20 下午5時前，公告寫「公告日起算30日…當日下午4時59分59秒截止」，申請須知寫「下午5時截止」",
+    "AI創新服務研發補助計畫類別名稱不一致：修正公告頁寫「AI創新服務應用」，公告 PDF 與申請須知寫「AI創新應用服務」",
+    "D10、D12 附件內容是新北市太陽光電補助資料，與檔名不符，沒有採用",
+    "說明會簡報的申請資格寫「獨資、合夥事業或公司」，少了申請須知列出的「有限合夥」",
+    "首頁所列 115 年度子計畫都已截止收件或公布核定名單，沒有看到目前受理中的子計畫"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間（以計畫辦公室線上申請系統所紀錄時間為準）",
+   "period_note": "總入口依各子計畫分別公告受理期間；截至 2026-12-01，115 年度各子計畫都已截止"
+  }
+ }
+}

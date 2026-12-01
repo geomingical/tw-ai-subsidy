@@ -1,0 +1,91 @@
+{
+ "id": "p-a214f958b1",
+ "title": "115年臺南市產業數位轉型應用計畫（數位技術導入補助）",
+ "fields": {
+  "summary": "臺南市政府經濟發展局115年度推動產業數位轉型，提供10案中小企業數位轉型補助，每案最高補助新臺幣20萬元，企業整體轉型規模須達40萬元。計畫另整合超過25家數位服務業者，領域涵蓋雲端應用、數據分析與智慧服務。新聞稿未載明申請期間、申請方式與詳細資格。",
+  "eligibility_summary": "原文僅寫補助對象為中小企業，且企業整體轉型規模須達40萬元。其他資格條件、地區限制與排除條件，原文都沒有寫。",
+  "amount_text": "預計補助10案；每案最高新臺幣20萬元（企業整體轉型規模須達40萬元）",
+  "amount_unit": "每案",
+  "applicant_labels": [
+   "中小企業"
+  ],
+  "themes": [
+   "數位轉型",
+   "中小企業",
+   "AI應用",
+   "數據應用"
+  ],
+  "amount_max_ntd": 200000,
+  "source_urls": [
+   "https://economic.tainan.gov.tw/News_Content.aspx?n=5140&s=8810776"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小企業"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": "企業整體轉型規模須達40萬元",
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": [
+     "2026-04-27 115年臺南市產業數位轉型推廣說明會（已舉行）"
+    ]
+   },
+   "contacts": [],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "funding",
+     "quote": "提供10案中小企業數位轉型補助，每案最高補助新臺幣20萬元（企業整體轉型規模須達40萬元）",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "115年度計畫將持續強化產業支持力道，提供10案中小企業數位轉型補助",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "「115年臺南市產業數位轉型推廣說明會」於4月27日圓滿舉行",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "funding": "high",
+    "eligibility": "low"
+   },
+   "review_flags": [
+    "原文只有新聞稿（D1），沒有申請須知或簡章；申請期間、收件截止日、申請方式、應繳文件與聯絡窗口都未載明。",
+    "原文未寫補助比例；20萬元與40萬元的關係不宜換算成比例填入。",
+    "D2至D9為入口頁、補助公告列表或無關附件（再利用說明會、公聽會紀錄、捐贈清冊、隱形冠軍名單等），沒有本計畫的內容。補助公告專區（D3）也未列出本計畫。"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": null
+  }
+ }
+}

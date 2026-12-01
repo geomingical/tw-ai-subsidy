@@ -1,0 +1,166 @@
+{
+ "id": "p-b186522d4d",
+ "title": "115年度臺北市產業發展獎勵補助計畫第2梯次主題式研發補助（徵件主題：AI創新應用）",
+ "fields": {
+  "summary": "臺北市政府產業發展局受理 115 年度第 2 梯次主題式研發補助，主題為 AI 創新應用。申請對象是在臺北市完成登記、設立滿一年的公司、商業或外國公司。補助範圍包括 AI 技術創新與優化、AI 開發工具與平台、產業創新應用等研發計畫。每案補助新臺幣 200 萬元，計畫總經費至少 400 萬元，預計補助 15 案。收件期間為 2026-11-02 至 2026-11-30，須透過線上申請系統送件。",
+  "eligibility_summary": "申請人須為在臺北市完成登記的公司、商業，或所在地登記於臺北市的外國公司，且設立登記滿一年以上。計畫須具備自主核心技術開發或模型優化等實質研發內容。單純採購或導入既有 AI 軟硬體、現成服務或一般資訊系統的計畫不予補助。執行期間內原則上只能申請一個計畫。",
+  "amount_text": "每案補助新臺幣 200 萬元；申請案計畫總經費至少新臺幣 400 萬元；預計補助 15 案",
+  "amount_unit": "每案",
+  "self_funding_rule": "申請案計畫總經費至少新臺幣 400 萬元",
+  "deadline_text": "自115年11月2日（一）起至115年11月30日（一）止",
+  "apply_url": "https://www.industry-incentive.taipei/application/",
+  "applicant_labels": [
+   "公司",
+   "商業",
+   "外國公司"
+  ],
+  "themes": [
+   "AI創新應用",
+   "主題式研發",
+   "生成式AI",
+   "Agentic AI"
+  ],
+  "amount_max_ntd": 2000000,
+  "opens_on": "2026-11-02",
+  "closes_on": "2026-11-30",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://industry-incentive.taipei/news_detail/497"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "公司",
+     "商業",
+     "所在地登記於本市之外國公司"
+    ],
+    "registration": "於臺北市完成登記",
+    "sme_definition": null,
+    "establishment_age": "完成設立登記滿一年以上",
+    "region": [
+     "臺北市"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "單純採購或導入既有AI軟硬體、現成AI服務或一般資訊系統建置，且未涉及實質研發及創新者",
+     "獎勵補助計畫執行期間內以申請一計畫為原則（含執行中政府相關補助型計畫）"
+    ],
+    "other": [
+     "須具備自主核心技術開發、算法/模型優化、領域知識深度整合或創新工作流程設計",
+     "訓練資料應合法合規，並落實資安防護與模型偏見檢核"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請系統",
+    "system_url": "https://www.industry-incentive.taipei/application/",
+    "submission_address": null,
+    "steps": [
+     "至 https://www.industry-incentive.taipei/download/7 下載申請須知及各項文件",
+     "依「AI創新應用」主題式研發補助計畫書格式撰寫計畫書",
+     "透過線上申請系統完成送件"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "臺北市產業發展局臺北市產業發展研發補助『AI創新應用』主題式研發補助計畫書",
+     "annex": null,
+     "note": "其他應備文件見臺北市產業發展研發補助申請須知（原文未附）"
+    }
+   ],
+   "review": {
+    "stages": [],
+    "criteria": [
+     "審查重點同「創新研發」計畫"
+    ]
+   },
+   "timeline": {
+    "execution_period": "2026-12-01 至 2027-11-30（共 12 個月）",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "臺北市獎勵補助計畫專案辦公室",
+     "name": null,
+     "tel": "1999（外縣市請撥02-27208889）轉6625、1429、1428",
+     "email": null
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "application_period",
+     "quote": "自115年11月2日（一）起至115年11月30日（一）止。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "每案補助新臺幣200萬元（申請案計畫總經費至少新臺幣400萬元），預計補助15案",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "於本市完成登記之公司、商業或所在地登記於本市之外國公司。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "單純採購或導入既有AI軟硬體、現成AI服務或一般資訊系統建置，且未涉及實質研發及創新者，不屬本計畫補助範圍。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "請利用臺北市產業發展獎勵補助計畫線上申請系統完成送件（網址：https://www.industry-incentive.taipei/application/）",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "計畫書撰寫請統一採用「臺北市產業發展局臺北市產業發展研發補助『AI創新應用』主題式研發補助計畫書」格式",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "依「主題式研發」計畫格式進行提案，審查重點同「創新研發」計畫。",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "申請人所提計畫執行期間為115年12月1日起至116年11月30日止（共12個月）",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "臺北市獎勵補助計畫專案辦公室，地址：臺北市信義區市府路1號北區2樓創業服務辦公室",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "自115年11月2日（一）起至115年11月30日（一）止。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "low",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "原文未提供申請須知全文，完整應備文件清單無法確認",
+    "原文未寫截止時刻與截止認定方式（如系統送出時間）",
+    "D4 諮詢頁列執行單位為工業技術研究院，但屬整體獎勵補助計畫資訊，非本梯次公告所載，未填入 executing_org",
+    "補助比例原文未明載；200 萬元 / 至少 400 萬元總經費僅隱含約 50%，未填"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "收件期間 2026-11-02 至 2026-11-30；計畫執行期間 2026-12-01 至 2027-11-30"
+  }
+ }
+}

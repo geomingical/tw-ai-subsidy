@@ -1,0 +1,258 @@
+{
+ "id": "p-3a288cc9ff",
+ "title": "116年臺北智慧城市創新實證補助計畫",
+ "fields": {
+  "executing_org": "臺北智慧城市專案辦公室（TPMO）",
+  "summary": "民營事業、非營利機構或團體，以及大專校院，可以針對資訊局公告的機關實證主題提案，在臺北市進行小規模場域實證。本計畫採部分補助，補助款不超過總經費49%。單一機關主題最高補助150萬元，跨機關聯合主題最高補助200萬元。申請文件須在115年12月8日下午4時前親送或掛號送達TPMO（以送達日期為準），同時把電子檔寄到指定信箱。",
+  "eligibility_summary": "申請對象為依法設立登記的民營事業機構、非營利機構或團體（不含政治團體），以及教育部核准的公私立大專校院。有陸資股權註記，或在截止日前三年內因違反勞動、環保、食安、身障權益法令而被裁罰者，不得申請。同一單位每年最多受補助一次。",
+  "amount_text": "採部分補助，補助款不超過申請案件總金額49%；單一機關主題每案最高新臺幣150萬元，跨機關聯合主題每案最高新臺幣200萬元",
+  "amount_unit": "每案",
+  "amount_payment": "資訊局依補助契約分期撥付",
+  "self_funding_rule": "自籌款不得低於計畫總經費51%（依提案計畫書範本）",
+  "deadline_text": "自公告日起至115年12月8日（星期二）下午4時截止；以實際送達日期為準（不以郵戳為憑），逾時不予受理",
+  "applicant_labels": [
+   "民營事業機構",
+   "非營利事業機構或團體",
+   "公私立大專校院"
+  ],
+  "themes": [
+   "智慧城市",
+   "場域實證",
+   "人工智慧應用",
+   "公私協力"
+  ],
+  "amount_max_ntd": 2000000,
+  "amount_ratio_pct": 49,
+  "amount_tiers": [
+   {
+    "label": "單一機關徵案主題",
+    "max_ntd": 1500000,
+    "unit": "每案",
+    "condition": "實證主題由單一機關提出"
+   },
+   {
+    "label": "跨機關聯合徵案主題",
+    "max_ntd": 2000000,
+    "unit": "每案",
+    "condition": "實證主題由跨機關聯合提出"
+   }
+  ],
+  "closes_on": "2026-12-08",
+  "closes_at": "2026-12-08T16:00:00+08:00",
+  "deadline_precision": "datetime",
+  "source_urls": [
+   "https://smartcity.taipei/News_Content.aspx?n=691F6EC135F4CD04&s=F2E751E93B575918&sms=4EA7B245784BE1A0"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "臺北智慧城市專案辦公室（TPMO）；主辦單位為臺北市政府資訊局",
+   "eligibility": {
+    "applicant_types": [
+     "依我國法律設立登記之民營事業機構",
+     "依我國法律登記成立之非營利事業機構或團體（不包括政治團體）",
+     "經教育部核准設立之公、私立大專校院"
+    ],
+    "registration": "須依我國法律設立或登記",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "臺北市（實證場域）"
+    ],
+    "industries": [],
+    "consortium": "須以單一單位名義申請；如有合作單位共同執行，應在提案計畫書載明合作單位及合作內容",
+    "financial": null,
+    "exclusions": [
+     "商工登記公示資料的股權狀況註記有大陸投資人，或列入陸資來臺投資事業名錄的企業",
+     "公告受理截止日前三年內，因違反勞動、環境保護、食品安全衛生或身心障礙者權益保障相關法令而被裁罰",
+     "被撤銷或廢止補助核定者，自次年度起三個年度內不得申請"
+    ],
+    "other": [
+     "提案須針對當年度公告的機關實證主題",
+     "同一單位每年度以受補助一次為限",
+     "同一實證主題以補助一家單位為原則"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "紙本親送或掛號郵寄，並以Email寄送電子檔",
+    "system_url": null,
+    "submission_address": "110204 臺北市信義區市府路1號東南區10樓 TPMO臺北智慧城市專案辦公室",
+    "steps": [
+     "在民間提案申請頁面下載申請表件範本並填寫",
+     "備齊紙本文件，於115/12/8 16:00前親送或掛號送達TPMO（親送前先致電聯絡窗口）",
+     "把電子檔Email至taipeismartcity@gov.taipei，主旨寫「申請單位簡稱_申請116年臺北智慧城市創新實證補助計畫」",
+     "電子檔與紙本內容不符時，以紙本為準"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "提案計畫書及簡報各一式10份",
+     "annex": "附件1",
+     "note": "雙面列印、不裝訂，每份以長尾夾固定"
+    },
+    {
+     "name": "民間申請單位依法登記或設立證明文件1份",
+     "annex": null,
+     "note": "須加蓋申請單位及負責人印章"
+    },
+    {
+     "name": "民間申請單位納稅證明文件1份",
+     "annex": null,
+     "note": "免稅單位須附免稅核定通知書影本或其他證明；須加蓋印章"
+    },
+    {
+     "name": "公職人員利益衝突迴避法補助案件自主檢核表",
+     "annex": "附件2",
+     "note": "須加蓋印章"
+    },
+    {
+     "name": "公職人員利益衝突迴避切結書",
+     "annex": "附件2-1",
+     "note": "須加蓋印章"
+    },
+    {
+     "name": "公職人員及關係人身分關係揭露表",
+     "annex": "附件2-2",
+     "note": "申請人是公職人員或其關係人時才需填寫"
+    },
+    {
+     "name": "個人資料蒐集、處理及利用同意書1份",
+     "annex": "附件3",
+     "note": "須加蓋印章"
+    },
+    {
+     "name": "資通安全及非陸資事業切結書1份",
+     "annex": "附件4",
+     "note": "須加蓋印章"
+    },
+    {
+     "name": "申請資格切結書1份",
+     "annex": "附件5",
+     "note": "須加蓋印章"
+    },
+    {
+     "name": "臺北市政府使用人工智慧檢核表1份",
+     "annex": "附件6",
+     "note": null
+    }
+   ],
+   "review": {
+    "stages": [
+     "資料審查（文件不全時限期補正，屆期未補正即駁回）",
+     "審查小組審查（委員5至9人）",
+     "公告補助名單、補助額度及備取名單",
+     "簽訂補助契約"
+    ],
+    "criteria": [
+     "計畫內容完整性",
+     "可行性",
+     "創新性",
+     "經費編列合理性"
+    ]
+   },
+   "timeline": {
+    "execution_period": "自116年3月1日至116年8月31日止（2027-03-01至2027-08-31，依提案計畫書範本；計畫全文規定以六個月為原則）",
+    "briefings": [
+     "115年11月10日（二）民間提案說明會"
+    ]
+   },
+   "contacts": [
+    {
+     "org": "臺北智慧城市專案辦公室（TPMO）",
+     "name": "宋小姐（#287）／陳小姐（#283）／莊先生（#291）",
+     "tel": "(02)2720-8889分機1515",
+     "email": "taipeismartcity@gov.taipei"
+    }
+   ],
+   "documents": [
+    {
+     "title": "臺北智慧城市創新實證補助計畫",
+     "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvNzY3L3JlbGZpbGUvNjM4NDEvOTE1MTg0Mi8xNmJjZGVjNC02YzEyLTRjMTMtOTU3Ni1mNDE2OGExMTMwNjEucGRm&n=6Ie65YyX5pm65oWn5Z%2bO5biC5Ym15paw5a%2bm6K2J6KOc5Yqp6KiI55WrLnBkZg%3d%3d&icon=.pdf",
+     "kind": "pdf",
+     "sha256": "09e4c7bf0d670bf8ecf038bae7688df87fdacd115ed8de4917f2ae38f5a4d3b3",
+     "doc_version": "115年9月3日府授資策字第1153009636號函修訂"
+    },
+    {
+     "title": "附件1_提案計畫書",
+     "url": "https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvNzY3L3JlbGZpbGUvNjM4NDEvOTE1MDQxOC80YTc2YjNlZS02MTFmLTQxYTQtODc4NS0yZmMzZDViNDM0YWYub2R0&n=6ZmE5Lu2MV%2fmj5DmoYjoqIjnlavmm7hfMTE1MTAyMS5vZHQ%3d&icon=.odt",
+     "kind": "odt",
+     "sha256": "644b96944bfb1ff3b0cea565308e230292617fbb6934519edf8bcd8733aa5ba3",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "八、洽詢窗口：如有相關問題，請洽詢臺北智慧城市專案辦公室(TPMO)",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "115年12月8日（星期二） 下午4時",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "(一)本計畫採部分補助，補助款不得超過申請案件總金額之百分之四十九。",
+     "doc": "D5"
+    },
+    {
+     "field": "eligibility",
+     "quote": "(二)依我國法律登記成立之非營利事業機構或團體，不包括政治團體。",
+     "doc": "D5"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "請Email至taipeismartcity@gov.taipei；信件主旨：申請單位簡稱_申請116年臺北智慧城市創新實證補助計畫",
+     "doc": "D4"
+    },
+    {
+     "field": "required_documents",
+     "quote": "提案計畫書及簡報各一式 10 份（皆為雙面列印，請勿裝訂，每份以長尾夾固定）。",
+     "doc": "D4"
+    },
+    {
+     "field": "review",
+     "quote": "(一)本府審查民間提案申請案件，審查項目包含計畫內容完整性、可行性、",
+     "doc": "D5"
+    },
+    {
+     "field": "timeline",
+     "quote": "計畫執行期間：自116年3月1日至116年8月31日止",
+     "doc": "D6"
+    },
+    {
+     "field": "contacts",
+     "quote": "專線：(02)2720-8889分機1515轉#287宋小姐 / #283陳小姐 / #291莊先生",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "公告：116年「臺北智慧城市創新實證補助計畫」機關實證主題與申請相關資料，自即日起正式受理申請。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "開始受理日（opens_on）取自公告列表的上版日期115-11-09（D3）；原文只寫「自公告日起」",
+    "D10、D12、D13、D15的附件內容與檔名不符（內容是新北市太陽光電補助清單、教育部家庭教育申請表），未採用",
+    "D2頁尾專線寫「分機1515轉288或286」，與公告窗口#287/#283/#291不一致",
+    "執行期間取自提案計畫書範本；計畫全文只規定以六個月為原則",
+    "自籌款不得低於51%的規定只見於提案計畫書範本",
+    "附件2自主檢核表標示為115.07.16版",
+    "opens_on=2026-11-09 未能在原文逐字比對日期，已移除"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "實際送達日期為準（不以郵戳為憑）",
+   "period_note": "受理時間為自公告日起至115年12月8日（星期二）下午4時，逾時不予受理"
+  }
+ }
+}

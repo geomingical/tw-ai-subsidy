@@ -1,0 +1,186 @@
+{
+ "id": "p-1a08d5e521",
+ "title": "115年度亞灣智慧科技產業推動計畫－推動在地製造業AI導入評估診斷輔導",
+ "fields": {
+  "executing_org": "財團法人金屬工業研究發展中心、財團法人工業技術研究院",
+  "summary": "以高雄在地電子及資通訊產業為優先，主要對象為26電子零組件製造業及27電腦、電子產品及光學製品製造業。廠商於115年7月15日前線上申請後，由金屬中心及工研院到廠訪視診斷，提出AI導入評估建議書。廠商再完成AI應用導入規劃書，用印後郵寄送審。經專家評選，優先遴選6案具示範效益的個案推動AI導入或場域建置。原文未列補助金額。",
+  "eligibility_summary": "須為國內依法登記成立的獨資、合夥、有限合夥事業或公司，且限製造業，須辦妥工廠登記；免辦者須附主管機關證明。另須非銀行拒絕往來戶、公司淨值為正、無陸資投資、未解散或歇業。原則上由單一企業申請。",
+  "deadline_text": "依核定公告日起至115年7月15日止完成線上申請，以系統申請時間為準；用印文件於115年7月31日17:00前郵寄執行單位（以郵戳為憑）",
+  "apply_url": "https://www.surveycake.com/s/GxmvQ",
+  "applicant_labels": [
+   "廠商",
+   "製造業",
+   "電子零組件製造業",
+   "電腦、電子產品及光學製品製造業"
+  ],
+  "themes": [
+   "AI導入",
+   "智慧製造",
+   "診斷輔導",
+   "示範場域"
+  ],
+  "closes_on": "2026-07-15",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://eii.nat.gov.tw/asianewbayarea/news/2026051201/"
+  ],
+  "intake": "closed",
+  "source_status": "115年度已截止（2026-12-01 依官方須知／公告查核）",
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "財團法人金屬工業研究發展中心、財團法人工業技術研究院",
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立，限製造業，須依法辦理工廠登記（免辦工廠登記者應檢附主管機關核發之證明文件）",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "高雄（在地業者優先）"
+    ],
+    "industries": [
+     "26電子零組件製造業",
+     "27電腦、電子產品及光學製品製造業"
+    ],
+    "consortium": "以單一企業提出申請為原則",
+    "financial": "非屬銀行拒絕往來戶，且公司淨值為正值",
+    "exclusions": [
+     "銀行拒絕往來戶",
+     "公司淨值非正值",
+     "有陸資投資",
+     "營業狀況為解散、歇業"
+    ],
+    "other": [
+     "優先輔導具智慧化與數位系統應用需求之業者",
+     "依產業別、需求急迫性及申請順序安排訪視"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請；後續用印文件以郵寄方式送執行單位",
+    "system_url": "https://www.surveycake.com/s/GxmvQ",
+    "submission_address": null,
+    "steps": [
+     "115年7月15日前透過合作平台公告連結線上申請",
+     "執行單位實地訪視與診斷，完成AI導入評估建議書",
+     "依建議書完成AI應用導入規劃書",
+     "將用印文件於115年7月31日17:00前郵寄執行單位（以郵戳為憑）",
+     "專家審查評選後簽訂MOU，優先遴選6案推動AI導入或場域建置"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "AI應用導入規劃書（用印文件）",
+     "annex": null,
+     "note": "線上申請並完成評估建議書後，於115年7月31日17:00前郵寄送審"
+    },
+    {
+     "name": "免辦工廠登記證明文件",
+     "annex": null,
+     "note": "僅適用免辦工廠登記者，由主管機關核發"
+    }
+   ],
+   "review": {
+    "stages": [
+     "實地訪視與診斷分析",
+     "AI導入評估建議書",
+     "AI應用導入規劃書專家審查評選",
+     "簽訂合作備忘錄（MOU）",
+     "優先遴選6案示範個案"
+    ],
+    "criteria": [
+     "示範效益",
+     "導入意願",
+     "執行可行性"
+    ]
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "亞灣辦公室",
+     "name": "閻映丞小姐",
+     "tel": "07-262-5889#107",
+     "email": "yc.yen@itri.org.tw"
+    }
+   ],
+   "documents": [],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "由財團法人金屬工業研究發展中心及財團法人工業技術研究院(下簡稱執行單位)",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "本作業採線上申請，申請單位應逕至合作平台之公告連結，依核定公告日起至115年7月15日止完成線上申請連結網址",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "國內依法登記成立之獨資、合夥、有限合夥事業或公司，並以製造業為限。",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "非屬銀行拒絕往來戶，且公司淨值為正值。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "將用印文件於115年7月31日17:00前郵寄執行單位（以郵戳為憑），供審查評選依據。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "https://www.surveycake.com/s/GxmvQ",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "依據建議書內容完成AI應用導入規劃書，並將用印文件於115年7月31日17:00前郵寄執行單位",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "並依評選結果優先遴選6案具示範效益個案推動AI導入或場域建置。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "聯繫窗口：亞灣辦公室-閻映丞小姐",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "依核定公告日起至115年7月15日止完成線上申請",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "屬輔導／診斷及示範遴選計畫，原文未載任何補助金額或比例",
+    "受理起日僅寫「依核定公告日起」，未載明具體日期；公告頁日期為2026/05/12",
+    "有兩個截止點：線上申請截止115/7/15（以系統申請時間為準），規劃書用印文件郵寄截止115/7/31 17:00（郵戳為憑）",
+    "原文未列郵寄地址",
+    "聯繫電話來自原文：窗口分機07-262-5889#107，園區總機07-2625889"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統申請時間（線上申請）；郵戳為憑（用印文件郵寄）",
+   "period_note": "線上申請期間為核定公告日起至2026-07-15；用印文件須於2026-07-31 17:00前寄出。原文未載計畫執行期間。"
+  }
+ }
+}

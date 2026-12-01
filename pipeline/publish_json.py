@@ -29,8 +29,10 @@ from process.dedupe import norm_name, series_key  # noqa: E402
 
 TAIPEI = ZoneInfo("Asia/Taipei")
 VERIFIED_ON = "2026-11-30"
+ENRICHED_ON = "2026-12-01"  # 逐筆官方頁面＋附件爬取與引文驗證日
 SEED = ROOT / "seed"
 EXTRACTED = ROOT / "samples" / "extracted"
+ENRICHED = ROOT / "samples" / "enriched"
 DATA = REPO / "data"
 
 SECOND_LEVEL = {
@@ -769,6 +771,26 @@ def is_duplicate(candidate: dict, existing: dict) -> bool:
     return score >= 0.92
 
 
+def load_enriched() -> dict[str, dict]:
+    """官方頁面＋附件逐筆爬取後、經逐字引文驗證的補強欄位（依 id 對應）。"""
+    out: dict[str, dict] = {}
+    if not ENRICHED.exists():
+        return out
+    for path in sorted(ENRICHED.glob("*.json")):
+        record = json.loads(path.read_text(encoding="utf-8"))
+        out[record["id"]] = record
+    return out
+
+
+def overlay_enriched(program: dict, record: dict) -> None:
+    for key, value in record["fields"].items():
+        if key not in program:
+            raise SystemExit(f"補強欄位不在 schema：{program['id']} {key}")
+        program[key] = value
+    if "enriched-crawl-2026-12-01" not in program["origin"]:
+        program["origin"].append("enriched-crawl-2026-12-01")
+
+
 def load_samples() -> dict[str, dict]:
     loaded: dict[str, dict] = {}
     for path in sorted(EXTRACTED.glob("*.json")):
@@ -1037,7 +1059,7 @@ def build_meta(programs: list[dict], coverage: dict, now: datetime, digest: str)
     accepting = sum(status in ("open", "closing_soon", "rolling") for status in statuses)
     return {
         "last_updated": now.date().isoformat(),
-        "last_verified": VERIFIED_ON,
+        "last_verified": ENRICHED_ON,
         "status_as_of": now.isoformat(timespec="minutes"),
         "timezone": "Asia/Taipei",
         "total": len(programs),
@@ -1097,8 +1119,8 @@ def validate(programs: list[dict], coverage: dict) -> None:
     if len(titles) != len(set(titles)):
         raise SystemExit("計畫名稱重複")
     full = [program for program in programs if program["detail_level"] == "full"]
-    if len(full) != 5:
-        raise SystemExit(f"完整解析應為 5 筆，實際 {len(full)}")
+    if len(full) < 5:
+        raise SystemExit(f"完整解析至少應有 5 筆，實際 {len(full)}")
     mohw = next(program for program in programs if "住宿式長照" in program["title"])
     if mohw["audiences"] != ["公部門或醫療機構"]:
         raise SystemExit("衛福部長照案適用對象修正失敗")
@@ -1178,6 +1200,14 @@ def build(now: datetime | None = None) -> tuple[list[dict], dict, dict]:
         apply_corrections(program)
         if program["level"] == "地方" and not program.get("county"):
             program["county"] = infer_county(program["title"], program["agency"])
+    enriched = load_enriched()
+    by_id = {program["id"]: program for program in programs}
+    for key, record in enriched.items():
+        if key not in by_id:
+            raise SystemExit(f"補強紀錄沒有對到計畫：{key}")
+        if by_id[key]["detail_level"] == "full" and key in samples:
+            raise SystemExit(f"已人工校正的完整樣本不可被補強覆蓋：{key}")
+        overlay_enriched(by_id[key], record)
     missing_samples = sorted(set(samples) - used)
     if missing_samples:
         raise SystemExit(f"樣本沒有對到計畫：{missing_samples}")

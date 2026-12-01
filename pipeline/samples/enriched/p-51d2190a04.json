@@ -1,0 +1,194 @@
+{
+ "id": "p-51d2190a04",
+ "title": "臺中市115年「中小學數位學習實施計畫」補助校園數位內容及教學軟體自購經費計畫",
+ "fields": {
+  "executing_org": "臺中市政府教育局",
+  "summary": "臺中市高中職以下公私立學校可申請。補助學校自購教育部115年「校園數位內容與教學軟體」第1次選購名單內的品項，但不含教育局統購品項。每校申請上限新臺幣30萬元，屬競爭型計畫，依「推動中小學數位學習精進方案」執行情形評選後擇優錄取，經費實支實付。學校須於115年9月4日前，將申請計畫書及會議紀錄掃描檔上傳到成果彙整區（編號172），經費概算表核章正本另外郵寄教育局。",
+  "eligibility_summary": "申請對象為臺中市高中職以下公私立學校。採購品項限教育部115年「校園數位內容與教學軟體」第1次選購名單，並須排除教育局統購品項（PaGamO雙語素養、國語日報數位精選版）。本案為競爭型，依評選指標擇優錄取。",
+  "amount_text": "每校申請額度上限新臺幣30萬元（競爭型；實支實付）",
+  "amount_unit": "每校",
+  "amount_payment": "實支實付，經費到校前先以校內經費墊支",
+  "deadline_text": "115年9月4日（星期五）繳交申請計畫書，逾期不候；115年9月18日（星期五）為申請資料補件期限，逾期不候",
+  "applicant_labels": [
+   "本市高中職以下公私立學校"
+  ],
+  "themes": [
+   "數位學習",
+   "教學軟體",
+   "數位內容",
+   "教育型AI"
+  ],
+  "amount_max_ntd": 300000,
+  "closes_on": "2026-09-04",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://school.tc.edu.tw/open-message/193529/get-file/6a8db185232c2d342b0686fe.pdf"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "臺中市政府教育局課程教學科",
+   "eligibility": {
+    "applicant_types": [
+     "本市高中職以下公私立學校"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "臺中市"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "教育局統購品項（PaGamO雙語素養、國語日報數位精選版）"
+    ],
+    "other": [
+     "採購品項限教育部115年「校園數位內容與教學軟體」第1次選購名單",
+     "採購AI軟體時，建議優先考慮教育型AI軟體（具倫理護欄、使用本國教育內容、導入教學法）"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "將申請計畫書及會議紀錄掃描檔上傳至成果彙整區（編號172），經費概算表核章正本另外郵寄",
+    "system_url": null,
+    "submission_address": "臺中市政府教育局課程教學科賴怡臻小姐收（附件3經費概算表核章正本）",
+    "steps": [
+     "填寫附件2申請總表、附件3經費概算表、附件4規劃表",
+     "召開校內會議決議本案自購軟體",
+     "115年9月4日前將申請計畫書及會議紀錄掃描檔上傳至成果彙整區（編號172）",
+     "經費概算表核章正本另外郵寄教育局",
+     "115年9月18日前完成補件"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "申請總表",
+     "annex": "附件2",
+     "note": null
+    },
+    {
+     "name": "經費概算表",
+     "annex": "附件3",
+     "note": "核章正本另外郵寄教育局"
+    },
+    {
+     "name": "規劃表",
+     "annex": "附件4",
+     "note": null
+    },
+    {
+     "name": "會議紀錄",
+     "annex": null,
+     "note": "決議本案自購軟體的會議紀錄，可用校內既有格式"
+    }
+   ],
+   "review": {
+    "stages": [
+     "依評選結果擇優錄取，發函通知各校"
+    ],
+    "criteria": [
+     "教育部114年「推動中小學數位學習精進方案」年度指標完成情形",
+     "使用學習載具、軟體融入教學情形",
+     "114年自購軟體使用情形",
+     "載具使用率",
+     "跨校聯盟15群領導學校",
+     "教育部入校入班（手把手）潛力學校",
+     "114年數位內容與教學軟體自購計畫核銷及核結情形"
+    ]
+   },
+   "timeline": {
+    "execution_period": "自核定日起至2027-07-31止",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "臺中市政府教育局課程教學科",
+     "name": "賴怡臻",
+     "tel": null,
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "臺中市115年「中小學數位學習實施計畫」補助校園數位內容及教學軟體自購經費計畫",
+     "url": "https://school.tc.edu.tw/open-message/193529/get-file/6a8db185232c2d342b0686fe.pdf",
+     "kind": "pdf",
+     "sha256": "411d4be1931e4628a5b2f1da29356cdcdd4c92abb70912c2a3f06d21e2f7d4ef",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "三、請排除臺中市政府教育局(以下簡稱本局)統購品項【附件 1，頁 3】。",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "本計畫為競爭型計畫，每校可依需求申請額度(上限新臺幣 30 萬元)，規劃自行採",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "肆、補助對象：本市高中職以下公私立學校。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "115 年 9 月 18 日(星期五) 申請資料補件期限，逾期不候。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "172)，【附件 3】經費概算表核章正本請另寄至本局課",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "◎1.申請總表/2.經費概算表/3.規劃表/4.會議紀錄(校內既有格式即可)",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "四、為使軟體使用效益最大化，本局將依各校「推動中小學數位學習精進方案」執行情",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "參、計畫期程：自核定日起至 116 年 7 月 31 日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "程教學科賴怡臻小姐收，逾期不候。",
+     "doc": "D1"
+    },
+    {
+     "field": "status",
+     "quote": "核定及採購期程為暫訂，以教育部預算通過時間為準，如有變動將另案通知。",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "medium",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "medium",
+    "required_documents": "high",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "原文寫明核定及採購期程為暫訂，以教育部預算通過時間為準，可能另案變動",
+    "原文未寫明受理開始日",
+    "附件3經費概算表在原文中內容空白，無法核對細項",
+    "聯絡窗口未列電話及Email",
+    "「成果彙整區（編號172）」未附網址"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": "申請計畫書於2026-09-04截止，補件於2026-09-18截止，2026-10-15核定，2027-07-30繳交成果"
+  }
+ }
+}

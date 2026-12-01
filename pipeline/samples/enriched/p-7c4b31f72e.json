@@ -1,0 +1,213 @@
+{
+ "id": "p-7c4b31f72e",
+ "title": "116年教育部資訊科技AI素養強化計畫－中心學校聯合甄選",
+ "fields": {
+  "executing_org": "國立臺南大學（推動中心）、國立臺灣師範大學（國、高中分項）、國立清華大學（國小分項）",
+  "summary": "全國公私立高級中等以下學校可申請擔任中心學校，配合計畫團隊開發的資訊科技AI素養補充教材進行教學實驗、公開授課、經營教師社群及辦理推廣研習。本計畫全額補助，每校最高新臺幣15萬元。學校須在甄選平臺註冊後線上填寫申請，申請期限為即日起至115年12月31日。審查分初審與複審，預定錄取高中4所、國中22所、國小22所。",
+  "eligibility_summary": "申請對象為全國公私立高級中等以下學校，包括國小、國中、普通型高中、技術型高中及綜合型高中；完全中學的國中部與高中部可分別申請。申請資料不完備、不符規定或逾期者（以送出申請時間為準），不予受理。高中組至少錄取普通型高中與技術型高中各1所。",
+  "amount_text": "全額補助，每校核定補助經費最高新臺幣15萬元，實際金額由計畫團隊核定",
+  "amount_unit": "每校",
+  "amount_payment": "甄選公告後，各校檢附領據向所屬計畫團隊請款；從核定公文日起逾一個月未請款者，視同放棄",
+  "self_funding_rule": "全額補助。學校若自行採購非計畫團隊提供的AI工具（教學軟體），可由學校自籌，或從15萬元補助款中勻支",
+  "deadline_text": "即日起至115年12月31日（星期四）；逾期者不予受理（以送出申請時間為準）",
+  "apply_url": "https://aik12school.nutn.edu.tw/",
+  "applicant_labels": [
+   "公私立高級中等以下學校",
+   "國小",
+   "國中",
+   "普通型高中",
+   "技術型高中",
+   "綜合型高中"
+  ],
+  "themes": [
+   "AI素養",
+   "資訊科技教育",
+   "教學實驗",
+   "中心學校"
+  ],
+  "amount_max_ntd": 150000,
+  "closes_on": "2026-12-31",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://pads.moe.edu.tw/"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "國立臺南大學（推動中心，負責統籌）、國立臺灣師範大學（國、高中分項）、國立清華大學（國小分項）",
+   "eligibility": {
+    "applicant_types": [
+     "全國公私立高級中等以下學校（含國小、國中、普通型高中、技術型高中及綜合型高中）"
+    ],
+    "registration": null,
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [
+     "全國"
+    ],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [
+     "申請資料不完備、不符規定或逾期者（以送出申請時間為準），不予受理"
+    ],
+    "other": [
+     "完全中學的國中部與高中部可分別申請",
+     "甄選校數：高中4所（普通型高中與技術型高中至少各1所）、國中22所、國小22所",
+     "高中組以能在加深加廣或多元選修課程實施、每週至少2節、每學期至少4班的學校優先",
+     "國中、國小須依學校總班級數，至少2個年級參與，並達最低參與班級數"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請（甄選平臺）",
+    "system_url": "https://aik12school.nutn.edu.tw/",
+    "submission_address": null,
+    "steps": [
+     "到甄選平臺註冊帳號，登入後線上填寫申請資料",
+     "第一階段：各分項計畫辦理書面審查（初審）",
+     "第二階段：計畫團隊辦理聯合審查（複審）",
+     "116年1月在AI人才方舟計畫官網公告錄取名單"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "計畫書",
+     "annex": "附件3",
+     "note": "總頁數以10頁為限，內容含基本資料表、學校基本概況、學校推動計畫規劃、開課規劃、計畫實施期程、預期成果及附件；須在平臺提交計畫書並填報經費需求"
+    }
+   ],
+   "review": {
+    "stages": [
+     "第一階段：分項計畫書面審查（初審）",
+     "第二階段：計畫團隊聯合審查（複審）"
+    ],
+    "criteria": [
+     "基本資料與學校概況（10%）",
+     "學校推動計畫規劃（30%）",
+     "開課規劃（30%）",
+     "計畫實施期程（10%）",
+     "預期成果（20%）"
+    ]
+   },
+   "timeline": {
+    "execution_period": "核定日起至2027-12-31",
+    "briefings": [
+     "徵選說明會影片：https://www.youtube.com/live/bFQ0eaKSCkA?si=Y1gH8Oyd5-sNFb4y"
+    ]
+   },
+   "contacts": [
+    {
+     "org": "教育部",
+     "name": "張淑芬專員",
+     "tel": "02-77129061",
+     "email": null
+    },
+    {
+     "org": "推動中心（國立臺南大學）",
+     "name": "陳小姐",
+     "tel": "(06)2606123分機7027",
+     "email": "aik12.edu@gmail.com"
+    },
+    {
+     "org": "高中分項",
+     "name": "李小姐",
+     "tel": "(02)77496701",
+     "email": "liling@csie.ntnu.edu.tw"
+    },
+    {
+     "org": "國中分項",
+     "name": "錢小姐",
+     "tel": "(02)77493455",
+     "email": "ailsa1118@ntnu.edu.tw"
+    },
+    {
+     "org": "國小分項",
+     "name": "王小姐",
+     "tel": "(03)5715131分機78217",
+     "email": "hcwang2@mx.nthu.edu.tw"
+    }
+   ],
+   "documents": [
+    {
+     "title": "116年教育部資訊科技AI素養強化計畫中心學校甄選計畫",
+     "url": "https://pads.moe.edu.tw/download_file.php?file=_upload_5a3099082a45609023fc39a5dc4a6173.docx&old=upload",
+     "kind": "docx",
+     "sha256": "c71e4836ecff1aeadba378afd4efd2e30737ab6b242e1312d49c11ba648edcf0",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "本計畫執行單位為國立臺南大學(推動中心)、國立臺灣師範大學(國、高中分項)、國立清華大學(國小分項)",
+     "doc": "D3"
+    },
+    {
+     "field": "application_period",
+     "quote": "申請日期：即日起至115年12月31日（星期四）。",
+     "doc": "D3"
+    },
+    {
+     "field": "funding",
+     "quote": "本案為全額補助，每校核定補助經費最高額度新臺幣（以下同）15萬元，由計畫團隊核定補助金額。",
+     "doc": "D3"
+    },
+    {
+     "field": "eligibility",
+     "quote": "全國公私立高級中等以下學校（含國小、國中、普通型高中、技術型高中及綜合型高中），若屬完全中學，其國中部與高中部得分別申請。",
+     "doc": "D3"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "請至甄選平臺(https://aik12school.nutn.edu.tw/)註冊帳號後登入填列，不另行提供格式。",
+     "doc": "D3"
+    },
+    {
+     "field": "required_documents",
+     "quote": "請至計畫徵件平臺提交計畫書、填報經費需求。",
+     "doc": "D3"
+    },
+    {
+     "field": "review",
+     "quote": "第二階段計畫團隊辦理聯合審查(複審)。",
+     "doc": "D3"
+    },
+    {
+     "field": "timeline",
+     "quote": "錄取公告日期：116年1月於AI人才方舟計畫官網公告錄取名單。",
+     "doc": "D3"
+    },
+    {
+     "field": "contacts",
+     "quote": "推動中心：陳小姐，（06）2606123分機7027，aik12.edu@gmail.com。",
+     "doc": "D3"
+    },
+    {
+     "field": "status",
+     "quote": "申請日期：即日起至115年12月31日（星期四）。",
+     "doc": "D3"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "本文說「不另行提供格式」，但附件3仍附有計畫書範本，兩者對申請格式的說法不一致",
+    "計畫書基本資料表（附件3）設有「自籌款」欄位，與本文「全額補助」的說法有出入",
+    "附件1「參與同意書」未載明是否須在申請時繳交，因此未列入應繳文件",
+    "錄取公告時間：本文寫116年1月；附件2時程表寫116年1月至2月，由教育部辦理並公告",
+    "「即日起」沒有明確開始日期，因此opens_on留空；D1列出本公告的發布日期為2026-11-30",
+    "D2稱「徵選平臺」，D3稱「甄選平臺」，網址相同"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間（以送出申請時間為準）",
+   "period_note": "申請期間為即日起至115年（2026年）12月31日；計畫執行期程為核定日起至116年（2027年）12月31日。"
+  }
+ }
+}

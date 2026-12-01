@@ -1,0 +1,266 @@
+{
+ "id": "p-3605fbea59",
+ "title": "115年花蓮縣地方產業創新研發推動計畫（地方型SBIR）",
+ "fields": {
+  "executing_org": "花蓮縣政府青年發展中心（SBIR計畫辦公室設於花蓮新創基地）",
+  "summary": "花蓮縣政府辦理地方型SBIR，補助國內中小企業在花蓮縣境內執行創新技術或創新服務研發計畫。每案補助上限新臺幣100萬元，補助款不得超過總經費50%。申請者先填線上報名表，於115年5月29日前將概念初審文件親送或郵寄至花蓮新創基地（郵戳為憑）。通過初審後再繳完整計畫書，並參加簡報審查。",
+  "eligibility_summary": "須符合中小企業認定標準，實收資本額一億元以下或經常僱用員工未滿二百人，計畫執行場所須在花蓮縣境內，同公司或同一負責人同年度限申請1案。下列情形不得申請：近5年有重大違約、停權期間未滿、近3年欠稅、有陸資、為分公司、公司已解散或停業，或研發成果已開發完成。",
+  "amount_text": "每案申請補助上限新臺幣100萬元；總補助經費不得超過總經費50%",
+  "amount_unit": "每案",
+  "amount_payment": "分二次付款：簽約後撥付第1期補助款50%，期末結案審查通過後撥付第2期",
+  "self_funding_rule": "原則上自籌款應大於或等於補助款，且須提出適度財務規劃；技術引進及委託研究費的自籌款須大於政府補助款",
+  "deadline_text": "第一次計畫概念初審自公告日起至115年5月29日（星期五）止；公告截止當日17時止（或當日郵戳為憑），親送或郵寄",
+  "apply_url": "https://forms.gle/tZ2wq6DKnCWSBuGe6",
+  "applicant_labels": [
+   "中小企業",
+   "國內中小企業"
+  ],
+  "themes": [
+   "創新技術研發",
+   "創新服務",
+   "地方特色產業",
+   "中小企業"
+  ],
+  "amount_max_ntd": 1000000,
+  "amount_ratio_pct": 50,
+  "closes_on": "2026-05-29",
+  "deadline_precision": "date",
+  "source_urls": [
+   "https://ydc.org.tw/zh-hant/activity/competition/4/"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": "花蓮縣政府青年發展中心（主責單位）；收件與諮詢由花蓮新創基地SBIR計畫辦公室負責",
+   "eligibility": {
+    "applicant_types": [
+     "中小企業（公司、有限合夥或商業登記）"
+    ],
+    "registration": "依法辦理公司、有限合夥或商業登記；登記資格以經濟部商工登記公示資料查詢系統為準，收件時現場查核",
+    "sme_definition": "實收資本額或出資額在新臺幣一億元以下，或經常僱用員工數未滿二百人（須提供最近一期投保單位人數資料表）",
+    "establishment_age": null,
+    "region": [
+     "花蓮縣（計畫執行場所）"
+    ],
+    "industries": [
+     "優先補助：大健康城市、石材石藝、智慧應用、農業生技"
+    ],
+    "consortium": null,
+    "financial": "近3年內不得有欠繳應納稅捐",
+    "exclusions": [
+     "5年內曾有執行政府計畫或採購重大違約紀錄",
+     "受停權處分且期間尚未屆滿",
+     "3年內有欠繳應納稅捐",
+     "本案依其他法令已享有租稅優惠、獎勵或補助",
+     "最近3年嚴重違反環保、勞工、食安或身心障礙者權益保障法規且情節重大",
+     "企業或負責人最近3年有金融犯罪且經判決確定",
+     "申請企業或其轉委託單位有陸資",
+     "本國設立及外國營利事業在臺設立之分公司",
+     "公司狀態為解散、撤銷、停業或歇業",
+     "已開發完成或已生產之產品",
+     "以相同或類似計畫重複申請其他政府計畫"
+    ],
+    "other": [
+     "同公司（或同一負責人）同年度限申請1案",
+     "酌予鼓勵：青年或原住民創業（負責人20歲以上且未滿46歲，或具原住民身分）、成立8年以內的新創、符合SDGs、提出建教合作方案、扣合五大信賴產業／AI新十大建設／淨零轉型等中央政策",
+     "計畫須具「創新技術」或「創新服務」特質"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "先填線上報名表，再將紙本親送或郵寄；概念簡報電子檔另行上傳或寄送",
+    "system_url": "https://forms.gle/tZ2wq6DKnCWSBuGe6",
+    "submission_address": "970花蓮市海岸路17號（花蓮新創基地 SBIR計畫辦公室）",
+    "steps": [
+     "到Google表單填寫基本報名資料",
+     "從本計畫網站「檔案下載專區」下載表格",
+     "收件截止前上傳概念簡報電子檔（PDF），或寄到hualiensbir@gmail.com",
+     "115/5/29當日17時前親送，或郵寄（當日郵戳為憑）紙本資料",
+     "資格文件審查及概念簡報書面初審",
+     "初審通過者在公告期限內繳交完整計畫書，再參加技術審查簡報會議",
+     "本府核定並函知結果，核定後30日內完成簽約"
+    ],
+    "requires_certificate": null
+   },
+   "required_documents": [
+    {
+     "name": "計畫申請表",
+     "annex": "附件0",
+     "note": "一式2頁，紙本正本加蓋公司大小章1份"
+    },
+    {
+     "name": "計畫概念簡報",
+     "annex": "附件1",
+     "note": "一式8頁，紙本1份及電子檔1份，須依指定格式，不可自行增頁"
+    },
+    {
+     "name": "無欠稅證明（納稅義務人違規欠稅查複表）",
+     "annex": null,
+     "note": "向國稅局申請，紙本正本或影本1份"
+    }
+   ],
+   "review": {
+    "stages": [
+     "第一階段初審：資格文件審查，加上概念簡報書面審查",
+     "第二階段複審：繳交完整計畫書及技術審查簡報，並參加技術審查會議",
+     "審查建議結論送指導會議確認，由本府核定公告",
+     "不服結果者，可於文到次日起20日內申復1次"
+    ],
+    "criteria": [
+     "初審：計畫主軸及概念是否符合地方型SBIR主旨精神、可行性及創新性",
+     "複審：計畫創新性、完整性與競爭力",
+     "研發團隊專業能力、經驗與執行能力",
+     "實施方法、預期進度、查核點是否明確及可行性",
+     "關鍵技術、智財引進與轉委託研究",
+     "人力、經費、設備等投入資源是否合適",
+     "預期成果、產業效益與市場鏈結性",
+     "建議補助額度及權益"
+    ]
+   },
+   "timeline": {
+    "execution_period": "公告頁及申請表寫115年9月1日至116年6月30日（10個月）；申請須知寫115年8月1日至116年5月31日（10個月）；以實際執行情形公告為準",
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "花蓮縣地方型SBIR計畫辦公室（花蓮新創基地）",
+     "name": null,
+     "tel": "03-8239860分機7073",
+     "email": "hualiensbir@gmail.com"
+    },
+    {
+     "org": "花蓮縣政府青年發展中心",
+     "name": null,
+     "tel": "03-8221316 分機18",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "115年SBIR-計畫初選階段_計畫申請表",
+     "url": "https://ydc.org.tw/api/proxy_download/?file_url=https%3A//admin.ydc.org.tw/assets/img/product/origin/f2d4dc9b7707648007df306c230122f7.docx&filename=115%E5%B9%B4SBIR-%E8%A8%88%E7%95%AB%E5%88%9D%E9%81%B8%E9%9A%8E%E6%AE%B5_%E8%A8%88%E7%95%AB%E7%94%B3%E8%AB%8B%E8%A1%A8.docx",
+     "kind": "docx",
+     "sha256": "65ec6c7809da7c1d8a803f26b0d8cd6c3232722a520d083ca9eb991ba3ebdb5d",
+     "doc_version": "115.04修訂"
+    },
+    {
+     "title": "附件-會計科目及編列原則",
+     "url": "https://ydc.org.tw/api/proxy_download/?file_url=https%3A//admin.ydc.org.tw/assets/img/product/origin/9ed85584955c66bcb0ed60ce08b0c7ca.pdf&filename=%E9%99%84%E4%BB%B6-%E6%9C%83%E8%A8%88%E7%A7%91%E7%9B%AE%E5%8F%8A%E7%B7%A8%E5%88%97%E5%8E%9F%E5%89%87.pdf",
+     "kind": "pdf",
+     "sha256": "d4e8cb8bb9612be089104bc04d693ab95ed05659cdb5d7329f533fe213195394",
+     "doc_version": null
+    },
+    {
+     "title": "115年地方型SBIR計畫申請須知",
+     "url": "https://ydc.org.tw/api/proxy_download/?file_url=https%3A//admin.ydc.org.tw/assets/img/product/origin/0cfdb4e903f5444a0967c6153cc6cfa9.pdf&filename=115%E5%B9%B4%E5%9C%B0%E6%96%B9%E5%9E%8BSBIR%E8%A8%88%E7%95%AB%E7%94%B3%E8%AB%8B%E9%A0%88%E7%9F%A5.pdf",
+     "kind": "pdf",
+     "sha256": "2ea4fd12117074084d4a8a7511e9f8d849a83810f041787ee9c596a54c8e09d8",
+     "doc_version": null
+    },
+    {
+     "title": "115年SBIR-計畫初選階段_計畫概念簡報-格式F",
+     "url": "https://ydc.org.tw/api/proxy_download/?file_url=https%3A//admin.ydc.org.tw/assets/img/product/origin/d6a10cbf30ecaad66ffb2a4c273c5073.pptx&filename=115%E5%B9%B4SBIR-%E8%A8%88%E7%95%AB%E5%88%9D%E9%81%B8%E9%9A%8E%E6%AE%B5_%E8%A8%88%E7%95%AB%E6%A6%82%E5%BF%B5%E7%B0%A1%E5%A0%B1-%E6%A0%BC%E5%BC%8FF.pptx",
+     "kind": "pptx",
+     "sha256": "6d96fdcde408b78dffd057ef6256a64a385dcbba3d62fa01fa703c97b95af4a2",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "executing_org",
+     "quote": "主責單位：花蓮縣政府青年發展中心",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "第一次計畫概念海選初審：自公告日起至115年5月29日（五）止。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "【本(115)年度正式收件日為5月29日止，以郵戳為憑】",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "總補助經費不得超過總經費50%，且申請補助上限為新臺幣100萬元整",
+     "doc": "D4"
+    },
+    {
+     "field": "funding",
+     "quote": "核定計畫採全程審查、一階段核定、二次付款。",
+     "doc": "D4"
+    },
+    {
+     "field": "eligibility",
+     "quote": "符合「中小企業認定標準」之國內中小企業，即依法辦理公司、有限合夥或商業登記，實收資本額或出資額在新臺幣一億元以下",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "(四) 廠商申請地方型SBIR計畫時，同公司(或同一負責人)同年度以申請1案",
+     "doc": "D4"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "應於公告截止當日17時止(或當日郵戳為憑)，郵寄或親送至「花蓮新創基地 SBIR計畫辦公室」。",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "請先至: https://forms.gle/tZ2wq6DKnCWSBuGe6 寫基本報名資料",
+     "doc": "D5"
+    },
+    {
+     "field": "required_documents",
+     "quote": "註1：電子檔請於指定期限內寄至hualiensbir@gmail.com，請依指定格式撰寫，請勿自行增列",
+     "doc": "D4"
+    },
+    {
+     "field": "required_documents",
+     "quote": "欠稅證明（需向國稅局，文件名稱為：納稅義務人違規欠稅查複表）",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "審查方式分為二階段審查，第一階段為初審廠商提案概念簡報，經本府",
+     "doc": "D4"
+    },
+    {
+     "field": "timeline",
+     "quote": "本年度(115)計畫期程預計為115年9月1日至116年6月30日止。",
+     "doc": "D1"
+    },
+    {
+     "field": "contacts",
+     "quote": "聯絡電話：03-8239860分機7073",
+     "doc": "D4"
+    },
+    {
+     "field": "status",
+     "quote": "申請者應備妥申請應備文件，確認齊全後於115年5月29日（星期五）前親",
+     "doc": "D4"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "high",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium",
+    "contacts": "high"
+   },
+   "review_flags": [
+    "計畫執行期間不一致：公告頁(D1)與申請表(D2)寫115/9/1–116/6/30，申請須知(D4)寫115/8/1–116/5/31",
+    "無欠稅證明的繳交形式不一致：須知寫紙本正本或影本1份，簡報說明頁寫紙本影本1份加蓋大小章",
+    "截止時刻：公告頁寫截止當日17時止或當日郵戳為憑，須知只寫郵戳為憑",
+    "D6無欠稅證明說明檔的OCR混入不相關的苗栗縣蘭平工坊招生報名表，內容不可採用",
+    "開始收件日只寫「自公告日起」，沒有寫具體日期",
+    "完整計畫書的繳交期限另行公告，原文沒有寫",
+    "原文只有115年度資料，沒有116年度公告"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "郵戳為憑（親送以截止當日17時為限）",
+   "period_note": "概念初審收件到115/5/29；複審計畫書期限於初審通過名單公告時另訂"
+  }
+ }
+}

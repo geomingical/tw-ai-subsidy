@@ -1,0 +1,99 @@
+{
+ "id": "p-141919ebc8",
+ "title": "提升中小企業智慧化經營效能計畫",
+ "fields": {
+  "summary": "本計畫協助中小企業數位轉型，並把 AI 應用到實際營運。適用對象是符合中小企業認定標準的企業。服務內容有三項：數位診斷與 AI 資源整合、依企業需求導入合適的 AI 解決方案，以及 AI 人才培育課程，課程分為基礎通識課、應用實務課和實作課。原文沒有寫補助金額、申請期間或申請程序。",
+  "eligibility_summary": "申請對象須是符合中小企業認定標準的企業。原文沒有列出其他資格限制或排除條件。",
+  "applicant_labels": [
+   "中小企業"
+  ],
+  "themes": [
+   "AI應用導入",
+   "數位轉型",
+   "AI人才培育",
+   "數位診斷"
+  ],
+  "source_urls": [
+   "https://smelearning.sme.gov.tw/smeai/",
+   "https://wwwcdn.sme.gov.tw/article-tw-2877-13892"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "中小企業"
+    ],
+    "registration": null,
+    "sme_definition": "依中小企業認定標準所定義之中小企業",
+    "establishment_age": null,
+    "region": [],
+    "industries": [],
+    "consortium": null,
+    "financial": null,
+    "exclusions": [],
+    "other": []
+   },
+   "how_to_apply": {
+    "channel": null,
+    "system_url": null,
+    "submission_address": null,
+    "steps": [],
+    "requires_certificate": null
+   },
+   "required_documents": [],
+   "review": {
+    "stages": [],
+    "criteria": []
+   },
+   "timeline": {
+    "execution_period": null,
+    "briefings": []
+   },
+   "contacts": [
+    {
+     "org": "中華民國資訊軟體服務商業同業公會 數位應用處一組",
+     "name": null,
+     "tel": "02-2553-3988",
+     "email": null
+    }
+   ],
+   "documents": [
+    {
+     "title": "提升中小企業智慧化經營效能計畫（文宣 PDF）",
+     "url": "https://wwwcdn.sme.gov.tw/files/13892/91095E82-6245-4418-BCAD-F5DB407A9047",
+     "kind": "pdf",
+     "sha256": "3e04ae84e6d6902892031fba4de62f5de1f1df7fdac5893778cf97f058fb6100",
+     "doc_version": null
+    }
+   ],
+   "evidence": [
+    {
+     "field": "eligibility",
+     "quote": "適用對象｜依中小企業認定標準所定義之中小企業",
+     "doc": "D4"
+    },
+    {
+     "field": "contacts",
+     "quote": "中華民國資訊軟體服務商業同業公會 數位應用處一組",
+     "doc": "D3"
+    }
+   ],
+   "field_confidence": {
+    "eligibility": "medium",
+    "contacts": "medium"
+   },
+   "review_flags": [
+    "原文是輔導服務的介紹，不是補助公告，沒有補助金額、比例或受理期間",
+    "原文沒有寫年度，D3 頁面的更新日期是 2026-08-18",
+    "聯絡單位名稱不一致：D3 寫「中華民國資訊軟體服務商業同業公會」，D4 寫「中華民國資訊軟體協會」",
+    "原文沒有寫申請方式或線上申請網址；D3 只附網站連結 https://www.smeai.tw/，D1 是診斷、課程與工具的入口",
+    "D1 和 D6 是入口頁或公告目錄，沒有計畫細節"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": null,
+   "period_note": null
+  }
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "p-9addf87e57",
+ "title": "115年AI領航智慧服務代理人推動計畫（DIGITAL+主題型）",
+ "fields": {
+  "summary": "國內登記、行業別為J582、J62或J63且具AI能量的企業可以申請。可單獨提案，也可聯合提案，聯合提案由其中一家主導企業送件。補助開發「智慧服務法遵代理人」或「傳統SaaS軟體AI代理人化」，兩類擇一，每家企業限提1案。每案補助上限新臺幣670萬元，補助款不超過總經費50%。申請者須使用工商憑證，在DIGITAL+平台線上申請，收件期間為公告日起算30日。",
+  "eligibility_summary": "申請者須為國內依法登記的獨資、合夥、有限合夥事業或公司，行業別為J582、J62或J63，且須具備AI能量。另須非銀行拒絕往來戶，公司淨值為正值。陸資投資企業、本國設立的分公司及外國營利事業在臺分公司不得申請。5年內有重大違約或停權未滿者也不得申請。同一時期申請及執行的政府計畫不得超過3件；3年內執行本署研發補助計畫不得超過2件。",
+  "amount_text": "每案補助上限新臺幣670萬元（兩類別相同）；補助款不得超過計畫全案總經費50%",
+  "amount_unit": "每案",
+  "amount_payment": "本署或本署所屬機關先撥付主導企業，再由主導企業撥付其他執行企業。每家企業須設立專戶儲存補助款，並以專帳管理。",
+  "self_funding_rule": "補助以外的經費由申請企業自籌；每家公司的補助款不得超過該公司計畫經費的50%。",
+  "deadline_text": "受理日期自須知公告日起算30日，於當日下午4時59分59秒截止申請，逾期不予受理；遇例假日順延至次一工作日",
+  "apply_url": "https://digiplus.adi.gov.tw",
+  "applicant_labels": [
+   "企業",
+   "主導企業",
+   "AI資服業者"
+  ],
+  "themes": [
+   "代理式AI",
+   "智慧服務法遵代理人",
+   "SaaS軟體AI代理人化",
+   "百工百業AI化"
+  ],
+  "amount_max_ntd": 6700000,
+  "amount_ratio_pct": 50,
+  "amount_tiers": [
+   {
+    "label": "智慧服務法遵代理人",
+    "max_ntd": 6700000,
+    "unit": "每案",
+    "condition": "補助比例不超過總經費50%"
+   },
+   {
+    "label": "傳統SaaS軟體AI代理人化",
+    "max_ntd": 6700000,
+    "unit": "每案",
+    "condition": "補助比例不超過總經費50%"
+   }
+  ],
+  "opens_on": "2026-09-21",
+  "source_urls": [
+   "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf"
+  ],
+  "last_verified": "2026-12-01",
+  "detail_level": "full",
+  "detail": {
+   "executing_org": null,
+   "eligibility": {
+    "applicant_types": [
+     "獨資",
+     "合夥",
+     "有限合夥事業",
+     "公司"
+    ],
+    "registration": "國內依法登記成立",
+    "sme_definition": null,
+    "establishment_age": null,
+    "region": [],
+    "industries": [
+     "J582軟體出版業",
+     "J62電腦程式設計、諮詢及相關服務業",
+     "J63資訊服務業"
+    ],
+    "consortium": "可由單一企業提案，也可由多家企業聯合提案；2家以上聯合提案時，由其中1家擔任主導企業提出申請。單一企業或主導企業須具備AI能量，每一企業限提1案。",
+    "financial": "非屬銀行拒絕往來戶，且公司淨值為正值",
+    "exclusions": [
+     "陸資投資企業",
+     "本國設立的分公司及外國營利事業在臺設立的分公司",
+     "5年內有執行政府科技計畫的重大違約紀錄，或受停權處分且期間尚未屆滿",
+     "同一企業或同一負責人在同一時期申請及執行的政府計畫超過3件",
+     "3年內執行本署研發補助計畫超過2件"
+    ],
+    "other": [
+     "AI能量須符合下列其一：(1)有AI專職人力；(2)持有數位產業署「人工智慧技術服務機構能量登錄」合格登錄證書",
+     "資安項目經費須占總經費7%以上"
+    ]
+   },
+   "how_to_apply": {
+    "channel": "線上申請",
+    "system_url": "https://digiplus.adi.gov.tw",
+    "submission_address": null,
+    "steps": [
+     "在公告受理期間內登入DIGITAL+平台線上申請（須使用工商憑證）",
+     "由本署籌組專業審查小組審查，必要時現場訪視",
+     "核定通過後簽約執行"
+    ],
+    "requires_certificate": "True"
+   },
+   "required_documents": [
+    {
+     "name": "計畫申請表暨企業聲明/同意書",
+     "annex": null,
+     "note": null
+    },
+    {
+     "name": "計畫書",
+     "annex": null,
+     "note": "各項內容須齊備申請公司的資料"
+    },
+    {
+     "name": "最近3年會計師簽證之查核報告書",
+     "annex": null,
+     "note": "須有會計師簽章及公司大小章；當年度才成立的公司，可用設立登記資本額查核報告書、最近一期期中查核／核閱報告或申請前一個月的自編財務報表代替"
+    }
+   ],
+   "review": {
+    "stages": [
+     "專業審查小組審查（得視需要現場訪視）"
+    ],
+    "criteria": [
+     "計畫價值（40%）：對客戶價值、對公司價值",
+     "規劃內容（40%）：產品化服務實施方法、商業獲利模式",
+     "可行性分析（20%）：公司研發與輸出實績、計畫主持人執行能力、風險評估與智財權、計畫期程、查核點與經費編列",
+     "加分條件（8分）：具國際輸出潛力、語言模型經AIEC評測、AI相關競賽獲獎實績"
+    ]
+   },
+   "timeline": {
+    "execution_period": "自公告日或其後起算，計畫結案日原則上不得晚於2027-10-30",
+    "briefings": []
+   },
+   "contacts": [],
+   "documents": [
+    {
+     "title": "行政院公報第032卷第176期 數位發展部數位產業署公告（產服字第1156000555號）及115年「AI領航智慧服務代理人推動計畫」公告事項",
+     "url": "https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032176/ch05/type3/gov87/num8/Eg.pdf",
+     "kind": "pdf",
+     "sha256": "cfa670855ca0565fbf951452733085203e77df28bab299252b01f9c4ab7618dc",
+     "doc_version": "2026-09-21"
+    }
+   ],
+   "evidence": [
+    {
+     "field": "status",
+     "quote": "慧服務代理人推動計畫」公告事項，自公告之日起正式受理申請。",
+     "doc": "D1"
+    },
+    {
+     "field": "application_period",
+     "quote": "日起算 30 日，並於當日下午 4 時 59 分 59 秒截止申請，逾期申請不予受",
+     "doc": "D1"
+    },
+    {
+     "field": "funding",
+     "quote": "補助案件之補助比例，不得超過申請補助計畫全案總經費之 50%，",
+     "doc": "D1"
+    },
+    {
+     "field": "eligibility",
+     "quote": "國內依法登記成立之獨資、合夥、有限合夥事業或公司，且申請企",
+     "doc": "D1"
+    },
+    {
+     "field": "how_to_apply",
+     "quote": "遇例假日順延至次一工作日（網址：https://digiplus.adi.gov.tw，並須使",
+     "doc": "D1"
+    },
+    {
+     "field": "required_documents",
+     "quote": "申請公司應於申請計畫時檢附最近 3 年會計師簽證之查核報告書",
+     "doc": "D1"
+    },
+    {
+     "field": "review",
+     "quote": "由本署籌組專業審查小組進行審查（專案審查小組得視需要",
+     "doc": "D1"
+    },
+    {
+     "field": "timeline",
+     "quote": "自須知公告日或其後起算，計畫結案(迄)日不得晚於 116 年",
+     "doc": "D1"
+    }
+   ],
+   "field_confidence": {
+    "application_period": "low",
+    "funding": "high",
+    "eligibility": "high",
+    "how_to_apply": "high",
+    "required_documents": "medium"
+   },
+   "review_flags": [
+    "原文未寫明確截止日期，只寫「自須知公告日起算30日」，並有遇例假日順延規定。依公報日2026-09-21推算約為2026-10-20或2026-10-21，因此closes_on留空",
+    "原文沒有提供聯絡窗口",
+    "申請須知、經費編列等規範比照DIGITAL+數位創新補助平台計畫規定辦理，原文未附詳細須知"
+   ],
+   "extracted_at": "2026-12-01T14:31+08:00",
+   "deadline_basis": "系統送出時間（線上申請，當日16:59:59截止）",
+   "period_note": "公告日2026-09-21起受理30日；截止時間為當日16:59:59，遇例假日順延至次一工作日"
+  }
+ }
+}

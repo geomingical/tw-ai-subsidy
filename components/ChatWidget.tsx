@@ -119,17 +119,27 @@ export function ChatWidget() {
           role="dialog"
           aria-modal="false"
           aria-labelledby={titleId}
-          className="fixed inset-x-3 bottom-[calc(max(20px,env(safe-area-inset-bottom))+56px)] z-40 flex max-h-[min(640px,calc(100dvh-120px))] flex-col overflow-hidden rounded-[6px] border border-slate/25 bg-cream sm:inset-x-auto sm:right-5 sm:w-[400px]"
+          className="chat-panel fixed inset-x-3 bottom-[calc(max(20px,env(safe-area-inset-bottom))+56px)] z-40 flex max-h-[min(640px,calc(100dvh-6rem))] flex-col overflow-hidden rounded-[8px] sm:inset-x-auto sm:right-5 sm:w-[min(440px,calc(100vw-2rem))]"
         >
-          <header className="border-b border-line px-5 pb-3 pt-4">
-            <h2 id={titleId} className="font-serif text-[18px] font-semibold text-ink">
-              問補助
-            </h2>
-            <p className="text-[12.5px] leading-[1.6] text-muted">只根據本站已查核清單回答，不代替官方審核。</p>
+          <header className="flex items-start justify-between gap-3 bg-slate px-5 pb-3.5 pt-4 text-cream">
+            <div className="min-w-0">
+              <h2 id={titleId} className="font-serif text-[18px] font-semibold tracking-[0.04em] text-cream">
+                問補助
+              </h2>
+              <p className="mt-0.5 text-[12.5px] leading-[1.6] text-cream/70">只根據本站已查核清單回答，不代替官方審核。</p>
+            </div>
+            <button
+              type="button"
+              aria-label="關閉問答"
+              className="-mr-1.5 -mt-0.5 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-[22px] leading-none text-cream/80 transition-colors hover:bg-cream/10 hover:text-cream"
+              onClick={() => setOpen(false)}
+            >
+              ×
+            </button>
           </header>
-          <div ref={scrollerRef} className="flex-1 space-y-3 overflow-y-auto px-5 py-4">
+          <div ref={scrollerRef} className="min-h-0 flex-1 space-y-3 overflow-y-auto overflow-x-hidden px-4 py-4 sm:px-5">
             {configured === false ? (
-              <div className="border-l-2 border-lemon bg-paper px-3 py-3 text-[13.5px] leading-[1.7] text-ink">
+              <div className="border-l-2 border-lemon bg-[#F7F3EC] px-3 py-3 text-[13.5px] leading-[1.7] text-ink">
                 <p>問答還沒接上模型。</p>
                 <p className="mt-2">
                   維護者需在 Vercel 設定 <code className="text-[12.5px]">GROQ_API_KEY</code> 或{" "}
@@ -161,16 +171,16 @@ export function ChatWidget() {
             {messages.map((message, index) => (
               <div
                 key={`${message.role}-${index}`}
-                className={`rounded-[6px] px-3.5 py-2.5 ${message.role === "user" ? "ml-10 bg-slate text-cream" : "mr-4 bg-paper text-ink"}`}
+                className={`min-w-0 [overflow-wrap:anywhere] ${message.role === "user" ? "ml-auto w-fit max-w-[85%] rounded-[8px] rounded-br-[2px] bg-slate px-3.5 py-2 text-cream" : "chat-reply rounded-[6px] px-4 py-3"}`}
               >
-                {message.role === "assistant" ? <Markdown text={message.content} /> : <p className="text-[14px] leading-[1.7]">{message.content}</p>}
+                {message.role === "assistant" ? <Markdown text={message.content} /> : <p className="whitespace-pre-wrap text-[14px] leading-[1.7]">{message.content}</p>}
               </div>
             ))}
             {pending ? <p className="text-[13px] text-muted">正在對照已查核清單…</p> : null}
             {error ? <p className="text-[13px] text-berry">{error}</p> : null}
           </div>
           <form
-            className="border-t border-line px-4 pb-3 pt-3"
+            className="border-t border-slate/15 bg-[#F5EFE6] px-4 pb-3 pt-3"
             onSubmit={(event) => {
               event.preventDefault();
               void send(draft);
@@ -187,7 +197,7 @@ export function ChatWidget() {
               rows={2}
               disabled={configured === false || pending}
               placeholder={configured === false ? "尚未設定模型金鑰" : "例如：我是桃園 5 人軟體新創，想做 AI 產品"}
-              className="w-full resize-none rounded-[4px] border border-slate/25 bg-cream px-3 py-2 text-[14px] leading-[1.6] outline-none placeholder:text-ash focus:border-slate disabled:bg-paper"
+              className="w-full resize-none rounded-[6px] border border-slate/30 bg-white px-3 py-2 text-[14px] leading-[1.6] outline-none transition-shadow placeholder:text-ash focus:border-slate focus:shadow-[0_0_0_3px_rgb(52_62_72/0.14)] focus-visible:outline-none disabled:bg-paper"
               onChange={(event) => setDraft(event.target.value)}
               onKeyDown={(event) => {
                 if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing) {
@@ -201,7 +211,7 @@ export function ChatWidget() {
               <button
                 type="submit"
                 disabled={configured === false || pending || draft.trim().length === 0}
-                className="rounded-full bg-slate px-4 py-1.5 text-[13px] text-cream disabled:opacity-35"
+                className="rounded-full bg-slate px-4 py-1.5 text-[13px] text-cream transition-colors hover:bg-ink disabled:opacity-35"
               >
                 送出
               </button>

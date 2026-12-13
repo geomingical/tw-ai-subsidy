@@ -261,7 +261,11 @@ function allow(ip: string): boolean {
 
 function guardLinks(reply: string): string {
   const ids = new Set(programs.map((program) => program.id));
-  return reply.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (full, label: string, href: string) => {
+  const linked = reply.replace(
+    /(?<![(\[])(https?:\/\/[^\s<>（）()\[\]，。、]+)/g,
+    (url: string) => `[官方公告](${url})`,
+  );
+  return linked.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (full, label: string, href: string) => {
     if (href.startsWith("/programs/")) {
       const id = href.slice("/programs/".length).split(/[?#]/)[0] ?? "";
       if (!ids.has(id)) {
